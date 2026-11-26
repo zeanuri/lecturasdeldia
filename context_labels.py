@@ -72,6 +72,8 @@ CALENDAR_KEY_LABELS: dict[str, dict[str, str]] = {
                              "eu": "Pentekoste — Bezperako Meza"},
     "pentecostes":          {"es": "Domingo de Pentecostés",
                              "eu": "Pentekoste Igandea"},
+    "jesucristo_sacerdote": {"es": "Nuestro Señor Jesucristo, Sumo y Eterno Sacerdote",
+                             "eu": "Jesu Kristo gure Jauna, Betiereko Abade Nagusia"},
     "maria_madre_iglesia":  {"es": "Bienaventurada Virgen María, Madre de la Iglesia",
                              "eu": "Andre Maria, Elizaren Ama"},
     # Solemnidades del Tiempo Ordinario
