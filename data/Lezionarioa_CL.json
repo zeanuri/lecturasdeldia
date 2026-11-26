@@ -5,11 +5,11 @@
     "cita_convention": "batua",
     "coverage_status": "Estaldura partziala; iturriak mugatuta",
     "coverage_pct_calendar_texto": 100,
-    "calendar_slots_populated": 3248,
-    "calendar_slots_total": 3252,
+    "calendar_slots_populated": 3263,
+    "calendar_slots_total": 3267,
     "coverage_source": "MEZAKO IRAKURGAIAK MMXXI (IRAKURGAIAK 1-6 BIZK.pdf, eu_desde_pdf.py) + euskera/bizkaiera",
     "no_translation_policy": true,
-    "last_built": "2026-10-27",
+    "last_built": "2026-11-26",
     "source": "",
     "translation": "",
     "volumes": [],
@@ -2977,6 +2977,45 @@
             "_source": "IRAKURGAIAK 3 BIZK.pdf#p454"
           }
         }
+      },
+      "jesucristo_sacerdote": {
+        "day_name": "",
+        "primera": {
+          "titulo": "Sinismenean aita dogun Abrahamen oparia.",
+          "cita": "Has 22, 9-18",
+          "texto": "\tEgun hareetan, Jainkoak esandako lekura heldu ziranean, Abrahamek altarea eraiki eban eta egurra prestatu; gero, bere seme Isaak lotu eta altaran egur-pilo gainean ipini eban. Eskua luzatuz, aiztoa hartu eban Abrahamek semea hiltzeko. Baina Jainkoaren aingeruak dei egin eutson zerutik: «Abraham, Abraham!» Eta Abrahamek erantzun: «Hemen nozu». Aingeruak, orduan: «Ez luzatu eskua semearen gainera, ez egin ezer. Ikusi dot Jainkoari begirune deutsazula, ez deutsazu-eta zeure seme bakarra bera be ukatu».\n\tAbrahamek begiak jaso eta ahari bat ikusi eban adarretatik sastraka artean kateatuta; hartu eta erre-oparitzat eskeini eban semearen ordez. Abrahamek leku hari «Jaunak dau hornitzen» ezarri eutson izena, eta gaur egun be halan dino jenteak: «Mendian Jaunak dau hornitzen».\n\tBarriro be dei egin eutson Jaunaren aingeruak zerutik Abrahami, esanez: «Hau dino Jaunak: Ala Ni Jainkoa! Holan jokatu dozulako, zeure seme bakarra ukatu ez deustazulako, bedeinkatuko zaitut eta zure ondorengoak zeruko izarrak eta itsasbazterreko hondarra baizen ugari egingo ditut, eta arerioen uriez jaubetuko dira. Zure ondorengoen bidez lurreko herri guztiak bedeinkatuko ditut, nire esana egin dozulako».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p513"
+        },
+        "salmo": {
+          "titulo": "",
+          "cita": "Sal 39, 7-8a. 8b-9. 10-11ab. 17 (R.: ik. 8a. 9a)",
+          "texto": "V/. Zuk ez dozu sakrifizio eta eskeintzarik nahi izan,\nez erre-opari eta pekatuen parkamen-oparirik eskatu;\nbaina belarriak edegi deustazuz.\nHorregaitik dinot: «Hemen nozu». R/.\n\nV/. Hau dago nitaz liburuan idatzita:\negin dagidala zure nahia.\nAtsegin dot, ene Jainko,\nbarru-muinetan daukat zure legea. R/.\n\nV/. Iragarri dot batzar nagusian zure justizia,\nez ditut ezpanak itxi, ondo dakizu, Jauna.\nEz dot neure kolkorako gorde zure justizia,\nzure leialtasunaren eta salbazinoaren barri emon dot. R/.\n\nV/. Poztu eta alaitu beitez Zugaz\nzure bila dabiltzanak;\n«Handia da Jauna» esan begie beti\nzure salbazinoa maite dabenek. R/.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p514",
+          "antifona": "Hemen nozu, Jauna, zure nahia egin dagidan."
+        },
+        "evangelio": {
+          "titulo": "Hiltzeko zorian nago tristuraz.",
+          "cita": "Mt 26, 36-42",
+          "texto": "\tJesus ikasleekin Getsemani eritxon landa batera heldu zan, eta esan eutsen: «Zagoze hemen, Ni hara otoitz egitera noan bitartean».\nPedro eta Zebedeoren seme biak eroan zituan beragaz. Tristura eta larria sentitzen hasi zan, eta esan eutsen: «Hiltzeko zorian nago tristuraz; gelditu hemen eta zagoze erne Neugaz batera».\n\tEta aurreragotxuago joanda, ahuspez jausi zan eta otoitz egin eban, esanez: «Ene Aita, ahal bada, urrundu egizu Nigandik edari mingots hau. Baina ez bedi egin Nik nahi bezala, Zeuk gura dozun moduan baino».\n\tJoan zan ikasleakana eta lo aurkitu zituan. Pedrori esan eutson: «Baina, baina..., ordubete be ezin izan zarie Nigaz itzarrik egon? Zagoze zuhur eta egin otoitz, tentaldian jausi ez zaitezen: gogoz adoretsu izan arren, gizakia makala da-eta».\nBigarren aldiz aldendu eta otoitz egin eban, esanez: «Ene Aita, edari mingots hau nahitaez edan behar badot, egin bedi zure nahia».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p515"
+        },
+        "primera_alt": {
+          "titulo": "Hemen nozu, Jainko, zure nahia betetzeko; hau dago Liburuan Nitaz idatzita.",
+          "cita": "Heb 10, 4-10",
+          "texto": "\tSenideok: Zezenen eta akerren odolak ezin leikez pekatuak desegin. Horregaitik, Kristok, munduan sartzean, dino:\n«Ez zenduan oparirik eta eskeintzarik nahi izan;\nbaina gorputza eratu zeunstan.\nErre-oparirik eta pekatuen parkamen-oparirik\nez zenduan atsegin izan.\nOrduan, esan neban:\nHemen nozu, Jainko, zure nahia betetzeko;\nhau dago Liburuan Nitaz idatzita».\n\tLehenengo dino: «Ez zenduan nahi izan, ez atsegin izan, oparirik eta eskeintzarik, ez erre-oparirik, ez pekatuen parkamen-oparirik», nahiz eta gauza guztiok legeak agindutakoak izan. Ondoren beste hau dino: «Hemen nozu, zure nahia betetzeko».\n\tLehenengo kultua kentzen dau, bigarrena jartzeko. Eta Jesu Kristok, behin betiko egin eban bere gorputzaren opariaren bidez, Jainkoaren nahia bete daualako izan gara gu sagaratuak.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p514"
+        },
+        "aclamacion": {
+          "tipo": "aleluia",
+          "cita": "Ik. Flp 2, 8-9",
+          "texto": "Kristo gugaitik menpeko egin zan heriotzaraino, kurutzeko heriotzaraino. Horregaitik Jainkoak goratu egin eban eta izen guztien gaineko izena emon eutson.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p515"
+        }
       }
     },
     "B": {
@@ -5918,6 +5957,45 @@
           "texto": "Zatoz, Espiritu Santu, bete egizu zeure fededunen bihotza eta biztu hareengan zeure maite-sua!",
           "unmatched": false,
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p610"
+        }
+      },
+      "jesucristo_sacerdote": {
+        "day_name": "",
+        "primera": {
+          "titulo": "Itun barria egingo dot eta hareen pekaturik ez dot gehiago gogoan izango.",
+          "cita": "Jr 31, 31-34",
+          "texto": "\tHara, badator —dino Jaunak—Israel herriagaz eta Juda herriagaz itun barria egingo dodan sasoia. Ez da izango, Egiptotik ataratzeko eskutik hartu nebazanean hareen asabekin egin nebana lakoa, hareek hausi egin eben-eta nire ituna, Ni hareen nagusia izan arren, dino Jaunak.\n\tHona hemen etorkizunean Israelegaz egingo dodan ituna, dino Jaunak: Barruan ezarriko deutset neure legea eta bihotzean idatziko. Ni hareen Jainko izango naz, eta hareek nire herri izango dira.\n\tEz dabe alkarri irakatsi beharrik izango, “Ezagutu Jauna” esanez, danek, txiki nahiz handi, ezagutuko nabe-eta, dino Jaunak; parkatu egingo deutset-eta gaiztakeria, eta hareen pekaturik ez dot gehiago gogoan izango».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p516"
+        },
+        "salmo": {
+          "titulo": "",
+          "cita": "Sal 109, 1bcde. 2. 3 (R.: 4bc)",
+          "texto": "V/. Hona Jaunak nire jaunari esana:\n«Jesarri nire eskuman,\nzeure arerioak oin-aulki jartzen deutsudazan bitartean». R/.\n\nV/. Siondik zabaltzen dau Jaunak\nzure errege-makilaren aginpidea:\nmenperatu egizuz guduan arerioak. R/.\n\nV/. Zu nagusi garaipen-egunean\nsantutasun-distiraz;\ngaztetasun-iruntza datorkizu egunsentiaren altzotik. R/.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p517",
+          "antifona": "Abade zara Zu, Melkisedek bezala, betiko."
+        },
+        "evangelio": {
+          "titulo": "Hau neure Gorputza da. Hau neure Odola da.",
+          "cita": "Mk 14, 22-25",
+          "texto": "\tLegamin bako Ogien Jaiko lehen-eguna zan, Pazko Bildotsa hiltzen eben eguna. Afaltzen ziharduela, Jesusek ogia hartu eban eta, bedeinkapen-otoitza eginez, zatitu eta emon eutsen, esanez: «Hartu egizue: hau neure Gorputza da».\n\tGero, edalontzi bat hartu eta esker onezko otoitza esanez, emon eutsen, eta guztiek edan eben bertatik. Eta esan eutsen: «Hau neure Odola da, itunaren Odola, askoren alde isuriko dana. Benetan dinotsuet: Ez dot gehiago ardao honetatik edango, Jainkoaren erreinuan ardao barria edango dodan egunera arte».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p518"
+        },
+        "primera_alt": {
+          "titulo": "Euren betera eroan ditu Kristok Jainkoarentzat behin betiko sagaratuak diranak.",
+          "cita": "Heb 10, 11-18",
+          "texto": "\tSenideok: Abadeak egunero dihardu bere kultu-zerbitzuan, pekatua ezelan be kendu ezin daben opari berberak behin eta barriro eskeintzen. Kristo, ostera, pekatuakaitik opari bat bakarra eskeini ondoren, Jainkoaren eskumaldean jesarri zan behin betiko. Eta, orain, Jainkoak arerioak oin-aulkitzat noiz jarriko deutsozan itxaroten dago. Izan be, opari bakar baten bidez euren betera eroan ditu Jainkoarentzat behin betiko sagaratuak diranak. Autorpen bera egiten deusku Espiritu Santuak be, hau esatean:\n«Hona hemen etorkizunean\nhareekin egingo dodan ituna –dino Jaunak–.\nBihotzean ezarriko deutsedaz neure legeak\neta buruan idatziko.\nEta hareen pekatuaz eta gaiztakeriaz\nez naz gehiago gogoratuko».\n\tHolan bada, pekatuak parkaturik dagozanean, ez dago pekatuen parkamenerako opari beharrik.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p516"
+        },
+        "aclamacion": {
+          "tipo": "aleluia",
+          "cita": "Heb 5, 8-9",
+          "texto": "Semea izan arren, oinazearen oinazez ikasi eban obeditzen; holan, bere betera heldurik, betiko salbazinoaren iturri bihurtu zan obeditzen deutsoen guztientzat.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p517"
         }
       }
     },
@@ -8876,6 +8954,45 @@
           "texto": "Eskerrak Jaunari, ona da-eta, haren maitasuna betikoa da-eta. Esan begie israeldarrek: haren maitasuna betikoa.",
           "unmatched": false,
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p452"
+        }
+      },
+      "jesucristo_sacerdote": {
+        "day_name": "",
+        "primera": {
+          "titulo": "Santu, santu, santua, Jaun ahalguztiduna!",
+          "cita": "Is 6, 1-4. 8",
+          "texto": "\tOzias erregea hil zan urtean, Jauna ikusi neban, tronu altu eta garai baten jesarrita; haren mantu-hegalak tenplua betetzen eban. Suzkoak lako izaki batzuk eukazan gainean; seina hego ebezan: hego bigaz aurpegia estaltzen eben, beste hego bigaz gorputza, eta beste biez hegaz egiten eben. Eta honan egiten eutsoen oihu alkarri:\n«Santu, santu, santua, Jaun ahalguztiduna!\nLur osoa betetzen dau haren aintzak!»\n\tAhotsaren oihuz tenpluko ate-orpoek dar-dar egin eben, eta tenplua kez bete zan.\n\tOrduan, Jaunaren ahotsa entzun neban esaten: «Nor bialduko dot? Nor izango dogu mandatari?» Eta nik erantzun: «Prest nozu, bialdu neu».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p518"
+        },
+        "salmo": {
+          "titulo": "",
+          "cita": "Sal 22, 2-3. 5. 6 (R.: 1b)",
+          "texto": "V/. Larre gurietan etzunarazoten nau,\nur-bazter nasaira eroaten\neta indarrak deustaz barritzen;\nbide segurutik naroa,\nbere izenari ohore eginez. R/.\n\nV/. Mahaia atontzen deustazu\narerioen begi-bistan;\norioz igurzten deustazu burua,\ngainezka dot edontzia. R/.\n\nV/. Zoriona eta maitasuna ditut lagun,\nbizitzako egun guztietan,\neta Jaunaren etxean biziko naz\namaibako egunetan. R/.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p520",
+          "antifona": "Jauna dot artzain, ez naz ezeren beharrean."
+        },
+        "evangelio": {
+          "titulo": "Honeekaitik eskeintzen deutsut neure burua, eurek ba euren burua eskaini deizuen egiaren bidez.",
+          "cita": "Jn 17, 1-2. 9. 14-26",
+          "texto": "\tAldi haretan, Jesusek begiak zerura jaso eta esan eban: «Aita, heldu da ordua. Agertu egizu zeure Semearen aintza, Semeak zure aintza agertu dagian. Gizon-emakume guztien gainean aginpidea emon deutsazun ezkero, berak betiko bizitza emon deiela Zuk berari emondakoei. Honeen alde erregutzen deutsut; ez dot munduaren alde erregutzen, Zuk emon deustazuzanon alde baino, zeureak diralako.\n\tZure berbea emon deutset Nik; baina munduak gorroto deutse, mundukoak ez diralako, Neu be mundukoa ez nazan moduan. Ez deutsut eskatzen honeek mundutik ataratzeko, Gaiztoagandik gordetzeko baino. Ez dira mundukoak, Neu be mundukoa ez nazan lez.\n\tSantu egizuz egiaren bidez; zure berbea da egia. Ni mundura bialdu ninduzun lez, Neuk be mundura bialdu dodaz. Eta honeekaitik eskeintzen dot osorik neure burua, eurak be euren burua eskeini deizuen egiaren bidez. Aita santu hori, ez dot erregutzen honeen alde bakarrik, baita honeen berbearen bidez Nigan sinistuko dabenen alde be. Egizu, danak bat izan daitezala. Aita, Zu Nigaz eta Ni Zugaz biok bat garan lez, honeek be bat izan daitezala Gugaz, munduak sinistu dagian Zuk bialdu nozula.\n\tZuk emon zeunstan aintza berbera emon deutset Nik, bat izan daitezan, Gu biok bat garan moduan: Ni honeekaz bat eta Zu Nigaz bat. Holan guztiz bat izango dira, eta munduak ezagutu ahalko dau Zeuk bialdu nozula eta Ni maitatu nozun lez maitatu dozuzala honeek be.\n\tAita, Zuk emon deustazuzanak Ni nagoan lekuan Neugaz egotea gura dot, nire aintza —mundua izan baino lehen maite izan nozulako emon deustazun aintza— ikusi dagien.\n\tAita zuzen hori, munduak ez zaitu ezagutu; Nik, ostera, ezagutu zaitut, eta honeek jakin dabe Zuk bialdu nozuna. Jakin eragin deutset zure izena, eta aurrerantzean be jakin eragingo deutset, Zuk Niri deustazun maitasuna eurongan izan daiten, eta Neu be eurongan izan naiten».",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p520"
+        },
+        "primera_alt": {
+          "titulo": "Bai santu egiten dauan Jesusek, bai honek santu egiten dituanek, jatorri bera dabe danek.",
+          "cita": "Heb 2, 10-18",
+          "texto": "\tSenideok: Jainkoak, gauza guztien sorburu eta helburu danak, seme-alaba asko aintzara eroan nahi eban. Egoki zan, beraz, hareek salbazinora gidatuko ebazan burua, Jesus, oinazeen bidez bete-beteko egitea. Izan be, bai santu egiten dauan Jesusek, bai honek santu egiten dituanek, jatorri bera dabe danek. Horregaitik, Jainkoaren Semeari ez deutso lotsarik emoten honeei senide deitzeak; hau esaten dau-eta:\n«Zure izena iragarriko deutset neure senideei,\ngoratuko zaitut batzarraren erdian».\n\tEta beste hau be badino:\n«Jainkoagan jarriko dot nik konfiantza».\n\tBaita beste hau be:\n«Hona ni eta hona Jainkoak emon deustazan umeak».\n\tFamilia bereko seme-alabek odol eta haragi berak dabezan lez, Jesusek gizakiaren odol-haragiak hartu ebazan, bere heriotzaz heriotzaren nagusia dan deabrua ezerezteko, eta heriotzaren bildurrez euren bizitza osoan esklabo bizi ziranak askatzeko; Jesus ez zan-eta aingeruei laguntzera etorri, Abrahamen jatorrikoei baino. Horregaitik, gauza guztietan bere senideen antzeko izan behar eban, abade nagusi errukitsu eta Jainkoari dagokiozan gauzetan fidagarri izateko, herriaren pekatuak parkatzeko gai.\n\tBera be nekeetan probatua izan zalako, orain gauza da probaldian dagozanei laguntzeko.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p519"
+        },
+        "aclamacion": {
+          "tipo": "aleluia",
+          "cita": "Ez 36, 25a. 26a",
+          "texto": "Ur garbiz txipriztinduko zaituet, bihotz barria emongo deutsuet eta barruan espiritu barria ezarriko.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p520"
         }
       }
     }
