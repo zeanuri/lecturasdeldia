@@ -1673,7 +1673,7 @@ if __name__ == "__main__":
         # nada (antes la limpieza corría siempre — una pregunta mutaba estado).
         # El destino se BUSCA hacia arriba, no se cuenta en niveles: este
         # fichero vive en dos layouts de distinta profundidad
-        # (.claude/skills/.../scripts/ y tools/lecturasdeldia/) y una constante
+        # (.claude/skills/.../scripts/ y apps/Leccionarios/web/) y una constante
         # de "..", "..", ... acierta en uno y se sale del arbol en el otro,
         # donde makedirs la crearia sin fallar.
         _d = os.path.dirname(os.path.abspath(__file__))
