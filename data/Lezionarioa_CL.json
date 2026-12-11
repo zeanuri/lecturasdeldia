@@ -24997,11 +24997,11 @@
         "antifona": "Zintzoak Jaunaren legean dau atsegina. Edo: Aleluia."
       },
       "aclamacion": {
-        "titulo": "",
+        "tipo": "aleluia",
         "cita": "Mt 5, 8",
-        "texto": "",
-        "tipo": "",
-        "unmatched": true
+        "texto": "Zorionekoak bihotz-garbi diranak, ze eurek ikusiko dabe Jainkoa.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p409"
       },
       "evangelio": {
         "titulo": "Gauza honeek jakitunei gorde eta jente apalari agertu deutsazuz.",
@@ -26594,10 +26594,11 @@
       },
       "salmo_alt": {
         "titulo": "",
-        "cita": "Sal 150, 1bc. 2. 3. 4. 5 (R.: 1b)",
-        "texto": "",
-        "antifona": "",
-        "unmatched": true
+        "cita": "Sal 150, 1b-2. 3-4. 5-6a (R.: 1b)",
+        "texto": "V/. Goratu egizue Jainkoa bere santutegian,\ngoratu bere zeru-sabai sendoan.\nGoratu egizue bere egite ahaltsuakaitik,\ngoratu bere neurribako handitasunagaitik. R/.\n\nV/. Goratu egizue adar-soinuz,\ngoratu harpaz eta zitaraz.\nGoratu egizue danbolinez eta dantzaz,\ngoratu hari-soinuz eta txirulaz. R/.\n\nV/. Goratu egizue txilin ozenez,\ngoratu txilin durundariz.\nGoratu begie Jauna arnasa daben guztiek! R/.",
+        "antifona": "Goratu egizue Jainkoa bere santutegian.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 3 BIZK.pdf#p185"
       }
     },
     "08-27": {
