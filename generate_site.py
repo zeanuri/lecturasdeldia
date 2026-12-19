@@ -1043,7 +1043,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
         return f"{base} {n + 1}" if n is not None else base
     labels = {
         "es": {
-            "primera": "1ª lectura", "primera_alt": "1ª lectura (alt.)",
+            "primera": "1ª lectura", "primera_alt": "1ª lectura (alt.)", "primera_alt2": "1ª lectura (alt. 2)",
             "segunda": "2ª lectura", "segunda_alt": "2ª lectura (alt.)",
             "salmo": "salmo", "salmo_alt": "salmo (alt.)",
             "evangelio": "evangelio", "evangelio_alt": "evangelio (alt.)",
@@ -1054,7 +1054,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
             "evangelio_breve": "evangelio (forma breve)",
         },
         "eu": {
-            "primera": "1. irakurgaia", "primera_alt": "1. irakurgaia (b.)",
+            "primera": "1. irakurgaia", "primera_alt": "1. irakurgaia (b.)", "primera_alt2": "1. irakurgaia (b. 2)",
             "segunda": "2. irakurgaia", "segunda_alt": "2. irakurgaia (b.)",
             "salmo": "salmoa", "salmo_alt": "salmoa (b.)",
             "evangelio": "ebanjelioa", "evangelio_alt": "ebanjelioa (b.)",

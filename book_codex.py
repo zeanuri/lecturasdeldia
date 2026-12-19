@@ -368,7 +368,7 @@ def parse_book(cita: str) -> str | None:
 # ── Lectionary walker ────────────────────────────────────────────────────────
 
 # Slot keys we treat as "containing a cita":
-_CITA_SLOTS = ("primera", "primera_alt", "segunda", "segunda_alt",
+_CITA_SLOTS = ("primera", "primera_alt", "primera_alt2", "segunda", "segunda_alt",
                "salmo", "salmo_alt", "evangelio", "evangelio_alt",
                "aclamacion", "epistola")
 
