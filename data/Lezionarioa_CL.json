@@ -5,11 +5,11 @@
     "cita_convention": "batua",
     "coverage_status": "Estaldura partziala; iturriak mugatuta",
     "coverage_pct_calendar_texto": 100,
-    "calendar_slots_populated": 3263,
+    "calendar_slots_populated": 3267,
     "calendar_slots_total": 3267,
     "coverage_source": "MEZAKO IRAKURGAIAK MMXXI (IRAKURGAIAK 1-6 BIZK.pdf, eu_desde_pdf.py) + euskera/bizkaiera",
     "no_translation_policy": true,
-    "last_built": "2026-11-26",
+    "last_built": "2026-12-20",
     "source": "",
     "translation": "",
     "volumes": [],
@@ -18055,11 +18055,11 @@
       "18_martes": {
         "day_name": "",
         "evangelio": {
-          "titulo": "Nire Aitak landatu ez dauan landarea sustraitik atarako dabe.",
-          "cita": "Mt 15, 1-2. 10-14",
-          "texto": "\tAldi haretan, Jerusalemdik etorritako lege-maisu eta fariseu batzuk hurreratu jakozan Jesusi eta itaundu eutsoen: «Zergaitik hausten dabe zure ikasleek zaharren ohitura? Ez dabe eskuen garbikuntza egiten jan aurretik».\n\tJenteari dei egin eta esan eutson Jesusek: «Entzun eta ulertu ondo: Gizakia ez dau ahotik sartzen danak lohitzen; ahotik urtetzen deutsonak, horrek kutsatzen dau gizakia».\n\tHurreratu jakozan orduan ikasleak eta esan eutsoen: «Badakizu berba horreekaz fariseuak hasarratuta itzi dozuzana?» Jesusek erantzun eutsen: «Zeruko nire Aitak landatu ez dauan landarea sustraitik atarako dabe. Itziezue! Itsu dira, eta itsu-gidari. Eta itsuaren gidaria itsua bada, biak jausiko dira zulora».",
+          "titulo": "Agindu egidazu ur gainean Zeugana joateko.",
+          "cita": "Mt 14, 22-36",
+          "texto": "\tJentea asetu ondoren, ontzian sartuarazo ebazan Jesusek bere ikasleak eta bere aurretik bestaldera joateko agindu eutsen, berak jenteari agur egin bitartean. Jentea bialdu eta gero, mendira igon eban Jesusek berak bakarrik, otoitz egitera. Ilundu ebanean, han egoan bakarrik. Txalupa, ordurako, lehorretik urrun joian, olatuek astindua, haizea kontra eban-eta.\n\tGoizaldera, Jesus hareengana joan zan, ur gainean oinez. Ikasleak, ur gainean ibiltzen ikusi ebenean, ikaratu egin ziran, mamuren bat zalakoan, eta bildurraren bildurrez deadarka hasi ziran. Baina Jesusek behingoan egin eutsen berba: «Izan bihotz! Neu naz; ez bildur izan!» Orduan Pedrok esan eutson: «Jauna, benetan Zeu bazara, agindu eidazu ur gainean Zeugana joateko». Jesusek erantzun: «Zatoz!»\n\tPedro ontzitik jatsi eta Jesusengana abiatu zan, ur gainean oinez. Baina, haizearen indarra igartzean, bildurra sartu jakon eta, urperatzen hasirik, deadar egin eban: «Jauna, salbatu nagizu!» Behingoan Jesusek eskua emon eta heldu egin eutson, esanez: «Sinismen gitxiko hori! Zergaitik izan dozu zalantza?»\n\tOntzira igon ebenean, haizea gelditu egin zan. Eta ontzian egozanak Jesusen aurrean ahuspez jarri ziran, esanez: «Benetan be Jainkoaren Semea zara Zu!»\n\tItsasoa igaro ostean, Genesareten heldu ziran lehorrera. Bertakoek, Jesus ezagutu ebenean, inguruko lurralde guztian zabaldu eben barria, eta gaixo guztiak eroan eutsoezan. Soineko-ertza behintzat ikutzen izteko eskatzen eutsoen, eta ikutzen eben guztiak osatuta gelditzen ziran.",
           "unmatched": false,
-          "_source": "IRAKURGAIAK 3 BIZK.pdf#p38"
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p37"
         },
         "aclamacion": {
           "tipo": "aleluia",
@@ -19826,11 +19826,11 @@
     "adviento_1_lunes": {
       "day_name": "",
       "primera": {
-        "titulo": "Edergarri izango da, Israelen bizirik geldituentzat.",
-        "cita": "Is 4, 2-6",
-        "texto": "Egun haretan, Jaunaren kimua edergarri eta ospetsu izango da\neta lurraren emoitza harrobide eta apaingarri\nIsraelen bizirik geldituentzat.\nSantu deituko dabez Sionen geldituak, Jerusalemgo hondarrak;\nJerusalemen bizitzeko aukeratuak.\nJaunak bere zigor-epaia beteko dauanean,\nSiongo bizilagunen zikinak kenduko ditu\neta Jerusalemen isuritako odola garbituko.\nOrduan, Sion mendi osoan eta hango batzarrean\nlainoa eta kea sortuko ditu Jaunak egunez,\nsugar bizia gauez.\nGuztiaren gainetik Jaunaren aintza izango da estalki eta txabola,\nkerizpe egin dagian uda beroan,\nbabes izan dadin euritan,\naterpe zaparradan.",
+        "titulo": "Jaunak herri guztiak batu Jainkoaren erreinuan, betiko bakea gozatu dagien.",
+        "cita": "Is 2, 1-5",
+        "texto": "\tIsaiasek, Amosen semeak, Judaz eta Jerusalemez izandako ikuskaria: Azken egunetan, Jaunaren etxea dagoan mendia\nbeste mendiak baino gorago ezarriko dau Jaunak,\nbeste menditxuak baino gorago;\nhara joko dabe nazino guztiek\neta herri asko joango da bertara, esanez:\n«Zatoze, igon dagigun Jaunaren mendira,\nJakoben Jainkoaren etxera;\nBerak erakutsiko deuskuz bere bideak,\neta gu haren bidezidorretan ibiliko gara;\nSiondik urtengo dau-eta legeak\neta Jerusalemdik Jaunaren hitzak».\nBerak epaituko ditu nazinoak,\nauzira ekarriko herri guztiak.\nGolde bihurtuko dabez ezpatak eta igitai lantzak.\nEz dau herrik herriren aurka ezpatarik jasoko,\nez dira gudurako barriz trebatuko.\nZatoz, Jakoben herri,\ngabiltzan Jaunaren argitan.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 1 BIZK.pdf#p59"
+        "_source": "IRAKURGAIAK 1 BIZK.pdf#p58"
       },
       "salmo": {
         "titulo": "",
@@ -21687,11 +21687,11 @@
         "antifona": "Ibar baltz ilunean banabil be, ez naz gatxaren bildur, Zu neugaz zagoz-eta."
       },
       "evangelio": {
-        "titulo": "Neu naz munduaren argia.",
-        "cita": "Jn 8, 12-20",
-        "texto": "\tAldi haretan, Jesusek esan eutsen fariseuei: «Neu naz munduaren argia; Niri jarraitzen deustana ez da ilunpean ibiliko; izango dau bizia emoten dauan argia».\n\tFariseuek esan eutsoen: «Zuk zeure buruaren alde egiten dozu autormen; beraz, zure autormenak ez dau balio».\n\tJesusek erantzun eutsen: «Nik autormen neure buruaren alde egiten badot be, nire autormenak balio dau, ze, ondo dakit Nik nondik etorria nazan eta nora noan; baina zuek ez dakizue, ez nondik natorren, ez nora noan. Zuek giza erara epaitzen dozue; Nik ez dot inor epaitzen. Eta epaituko baneu be, nire epaia baliozkoa izango litzateke, ze, ez dot Neuk bakarrik epaitzen, bialdu nauan Aitak eta biok baino. Eta zeuen legean dago idatzita, lagun biren autormena baliozkoa dala. Halandaze, Nik neure buruaren alde egiten dot autormen; baina bialdu nauan Aitak be egiten dau autormen nire alde». Hareek itaundu eutsoen: «Non da zure Aita?» Jesusek erantzun eutsen: «Ez Ni, ez nire Aita, ez gaituzue ezagutzen. Ni ezagutuko baninduzue, neure Aita be ezagutuko zeunkie».\n\tTenpluan irakasten ziharduala, dirutegi ondoan, egin zituan Jesusek adierazpen honeek. Halan be, ez eutson inork gainean eskurik jarri, ze, ez zan oraindino etorria haren ordua.",
+        "titulo": "Zuetan pekatu barik dagoanak bota deiola lehenengo harria.",
+        "cita": "Jn 8, 1-11",
+        "texto": "\tAldi haretan, Jesus Oliamendira joan zan. Biharamon-egunsentian, ostera, tenplura agertu zan barriro, eta herri guztia etorri jakon; Jesus jesarri eta irakasten hasi jaken.\n\tLege-maisuek eta fariseuek adulterioan harrapatutako emakume bat ekarri eutsoen eta, erdian ipiniz, esan eutsoen Jesusi: «Maisu, hau emakumeau adulterioan ziharduala harrapatu dabe. Moisesek horrelakoak harrika hiltzeko agindu euskun legean. Zuk zer dinozu?» Azpikeriaz esaten eutsoen hori, zertan salatu izateko.\n\tJesus, ostera, makurtu eta atzamarrez lurrean idazten hasi zan. Baina hareek itaundu eta itaundu ebilkozanez, zutundu eta esan eutsen: «Zuen artean pekaturik barik dagoanak bota deiola lehenengo harria». Eta, barriro makurturik, lurrean idazten jarraitu eban. Hareek, hori entzutean, banan-banan alde egiten hasi ziran, zaharrenetatik hasita. Jesus bakarrik gelditu zan, emakumea aurrean ebala.\n\tJesusek, zutunduta, esan eutson: «Emakume, non dira salatzaileak? Ez zaitu inork kondenatu?» Harek erantzun: «Inork be ez, Jauna». Orduan Jesusek: «Ezta Neuk be, ez zaitut kondenatzen. Zoaz eta ez egin barriro pekaturik».",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 1 BIZK.pdf#p359"
+        "_source": "IRAKURGAIAK 1 BIZK.pdf#p358"
       },
       "aclamacion": {
         "tipo": "ebanjelio aurreko txatala",
@@ -22551,9 +22551,9 @@
         "antifona": "Jainko biziaren egarri naz: noz helduko ete naz Jainkoaren aurpegia ikustera? Edota: Aleluia."
       },
       "evangelio": {
-        "titulo": "Artzain onak bere bizia emoten dau ardien alde.",
-        "cita": "Jn 10, 11-18",
-        "texto": "\tAldi haretan, Jesusek esan eban: «Neu naz artzain ona. Artzain onak bere bizia emoten dau ardien alde. Ez, ostera, morroiak, artzain ez danak eta ardiak bereak ez dituanak; honek, otsoa datorrela ikustean, ardiak itzi eta ihes egiten dau; eta otsoak ardiak harrapatu eta sakabanatu egiten ditu. Izan be, morroiari soldatak deutsa ardura, eta ez ardiak.\n\t«Neu naz artzain ona. Ezagutzen dodaz neure ardiak, eta neureek ezagutzen nabe Ni, Aitak Neu ezagutzen nauan eta Neuk Aita ezagutzen dodan moduan. Nik neure bizia emoten dot ardien alde. Badodaz artegi honetakoak ez diran beste ardi batzuk; honeek be erakarri egin behar dodaz; entzungo dabe nire ahotsa eta artalde bakarra izango dira, ardi-jagole bakarraren gidaritzapean.\n\t«Horregaitik maite nau Aitak: neure bizia emoten dodalako, barriro eskuratzeko. Ez deust bizia inork kentzen, Neuk emoten dot neure gogoz. Neure esku dot emotea eta neure esku barriro eskuratzea. Horixe da nire Aitagandik hartu dodan agindua».",
+        "titulo": "Neu naz ardien atea.",
+        "cita": "Jn 10, 1-10",
+        "texto": "\tAldi haretan, Jesusek esan eban: «Bene-benetan dinotsuet: Artegian, atetik barik beste nonondik sartzen dana lapurra da eta harrapatzailea. Atetik sartzen dana, barriz, artzaina da. Honi zabaldu egiten deutsa atezainak, eta ardiek entzun egiten dabe haren ahotsa; ardi bakotxari bere izenaz deitzen deutsa, eta kanpora ataratzen ditu. Ardi guztiak atara ostean, aurretik joaten jake eta ardiek jarraitu egiten deutsoe, haren ahotsa ezagutzen dabe-eta. Arrotzari, ostera, ez deutsoe jarraituko; kontrara, ihes egingo deutsoe, arrotzaren ahotsa ez dabe ezagutzen-eta».\n\tJesusek parabola hau esan eutsen, baina hareek ez eben ulertu zer esan gura eutsen. Orduan, holan azaldu eutsen barriro Jesusek: «Bene-benetan dinotsuet: Neu naz ardien atea. Nire aurretik etorritako guztiak lapurrak ziran eta harrapatzaileak; horregaitik, ardiek ez eutsien jaramonik egin. Neu naz atea. Ate honetatik sartzen dana salbatu egingo da, nasai sartu eta urtengo dau, eta aurkituko dau jatekoa. Lapurra ez doa artaldera ostu, hil eta hondatzera baino; Ni, barriz, bizia izan dagien etorri naz, eta ugari izan dagien».",
         "unmatched": false,
         "_source": "IRAKURGAIAK 1 BIZK.pdf#p526"
       },
