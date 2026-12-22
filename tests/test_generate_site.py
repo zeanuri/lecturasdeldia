@@ -81,6 +81,28 @@ class TestReadingKeys:
         )
 
 
+class TestSegundaOpcion:
+    """Si el leccionario da dos lecturas a elegir, la página enseña las dos."""
+
+    @pytest.mark.parametrize("lang, rotulo", [("es", "(opción 2)"), ("eu", "(2. aukera)")])
+    @pytest.mark.parametrize("d, clave", [
+        (date(2026, 12, 21), "primera"),   # feria de Adviento
+        (date(2027, 3, 19), "evangelio"),  # solemnidad del santoral
+        (date(2027, 7, 29), "evangelio"),  # memoria con evangelio propio
+        (date(2027, 3, 28), "segunda"),    # Pascua
+    ])
+    def test_las_dos_seguidas_y_con_texto(self, lectionaries, d, clave, lang, rotulo):
+        rs = generate_site.get_day_data(d, lang, lectionaries)["readings"]
+        i = [r["key"] for r in rs].index(clave)
+        uno, dos = rs[i], rs[i + 1]
+        assert dos["key"] == f"{clave}_alt" and rotulo in dos["label"] and rotulo not in uno["label"]
+        assert uno["texto"] and dos["texto"] and uno["cita"] != dos["cita"]
+
+    def test_sin_alternativa_no_se_anade_nada(self, lectionaries):
+        rs = generate_site.get_day_data(date(2026, 12, 22), "es", lectionaries)["readings"]
+        assert [r["key"] for r in rs] == ["primera", "salmo", "evangelio"]
+
+
 class TestSearchIndex:
     """Test search index generation."""
 

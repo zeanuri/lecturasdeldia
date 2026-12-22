@@ -120,6 +120,9 @@ I18N_ES = {
         "salmo": "Salmo Responsorial",
         "segunda": "Segunda Lectura",
         "evangelio": "Evangelio",
+        "primera_alt": "Primera Lectura (opción 2)",
+        "segunda_alt": "Segunda Lectura (opción 2)",
+        "evangelio_alt": "Evangelio (opción 2)",
     },
 
     # Vigilia Pascual labels
@@ -269,6 +272,10 @@ I18N_EU = {
         "salmo": "Salmoa",
         "segunda": "Bigarren Irakurgaia",
         "evangelio": "Ebanjelioa",
+        # «2. aukera»: rótulo del propio leccionario vasco (Irakurgaiak, MMXXI)
+        "primera_alt": "Lehen Irakurgaia (2. aukera)",
+        "segunda_alt": "Bigarren Irakurgaia (2. aukera)",
+        "evangelio_alt": "Ebanjelioa (2. aukera)",
     },
 
     # Vigilia Pascual labels

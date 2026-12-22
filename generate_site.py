@@ -142,6 +142,22 @@ def page_urls(es_path: str, lang: str) -> dict:
 
 # ── Day data ───────────────────────────────────────────────────────────────────
 
+# Orden de la página del día. Cuando el leccionario da dos lecturas a elegir, la
+# segunda («opción 2») vive en `<ranura>_alt` y va justo detrás de la suya.
+DAY_SLOTS = ("primera", "primera_alt", "salmo", "segunda", "segunda_alt",
+             "evangelio", "evangelio_alt")
+
+
+def _slot_present(source, key):
+    """La ranura tiene lectura; una alternativa solo cuenta si está su principal."""
+    if not isinstance(source, dict):
+        return False
+    if key.endswith("_alt") and not _slot_present(source, key[:-4]):
+        return False
+    value = source.get(key)
+    return isinstance(value, dict) and bool(value)
+
+
 def _build_readings_es(readings_raw, i18n):
     reading_labels = i18n["READING_LABELS"]
     out = []
@@ -174,10 +190,10 @@ def _build_readings_es(readings_raw, i18n):
                     "empty": False,
                 })
 
-    for key in ("primera", "salmo", "segunda", "evangelio"):
-        r = readings_raw.get(key)
-        if not r or not isinstance(r, dict):
+    for key in DAY_SLOTS:
+        if not _slot_present(readings_raw, key):
             continue
+        r = readings_raw[key]
         label = reading_labels.get(key, key)
         if key == "segunda" and "vigilia_lecturas" in readings_raw:
             label = i18n["vigilia_epistola"]
@@ -282,12 +298,8 @@ def _build_readings_eu(readings_raw, es_readings_raw, result, i18n, d):
     # Ordinary day: exactly the slots the ES page emits, same order and same
     # presence test as `_build_readings_es` (a truthy dict). The EU lectionary
     # joins the union so a slot it has and ES lacks is not dropped either.
-    def _present(source, key):
-        value = source.get(key) if isinstance(source, dict) else None
-        return isinstance(value, dict) and bool(value)
-
-    expected = [k for k in ("primera", "salmo", "segunda", "evangelio")
-                if _present(es_raw, k) or _present(raw, k)]
+    expected = [k for k in DAY_SLOTS
+                if _slot_present(es_raw, k) or _slot_present(raw, k)]
 
     for key in expected:
         out.append(_emit(key, reading_labels.get(key, key), raw, es_raw))
@@ -346,7 +358,7 @@ def get_day_data(d: date, lang: str, lectionaries: dict) -> dict:
             for k in ("primera", "salmo", "evangelio")
         )
         if has_full_readings:
-            for key in ("primera", "salmo", "segunda", "evangelio"):
+            for key in DAY_SLOTS:
                 r = santo.get(key)
                 if not r or not isinstance(r, dict) or not r.get("texto"):
                     continue
@@ -1051,6 +1063,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
             # forma breve anidada en la lectura (canonico desde 2026-09-21)
             "primera_breve": "1ª lectura (forma breve)",
             "segunda_breve": "2ª lectura (forma breve)",
+            "segunda_alt_breve": "2ª lectura (alt., forma breve)",
             "evangelio_breve": "evangelio (forma breve)",
         },
         "eu": {
@@ -1061,6 +1074,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
             "aclamacion": "ebanjelio aurreko gorapena",  # término del libro (MMXXI, OLM 89)
             "primera_breve": "1. irakurgaia (laburra)",
             "segunda_breve": "2. irakurgaia (laburra)",
+            "segunda_alt_breve": "2. irakurgaia (b., laburra)",
             "evangelio_breve": "ebanjelioa (laburra)",
         },
     }
