@@ -60,6 +60,7 @@ FIESTAS_DEL_SENOR = {
     "La Presentación del Señor",
     "La Transfiguración del Señor",
     "La Exaltación de la Santa Cruz",
+    "Dedicación de la Basílica de Letrán",
     "El Bautismo del Señor",
     "La Sagrada Familia de Jesús, María y José",
     "Nuestro Señor Jesucristo, Sumo y Eterno Sacerdote",
@@ -159,6 +160,7 @@ FIXED_FEASTS = {
     (10, 12): ("Nuestra Señora del Pilar", "Fiesta", "Blanco"),
     (11, 1):  ("Todos los Santos", "Solemnidad", "Blanco"),
     (11, 2):  ("Conmemoración de los Fieles Difuntos", "Solemnidad", "Morado"),
+    (11, 9):  ("Dedicación de la Basílica de Letrán", "Fiesta", "Blanco"),
     (12, 8):  ("La Inmaculada Concepción", "Solemnidad", "Blanco"),
     (12, 25): ("Natividad del Señor", "Solemnidad", "Blanco"),
 }
@@ -170,15 +172,19 @@ FIXED_FEASTS = {
 OBLIGATORY_MEMORIALS = {
     # ── ENERO ──
     (1, 2):   ("Santos Basilio Magno y Gregorio Nacianceno", "Blanco"),
+    (1, 3):   ("Santísimo Nombre de Jesús", "Memoria Libre", "Blanco"),
     (1, 7):   ("San Raimundo de Penyafort", "Memoria Libre", "Blanco"),  # Espana
+    (1, 9):   ("San Eulogio de Córdoba, presbítero y mártir", "Memoria Libre", "Rojo"),
+    (1, 13):  ("San Hilario, obispo y doctor", "Memoria Libre", "Blanco"),
     (1, 17):  ("San Antonio Abad", "Blanco"),
-    (1, 20):  ("San Fabián y San Sebastián, mártires", "Memoria Libre", "Rojo"),
+    (1, 20):  ("San Fabián, papa y mártir / San Sebastián, mártir / Santos Fructuoso, obispo, y Augurio y Eulogio, diáconos, mártires", "Memoria Libre", "Rojo"),
     (1, 21):  ("Santa Inés, virgen y mártir", "Rojo"),
     (1, 22):  ("San Vicente, diácono y mártir", "Rojo"),
     (1, 23):  ("San Ildefonso, obispo", "Blanco"),  # Espana
     (1, 24):  ("San Francisco de Sales", "Blanco"),
     (1, 25):  ("La Conversión de San Pablo", "Fiesta", "Blanco"),
     (1, 26):  ("Santos Timoteo y Tito", "Blanco"),
+    (1, 27):  ("Santa Ángela de Mérici, virgen", "Memoria Libre", "Blanco"),
     (1, 28):  ("Santo Tomás de Aquino", "Blanco"),
     (1, 31):  ("San Juan Bosco", "Blanco"),
     # ── FEBRERO ──
@@ -187,27 +193,33 @@ OBLIGATORY_MEMORIALS = {
     (2, 6):   ("San Pablo Miki y compañeros, mártires", "Rojo"),
     (2, 8):   ("San Jerónimo Emiliani / Santa Josefina Bakhita", "Memoria Libre", "Blanco"),
     (2, 10):  ("Santa Escolástica", "Blanco"),
+    (2, 11):  ("Nuestra Señora de Lourdes", "Memoria Libre", "Blanco"),
     (2, 14):  ("Santos Cirilo y Metodio, patronos de Europa", "Fiesta", "Blanco"),
     (2, 17):  ("Los Siete Santos Fundadores de los Servitas", "Memoria Libre", "Blanco"),
+    (2, 21):  ("San Pedro Damiani, obispo y doctor", "Memoria Libre", "Blanco"),
     (2, 22):  ("La Cátedra de San Pedro", "Fiesta", "Blanco"),
     (2, 23):  ("San Policarpo, obispo y mártir", "Rojo"),
+    (2, 27):  ("San Gregorio de Narek, abad y doctor", "Memoria Libre", "Blanco"),
     # ── MARZO ──
     (3, 4):   ("San Casimiro", "Memoria Libre", "Blanco"),
     (3, 7):   ("Santas Perpetua y Felicidad, mártires", "Rojo"),
     (3, 8):   ("San Juan de Dios", "Memoria Libre", "Blanco"),
     (3, 9):   ("Santa Francisca Romana", "Memoria Libre", "Blanco"),
     (3, 17):  ("San Patricio", "Memoria Libre", "Blanco"),
+    (3, 18):  ("San Cirilo de Jerusalén, obispo y doctor", "Memoria Libre", "Blanco"),
     (3, 23):  ("Santo Toribio de Mogrovejo", "Memoria Libre", "Blanco"),
     # ── ABRIL ──
     (4, 2):   ("San Francisco de Paula", "Memoria Libre", "Blanco"),
     (4, 5):   ("San Vicente Ferrer", "Memoria Libre", "Blanco"),
     (4, 7):   ("San Juan Bautista de La Salle", "Blanco"),
     (4, 11):  ("San Estanislao, obispo y mártir", "Rojo"),
-    (4, 13):  ("San Martín I, papa y mártir", "Memoria Libre", "Rojo"),
+    (4, 13):  ("San Martín I, papa y mártir / San Hermenegildo, mártir", "Memoria Libre", "Rojo"),
+    (4, 21):  ("San Anselmo, obispo y doctor", "Memoria Libre", "Blanco"),
+    (4, 24):  ("San Fidel de Sigmaringa, presbítero y mártir", "Memoria Libre", "Rojo"),
     (4, 26):  ("San Isidoro, obispo y doctor", "Fiesta", "Blanco"),  # Espana
     (4, 23):  ("San Jorge, mártir / San Adalberto", "Memoria Libre", "Rojo"),
     (4, 25):  ("San Marcos, evangelista", "Fiesta", "Rojo"),
-    (4, 28):  ("San Pedro Chanel, mártir", "Memoria Libre", "Rojo"),
+    (4, 28):  ("San Pedro Chanel, mártir / San Luis María Grignion de Montfort, presbítero", "Memoria Libre", "Rojo"),
     (4, 29):  ("Santa Catalina de Siena, virgen y doctora, patrona de Europa", "Fiesta", "Blanco"),
     (4, 30):  ("San Pío V, papa", "Memoria Libre", "Blanco"),
     # ── MAYO ──
@@ -215,42 +227,54 @@ OBLIGATORY_MEMORIALS = {
     (5, 2):   ("San Atanasio, obispo y doctor", "Blanco"),
     (5, 3):   ("Santos Felipe y Santiago, Apóstoles", "Fiesta", "Rojo"),
     (5, 10):  ("San Juan de Ávila", "Blanco"),  # Espana
-    (5, 12):  ("Santos Nereo y Aquileo, mártires", "Memoria Libre", "Rojo"),
+    (5, 12):  ("Santos Nereo y Aquileo, mártires / San Pancracio, mártir", "Memoria Libre", "Rojo"),
     (5, 13):  ("Nuestra Señora de Fátima", "Memoria Libre", "Blanco"),
     (5, 14):  ("San Matías, Apóstol", "Fiesta", "Rojo"),
     (5, 15):  ("San Isidro Labrador", "Blanco"),  # Espana
     (5, 18):  ("San Juan I, papa y mártir", "Memoria Libre", "Rojo"),
     (5, 20):  ("San Bernardino de Siena", "Memoria Libre", "Blanco"),
-    (5, 22):  ("Santa Rita de Casia", "Memoria Libre", "Blanco"),
+    (5, 21):  ("Santos Cristóbal Magallanes, presbítero, y compañeros, mártires", "Memoria Libre", "Rojo"),
+    (5, 22):  ("Santa Rita de Casia / Santa Joaquina Vedruna, religiosa", "Memoria Libre", "Blanco"),
     (5, 25):  ("San Beda el Venerable / San Gregorio VII / Santa M. Magdalena de Pazzi", "Memoria Libre", "Blanco"),
     (5, 26):  ("San Felipe Neri", "Blanco"),
     (5, 27):  ("San Agustín de Canterbury", "Memoria Libre", "Blanco"),
+    (5, 29):  ("San Pablo VI, papa", "Memoria Libre", "Blanco"),
+    (5, 30):  ("San Fernando", "Memoria Libre", "Blanco"),
     (5, 31):  ("La Visitación de la Virgen María", "Fiesta", "Blanco"),
     # ── JUNIO ──
     (6, 1):   ("San Justino, mártir", "Rojo"),
     (6, 2):   ("Santos Marcelino y Pedro, mártires", "Memoria Libre", "Rojo"),
     (6, 3):   ("San Carlos Lwanga y compañeros, mártires", "Rojo"),
     (6, 5):   ("San Bonifacio, obispo y mártir", "Rojo"),
+    (6, 6):   ("San Norberto, obispo", "Memoria Libre", "Blanco"),
     (6, 9):   ("San Efrén, diácono y doctor", "Memoria Libre", "Blanco"),
     (6, 11):  ("San Bernabé, Apóstol", "Rojo"),  # Memoria: primera obligatoria (CEE IV 580)
     (6, 13):  ("San Antonio de Padua", "Blanco"),
+    (6, 15):  ("Santa María Micaela del Santísimo Sacramento, virgen", "Memoria Libre", "Blanco"),
+    (6, 19):  ("San Romualdo, abad", "Memoria Libre", "Blanco"),
     (6, 21):  ("San Luis Gonzaga", "Blanco"),
     (6, 22):  ("San Paulino de Nola / Santos Juan Fisher y Tomás Moro", "Memoria Libre", "Blanco"),
+    (6, 26):  ("San Pelayo, mártir", "Memoria Libre", "Rojo"),
     (6, 27):  ("San Cirilo de Alejandría", "Memoria Libre", "Blanco"),
     (6, 28):  ("San Ireneo, obispo y mártir", "Rojo"),
+    (6, 30):  ("Santos Protomártires de la Santa Iglesia Romana", "Memoria Libre", "Rojo"),
     # ── JULIO ──
     (7, 3):   ("Santo Tomás, Apóstol", "Fiesta", "Rojo"),
     (7, 4):   ("Santa Isabel de Portugal", "Memoria Libre", "Blanco"),
     (7, 5):   ("San Antonio María Zaccaria", "Memoria Libre", "Blanco"),
     (7, 6):   ("Santa María Goretti, virgen y mártir", "Memoria Libre", "Rojo"),
+    (7, 9):   ("Santos Agustín Zhao Rong, presbítero, y compañeros, mártires", "Memoria Libre", "Rojo"),
     (7, 11):  ("San Benito, abad, patrono de Europa", "Fiesta", "Blanco"),
     (7, 13):  ("San Enrique", "Memoria Libre", "Blanco"),
     (7, 14):  ("San Camilo de Lelis", "Memoria Libre", "Blanco"),
     (7, 15):  ("San Buenaventura, obispo y doctor", "Blanco"),
     (7, 16):  ("Nuestra Señora del Carmen", "Blanco"),  # Importante en Espana
+    (7, 20):  ("San Apolinar, obispo y mártir", "Memoria Libre", "Rojo"),
+    (7, 21):  ("San Lorenzo de Brindis, presbítero y doctor", "Memoria Libre", "Blanco"),
     (7, 22):  ("Santa María Magdalena", "Fiesta", "Blanco"),
     (7, 23):  ("Santa Brígida, religiosa, patrona de Europa", "Fiesta", "Blanco"),
     # (7, 25) Santiago Apostol: ver FIXED_FEASTS (Solemnidad en Espana)
+    (7, 24):  ("San Sarbelio Makhlûf, presbítero", "Memoria Libre", "Blanco"),
     (7, 26):  ("Santos Joaquín y Ana", "Blanco"),
     (7, 29):  ("Santa Marta, María y Lázaro", "Blanco"),
     (7, 30):  ("San Pedro Crisólogo", "Memoria Libre", "Blanco"),
@@ -269,7 +293,7 @@ OBLIGATORY_MEMORIALS = {
     (8, 13):  ("Santos Ponciano e Hipólito, mártires", "Memoria Libre", "Rojo"),
     (8, 14):  ("San Maximiliano Kolbe, mártir", "Rojo"),
     (8, 16):  ("San Esteban de Hungría", "Memoria Libre", "Blanco"),
-    (8, 19):  ("San Juan Eudes", "Memoria Libre", "Blanco"),
+    (8, 19):  ("San Juan Eudes / San Ezequiel Moreno Díaz, obispo", "Memoria Libre", "Blanco"),
     (8, 20):  ("San Bernardo, abad y doctor", "Blanco"),
     (8, 21):  ("San Pío X, Papa", "Blanco"),
     (8, 22):  ("Santa María Virgen, Reina", "Blanco"),
@@ -282,34 +306,41 @@ OBLIGATORY_MEMORIALS = {
     (8, 29):  ("Martirio de San Juan Bautista", "Rojo"),
     # ── SEPTIEMBRE ──
     (9, 3):   ("San Gregorio Magno, papa y doctor", "Blanco"),
+    (9, 5):   ("Santa Teresa de Calcuta, virgen", "Memoria Libre", "Blanco"),
     (9, 8):   ("Natividad de la Virgen María", "Fiesta", "Blanco"),
     (9, 9):   ("San Pedro Claver", "Memoria Libre", "Blanco"),
     (9, 12):  ("El Dulce Nombre de María", "Memoria Libre", "Blanco"),
     (9, 13):  ("San Juan Crisóstomo, obispo y doctor", "Blanco"),
     (9, 15):  ("Nuestra Señora de los Dolores", "Blanco"),
     (9, 16):  ("Santos Cornelio y Cipriano, mártires", "Rojo"),
-    (9, 17):  ("San Roberto Belarmino", "Memoria Libre", "Blanco"),
+    (9, 17):  ("San Roberto Belarmino / Santa Hildegarda de Bingen, virgen y doctora", "Memoria Libre", "Blanco"),
     (9, 19):  ("San Jenaro, obispo y mártir", "Memoria Libre", "Rojo"),
     (9, 20):  ("Santos Andrés Kim, Pablo Chong y compañeros, mártires", "Rojo"),
     (9, 21):  ("San Mateo, Apóstol y evangelista", "Fiesta", "Rojo"),
     (9, 23):  ("San Pío de Pietrelcina", "Blanco"),
+    (9, 24):  ("Nuestra Señora de la Merced", "Memoria Libre", "Blanco"),
     (9, 26):  ("Santos Cosme y Damián, mártires", "Memoria Libre", "Rojo"),
     (9, 27):  ("San Vicente de Paúl", "Blanco"),
+    (9, 28):  ("San Wenceslao, mártir / Santos Lorenzo Ruiz y compañeros, mártires", "Memoria Libre", "Rojo"),
     (9, 29):  ("Santos Arcángeles Miguel, Gabriel y Rafael", "Fiesta", "Blanco"),
     (9, 30):  ("San Jerónimo, presbítero y doctor", "Blanco"),
     # ── OCTUBRE ──
     (10, 1):  ("Santa Teresa del Niño Jesús", "Blanco"),
     (10, 2):  ("Santos Ángeles Custodios", "Blanco"),
+    (10, 3):  ("San Francisco de Borja, presbítero", "Memoria Libre", "Blanco"),
     (10, 4):  ("San Francisco de Asís", "Blanco"),
     (10, 6):  ("San Bruno", "Memoria Libre", "Blanco"),
     (10, 7):  ("Nuestra Señora del Rosario", "Blanco"),
+    (10, 8):  ("Santa Faustina Kowalska, virgen", "Memoria Libre", "Blanco"),
     (10, 9):  ("Santos Dionisio y compañeros / San Juan Leonardi", "Memoria Libre", "Rojo"),
+    (10, 10): ("Santo Tomás de Villanueva, obispo", "Memoria Libre", "Blanco"),
+    (10, 11): ("Santa María Soledad Torres Acosta, virgen / San Juan XXIII, papa", "Memoria Libre", "Blanco"),
     (10, 14): ("San Calixto I, papa y mártir", "Memoria Libre", "Rojo"),
-    (10, 15): ("Santa Teresa de Jesús", "Blanco"),  # Espana
+    (10, 15): ("Santa Teresa de Jesús, virgen y doctora", "Fiesta", "Blanco"),  # Espana
     (10, 16): ("Santa Margarita María de Alacoque / Santa Eduvigis", "Memoria Libre", "Blanco"),
     (10, 17): ("San Ignacio de Antioquía, obispo y mártir", "Rojo"),
     (10, 18): ("San Lucas, evangelista", "Fiesta", "Rojo"),
-    (10, 19): ("Santos Juan de Brébeuf, Isaac Jogues y compañeros / San Pablo de la Cruz", "Memoria Libre", "Rojo"),
+    (10, 19): ("Santos Juan de Brébeuf, Isaac Jogues y compañeros / San Pablo de la Cruz / San Pedro de Alcántara, presbítero", "Memoria Libre", "Rojo"),
     (10, 22): ("San Juan Pablo II, papa", "Memoria Libre", "Blanco"),
     (10, 23): ("San Juan de Capistrano", "Memoria Libre", "Blanco"),
     (10, 24): ("San Antonio María Claret", "Memoria Libre", "Blanco"),  # Espana
@@ -317,28 +348,35 @@ OBLIGATORY_MEMORIALS = {
     # ── NOVIEMBRE ──
     (11, 3):  ("San Martín de Porres", "Memoria Libre", "Blanco"),
     (11, 4):  ("San Carlos Borromeo", "Blanco"),
+    (11, 5):  ("Santa Ángela de la Cruz Guerrero González, virgen", "Memoria Libre", "Blanco"),
     (11, 6):  ("Santos Pedro Poveda, Inocencio de la Inmaculada y compañeros, mártires", "Rojo"),  # Espana
-    (11, 9):  ("Dedicación de la Basílica de Letrán", "Fiesta", "Blanco"),
     (11, 10): ("San León Magno, papa y doctor", "Blanco"),
     (11, 11): ("San Martín de Tours, obispo", "Blanco"),
     (11, 12): ("San Josafat, obispo y mártir", "Rojo"),
+    (11, 13): ("San Leandro, obispo", "Memoria Libre", "Blanco"),
     (11, 15): ("San Alberto Magno, obispo y doctor", "Memoria Libre", "Blanco"),
     (11, 16): ("Santa Margarita de Escocia / Santa Gertrudis", "Memoria Libre", "Blanco"),
     (11, 17): ("Santa Isabel de Hungría", "Blanco"),
+    (11, 18): ("Dedicación de las Basílicas de los Santos Pedro y Pablo, apóstoles", "Memoria Libre", "Blanco"),
     (11, 21): ("Presentación de la Virgen María", "Blanco"),
     (11, 22): ("Santa Cecilia, virgen y mártir", "Rojo"),
     (11, 23): ("San Clemente I / San Columbano", "Memoria Libre", "Blanco"),
     (11, 24): ("Santos Andrés Dung-Lac y compañeros, mártires", "Rojo"),
+    (11, 25): ("Santa Catalina de Alejandría, virgen y mártir", "Memoria Libre", "Rojo"),
     (11, 30): ("San Andrés, Apóstol", "Fiesta", "Rojo"),
     # ── DICIEMBRE ──
     (12, 3):  ("San Francisco Javier", "Blanco"),
     (12, 4):  ("San Juan Damasceno", "Memoria Libre", "Blanco"),
     (12, 6):  ("San Nicolás, obispo", "Memoria Libre", "Blanco"),
     (12, 7):  ("San Ambrosio, obispo y doctor", "Blanco"),
+    (12, 9):  ("San Juan Diego Cuauhtlatoatzin", "Memoria Libre", "Blanco"),
+    (12, 10): ("Nuestra Señora de Loreto / Santa Eulalia de Mérida, virgen y mártir", "Memoria Libre", "Blanco"),
     (12, 11): ("San Dámaso I, papa", "Memoria Libre", "Blanco"),
     (12, 12): ("Nuestra Señora de Guadalupe", "Memoria Libre", "Blanco"),
     (12, 13): ("Santa Lucía, virgen y mártir", "Rojo"),
     (12, 14): ("San Juan de la Cruz", "Blanco"),
+    (12, 21): ("San Pedro Canisio, presbítero y doctor", "Memoria Libre", "Blanco"),
+    (12, 23): ("San Juan de Kety, presbítero", "Memoria Libre", "Blanco"),
     (12, 26): ("San Esteban, protomártir", "Fiesta", "Rojo"),
     (12, 27): ("San Juan, Apóstol y evangelista", "Fiesta", "Blanco"),
     (12, 28): ("Santos Inocentes, mártires", "Fiesta", "Rojo"),
@@ -389,14 +427,11 @@ def advent_start(year: int) -> date:
 
 
 def baptism_of_lord(year: int) -> date:
-    """Bautismo del Senor: domingo despues de Epifania (6 ene).
-    Si Epifania cae en domingo, Bautismo = lunes siguiente."""
+    """Bautismo del Senor: «Domingo después del 6 de enero» (Leccionario I, 21).
+    Si el 6 cae en domingo, el Bautismo es el 13. El lunes solo vale donde la
+    Epifania se traslada al domingo 7 u 8, y en Espana siempre es el dia 6."""
     epi = date(year, 1, 6)
-    if epi.isoweekday() == 7:  # Epiphany is Sunday
-        return epi + timedelta(days=1)
-    # Next Sunday after Jan 6
-    days_to_sun = 7 - epi.isoweekday()
-    return epi + timedelta(days=days_to_sun)
+    return epi + timedelta(days=7 - epi.isoweekday() % 7)
 
 
 def week_of(start: date, current: date) -> int:
@@ -436,6 +471,9 @@ def get_ot_week_after_pentecost(d: date, year: int) -> int:
     return max(1, 34 - weeks_to_ck)
 
 
+TEMPORAS = "Témporas de acción de gracias y de petición"
+
+
 def movable_feasts(year: int) -> dict:
     """Fiestas moviles que dependen de Pascua."""
     e = easter(year)
@@ -464,6 +502,13 @@ def movable_feasts(year: int) -> dict:
     # BVM Madre de la Iglesia: lunes despues de Pentecostes (desde 2018)
     bvm_madre = pent + timedelta(days=1)
     feasts[bvm_madre] = ("Bienaventurada Virgen María, Madre de la Iglesia", "Memoria Obligatoria", "Blanco")
+
+    # Temporas de accion de gracias y de peticion: 5 de octubre, o el 6 si el 5 es
+    # domingo (Leccionario IV, 651bis). Memoria obligatoria con lecturas propias.
+    temporas = date(year, 10, 5)
+    if temporas.isoweekday() == 7:
+        temporas += timedelta(days=1)
+    feasts[temporas] = (TEMPORAS, "Memoria Obligatoria", "Blanco")
 
     # Cristo Rey: ultimo domingo del TO (34a semana) = domingo antes de Adviento
     adv = advent_start(year)
@@ -751,11 +796,9 @@ def calculate(d: date) -> dict:
                     result["name"] = f"{day_name} de la {roman(week_num)} Semana de Cuaresma"
                     result["rank"] = "Feria"
 
-            # Memorias suprimidas en Cuaresma, pero Fiestas se celebran
-            if key in OBLIGATORY_MEMORIALS:
-                mem_name, mem_rank, _ = parse_memorial(OBLIGATORY_MEMORIALS[key])
-                if mem_rank != "Fiesta":
-                    result["memorial_note"] = f"Memoria suprimida en Cuaresma: {mem_name}"
+            # En Cuaresma el santo solo se conmemora (Fiestas se celebran)
+            if key in OBLIGATORY_MEMORIALS and not is_sunday and d != ash_wed:
+                conmemorar(result, OBLIGATORY_MEMORIALS[key])
 
     # -- Pascua --
     elif e <= d <= pent:
@@ -809,9 +852,7 @@ def calculate(d: date) -> dict:
                 result["rank"] = "Feria privilegiada"
                 # Suppress obligatory memorials (Art.59 III.9) — Fiestas still prevail
                 if key in OBLIGATORY_MEMORIALS:
-                    mem_name, mem_rank, _ = parse_memorial(OBLIGATORY_MEMORIALS[key])
-                    if mem_rank != "Fiesta":
-                        result["memorial_note"] = f"Memoria suprimida en feria privilegiada: {mem_name}"
+                    conmemorar(result, OBLIGATORY_MEMORIALS[key])
             else:
                 # Ordinary Advent ferias (before Dec 17): memorials appear normally
                 if key in OBLIGATORY_MEMORIALS:
@@ -830,20 +871,19 @@ def calculate(d: date) -> dict:
             result["name"] = "Natividad del Señor"
             result["rank"] = "Solemnidad"
         elif m == 12 and 26 <= day <= 31:
-            # Octava de Navidad
-            if key in OBLIGATORY_MEMORIALS:
+            # Octava de Navidad: el dia manda; el santo de los dias 29 y 31 solo se
+            # conmemora (CLP de la CEE: «Día V dentro de la Octava… o Santo Tomás
+            # Becket, conmemoración»), en blanco y con las lecturas del dia.
+            result["name"] = f"Día {day - 24} de la Octava de Navidad"
+            result["rank"] = "Feria"
+            if key in OBLIGATORY_MEMORIALS and not is_sunday:
                 mem_name, mem_rank, mem_color = parse_memorial(OBLIGATORY_MEMORIALS[key])
-                is_feast = mem_rank == "Fiesta"
-                result["name"] = mem_name
-                result["rank"] = "Fiesta" if is_feast else "Feria"
-                result["color"] = mem_color if is_feast else "Blanco"
-                if not is_feast:
-                    result["memorial"] = mem_name
-                    result["memorial_rank"] = mem_rank
-                    result["memorial_color"] = mem_color
-            else:
-                result["name"] = f"Día {day - 24} de la Octava de Navidad"
-                result["rank"] = "Feria"
+                if mem_rank == "Fiesta":
+                    result["name"] = mem_name
+                    result["rank"] = "Fiesta"
+                    result["color"] = mem_color
+                else:
+                    conmemorar(result, OBLIGATORY_MEMORIALS[key])
             # Sagrada Familia: domingo en la Octava de Navidad
             if is_sunday:
                 result["name"] = "La Sagrada Familia de Jesús, María y José"
@@ -925,6 +965,15 @@ def calculate(d: date) -> dict:
                 result["rank"] = "Fiesta"
                 result["color"] = mem_color
 
+        # Santa Maria en sabado: memoria libre de los sabados del Tiempo Ordinario
+        # sin memoria obligatoria, fiesta ni solemnidad (Normas Universales 15).
+        if wd == 6 and result["rank"] == "Feria" and result.get("memorial_rank") in (None, "Memoria Libre"):
+            otras = result.get("memorial")
+            result["memorial"] = f"{otras} / {SANTA_MARIA_SABADO}" if otras else SANTA_MARIA_SABADO
+            result["memorial_rank"] = "Memoria Libre"
+            result.setdefault("memorial_color", "Blanco")
+            result["readings_source"] = "feriales"
+
     # ── Post-procesado: Fiestas prevalecen sobre ferias no privilegiadas ──
     if key in OBLIGATORY_MEMORIALS and not is_sunday and result.get("season") != "Tiempo Ordinario":
         mem_name, mem_rank, mem_color = parse_memorial(OBLIGATORY_MEMORIALS[key])
@@ -955,6 +1004,19 @@ def determine_season(d: date, e: date, ash_wed: date, pent: date,
     if (d.month == 12 and d.day >= 25) or (d.month == 1 and d <= baptism):
         return "Tiempo de Navidad"
     return "Tiempo Ordinario"
+
+
+SANTA_MARIA_SABADO = "Santa María en sábado"
+
+
+def conmemorar(result: dict, mem: tuple) -> None:
+    """Ferias de Cuaresma, del 17 al 24 de diciembre y Octava de Navidad: el CLP da
+    al santo como «conmemoración»: el color y las lecturas son los del dia."""
+    nombre, rango, _ = parse_memorial(mem)
+    if rango != "Fiesta":
+        result["memorial"] = nombre
+        result["memorial_rank"] = "Conmemoración"
+        result["memorial_color"] = result["color"]
 
 
 def parse_memorial(mem: tuple) -> tuple:
@@ -1268,6 +1330,25 @@ def is_empty_reading(r) -> bool:
 
 
 def lookup_readings(result: dict, cache=None) -> dict | None:
+    """Lecturas del dia. En una fiesta entre semana, «antes del Evangelio se ha de
+    elegir una sola lectura» (Leccionario I, 17; en el IV, la epistola de la
+    Presentacion, la Transfiguracion, la Cruz y Letran es «opción 2» de la primera
+    y solo «En domingo» segunda): la segunda guardada sale como primera_alt.
+    """
+    lec = _lookup_readings(result, cache)
+    if (lec and result.get("rank") == "Fiesta" and result.get("day_name") != "Domingo"
+            and "primera_alt" not in lec and not is_empty_reading(lec.get("segunda"))):
+        una = {}
+        for k, v in lec.items():
+            if k != "segunda":
+                una[k] = v
+            if k == "primera":
+                una["primera_alt"] = lec["segunda"]
+        return una
+    return lec
+
+
+def _lookup_readings(result: dict, cache=None) -> dict | None:
     """Maps calculate() result to leccionario readings.
 
     `cache` lets callers inject an alternate leccionario (e.g. the Basque
@@ -1289,7 +1370,8 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
     # 1. Santos with proper readings (Fiestas only)
     # Skip for movable memorials (their date doesn't match any fixed santos entry)
     if memorial and readings_source == "propias" and memorial not in MOVABLE_MEMORIAL_GOSPEL:
-        key = f"{d.month:02d}-{d.day:02d}"
+        # Las Témporas pasan al 6 si el 5 es domingo; su entrada es siempre 10-05.
+        key = "10-05" if memorial == TEMPORAS else f"{d.month:02d}-{d.day:02d}"
         if key in lec.get("santos", {}):
             santo = lec["santos"][key]
             # Only return if it has actual reading text (not just refs)
@@ -1375,10 +1457,11 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
                         if k in evangelio_data:
                             merged[k] = evangelio_data[k]
                 if any(k in merged for k in ('primera', 'evangelio')):
-                    # Memorial gospel override: when a memorial has proper readings
-                    # use the saint's gospel over the ferial one.
-                    # Saints with comun_ref only override if evangelio_propio is set
-                    # (e.g., Teresa de Jesús, Marta/María/Lázaro, Vianney, Kolbe).
+                    # El evangelio del santo solo sustituye al de la feria donde el
+                    # Leccionario IV dice «En esta memoria el Evangelio es obligatorio»
+                    # (evangelio_propio: Marta, Martirio de San Juan Bautista, Dolores,
+                    # Ángeles Custodios). En las demás, «Ordinariamente, lecturas de la
+                    # feria» (Joaquín y Ana, Vianney, Paulino de Nola, Isidro).
                     if memorial and readings_source == "feriales":
                         santos_key = f"{d.month:02d}-{d.day:02d}"
                         santo = lec.get("santos", {}).get(santos_key, {})
@@ -1390,7 +1473,7 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
                             for k in ('primera', 'primera_alt', 'salmo'):
                                 if isinstance(santo.get(k), dict) and santo[k].get("texto"):
                                     merged[k] = santo[k]
-                        elif not santo.get("comun_ref") or santo.get("evangelio_propio"):
+                        elif santo.get("evangelio_propio"):
                             santo_ev = santo.get("evangelio")
                             if isinstance(santo_ev, dict) and santo_ev.get("cita"):
                                 merged["evangelio"] = santo_ev
