@@ -1364,14 +1364,14 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
             if primera_salmo or evangelio_data:
                 merged = {}
                 if primera_salmo:
-                    for k in ('primera', 'salmo', 'day_name'):
+                    for k in ('primera', 'primera_alt', 'salmo', 'day_name'):
                         if k in primera_salmo:
                             merged[k] = primera_salmo[k]
                 if evangelio_data:
                     # La aclamación va con el evangelio ferial (igual en año
                     # par e impar); si un memorial cambia el evangelio, abajo
                     # se cambia o se quita con él.
-                    for k in ('aclamacion', 'evangelio'):
+                    for k in ('aclamacion', 'evangelio', 'evangelio_alt'):
                         if k in evangelio_data:
                             merged[k] = evangelio_data[k]
                 if any(k in merged for k in ('primera', 'evangelio')):
@@ -1386,13 +1386,17 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
                             # «En esta memoria la primera lectura es obligatoria.
                             # El Evangelio, ordinariamente, de la feria» (Timoteo
                             # y Tito, Bernabé): primera y su salmo del santo.
-                            for k in ('primera', 'salmo'):
+                            merged.pop('primera_alt', None)   # la opción 2 viaja con su primera
+                            for k in ('primera', 'primera_alt', 'salmo'):
                                 if isinstance(santo.get(k), dict) and santo[k].get("texto"):
                                     merged[k] = santo[k]
                         elif not santo.get("comun_ref") or santo.get("evangelio_propio"):
                             santo_ev = santo.get("evangelio")
                             if isinstance(santo_ev, dict) and santo_ev.get("cita"):
                                 merged["evangelio"] = santo_ev
+                                merged.pop("evangelio_alt", None)
+                                if (santo.get("evangelio_alt") or {}).get("cita"):
+                                    merged["evangelio_alt"] = santo["evangelio_alt"]
                                 # La aclamación ferial no casa con otro evangelio.
                                 santo_acl = santo.get("aclamacion")
                                 if isinstance(santo_acl, dict) and santo_acl.get("texto"):
@@ -1407,6 +1411,7 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
                         mov_ev = (MOVABLE_MEMORIAL_GOSPEL_EU if eu else MOVABLE_MEMORIAL_GOSPEL).get(memorial)
                         if mov_ev:
                             merged["evangelio"] = mov_ev
+                            merged.pop("evangelio_alt", None)
                             mov_acl = (MOVABLE_MEMORIAL_ACLAMACION_EU if eu
                                        else MOVABLE_MEMORIAL_ACLAMACION).get(memorial)
                             if mov_acl:
@@ -1449,6 +1454,9 @@ def format_readings(readings: dict) -> str:
         lines.append(f"  {label:14s} {cita}")
         if titulo:
             lines.append(f"  {'':14s} {titulo}")
+        alt = readings.get(f"{key}_alt")          # dos opciones en la CEE: se dicen las dos (21-XII, Pascua…)
+        if isinstance(alt, dict) and alt.get('cita'):
+            lines.append(f"  {'  o bien':14s} {alt['cita']}")
 
     lines.append("  " + "-" * 50)
     return "\n".join(lines)

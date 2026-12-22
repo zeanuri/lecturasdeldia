@@ -10593,6 +10593,11 @@
       "19_viernes": {
         "day_name": "VIERNES DE LA DECIMONOVENA SEMANA",
         "primera": {
+          "cita": "Ez 16, 1-15. 60. 63",
+          "texto": "Me fue dirigida esta palabra del Señor:\n«Hijo de hombre, hazle conocer sus acciones detestables a Jerusalén.\nDi: “Esto dice el Señor Dios, a Jerusalén. Por tu origen y tu nacimiento eres cananea: tu padre era amorreo y tu madre hitita. Así fue tu nacimiento: El día en que naciste, no te cortaron el cordón, no te lavaron con agua para purificarte, ni te friccionaron con sal, ni te envolvieron en pañales. Nadie se apiadó de ti ni hizo por compasión nada de todo esto, sino que por aversión te arrojaron a campo abierto el día que naciste.\nYo pasaba junto a ti y te vi revolviéndote en tu sangre, y te dije: Sigue viviendo, tú que yaces en tu sangre, sigue viviendo.\nTe hice crecer como un brote del campo. Tú creciste, te hiciste grande, llegaste a la edad del matrimonio. Tus senos se afirmaron y te brotó el vello, pero continuabas completamente desnuda.\nPasé otra vez a tu lado, te vi en la edad del amor; extendí mi manto sobre ti para cubrir tu desnudez. Con juramento hice alianza contigo –oráculo del Señor Dios– y fuiste mía.\nTe lavé con agua, te limpié la sangre que te cubría y te ungí con aceite. Te puse vestiduras bordadas, te calcé zapatos de cuero fino, te ceñí de lino, te revestí de seda.\nTe engalané con joyas: te puse pulseras en los brazos y un collar en tu cuello. Te puse un anillo en la nariz, pendientes en tus orejas y una magnífica diadema en tu cabeza.\nLucías joyas de oro y plata, vestidos de lino, seda y bordado; comías flor de harina, miel y aceite; estabas cada vez más bella y llegaste a ser como una reina.\nSe difundió entre las naciones paganas la fama de tu belleza, perfecta con los atavíos que yo había puesto sobre ti –oráculo del Señor Dios–. Pero tú, confiada en tu belleza, te prostituiste; valiéndote de tu fama, prodigaste tus favores y te entregaste a todo el que pasaba.\nCon todo, yo me acordaré de mi alianza contigo en los días de tu juventud, y estableceré contigo una alianza eterna, para que te acuerdes y te avergüences y no te atrevas nunca más a abrir la boca por tu oprobio, cuando yo te perdone todo lo que hiciste –oráculo del Señor Dios–».",
+          "titulo": "Eras perfecta con los atavíos que yo había puesto sobre ti; y te prostituiste"
+        },
+        "primera_alt": {
           "titulo": "Me acordaré de mi alianza contigo, y tú te avergonzarás",
           "cita": "Ez 16, 59-63",
           "texto": "Esto dice el Señor:\n«Actuaré contigo, Jerusalén, conforme a tus acciones, pues menospreciaste el juramento y quebrantaste la alianza.\nCon todo, yo me acordaré de mi alianza contigo en los días de tu juventud, y estableceré contigo una alianza eterna.\nTe acordarás de tu conducta y te avergonzarás al acoger a tus hermanas mayores y a las menores, pues yo te las daré como hijas, pero no en virtud de tu alianza.\nYo estableceré mi alianza contigo y reconocerás que yo soy el Señor, para que te acuerdes y te avergüences y no te atrevas nunca más a abrir la boca por tu oprobio, cuando yo te perdone todo lo que hiciste –oráculo del Señor Dios–»."
@@ -14919,6 +14924,11 @@
     "navidad_21_dic": {
       "day_name": "21\tDE DICIEMBRE",
       "primera": {
+        "titulo": "He aquí mi amado, llega saltando por los montes",
+        "cita": "Cant 2, 8-14",
+        "texto": "¡La voz de mi amado!\nVedlo, aquí llega,\nsaltando por los montes,\nbrincando por las colinas.\nEs mi amado un gamo,\nparece un cervatillo.\nVedlo parado tras la cerca,\nmirando por la ventana,\natisbando por la celosía.\nHabla mi amado y me dice:\n«Levántate, amada mía,\nhermosa mía y ven.\nMira, el invierno ya ha pasado,\nlas lluvias cesaron, se han ido.\nBrotan las flores en el campo,\nllega la estación de la poda,\nel arrullo de la tórtola\nse oye en nuestra tierra.\nEn la higuera despuntan las yemas,\nlas viñas en flor exhalan su perfume.\nLevántate, amada mía,\nhermosa mía, y vente.\nPaloma mía, en las oquedades de la roca,\nen el escondrijo escarpado,\ndéjame ver tu figura,\ndéjame escuchar tu voz:\nes muy dulce tu voz\ny fascinante tu figura»."
+      },
+      "primera_alt": {
         "titulo": "El rey de Israel, el Señor, está en medio de ti",
         "cita": "Sof 3, 14-18a",
         "texto": "Alégrate hija de Sion, grita de gozo Israel,\nregocíjate y disfruta con todo tu ser, hija de Jerusalén.\nEl Señor ha revocado tu sentencia,\nha expulsado a tu enemigo.\nEl rey de Israel, el Señor,\nestá en medio de ti,\nno temas mal alguno.\nAquel día se dirá a Jerusalén:\n«¡No temas! ¡Sion, no desfallezcas!».\nEl Señor tu Dios está en medio de ti,\nvaliente y salvador;\nse alegra y goza contigo,\nte renueva con su amor;\nexulta y se alegra contigo\ncomo en día de fiesta."
@@ -17321,6 +17331,11 @@
       "saint_name": "LA CONVERSIÓN",
       "rank": "Fiesta",
       "primera": {
+        "cita": "Hch 22, 3-16",
+        "texto": "En aquellos días, dijo Pablo al pueblo:\n«Yo soy judío, nacido en Tarso de Cilicia, pero educado en esta ciudad; me formé a los pies de Gamaliel en la exacta observancia de la ley de nuestros padres; he servido a Dios con tanto celo como vosotros mostráis hoy. Yo perseguí a muerte este Camino, encadenando y metiendo en la cárcel a hombres y mujeres, como pueden atestiguar en favor mío el sumo sacerdote y todo el consejo de los ancianos. Ellos me dieron cartas para los hermanos de Damasco, y me puse en camino con el propósito de traerme encadenados a Jerusalén a los que encontrase allí, para que los castigaran.\nPero yendo de camino, cerca ya de Damasco, hacia mediodía, de repente una gran luz del cielo me envolvió con su resplandor; caí por tierra y oí una voz que me decía:\n“Saúl, Saúl, ¿por qué me persigues?”.\nYo pregunté:\n“¿Quién eres, Señor?”.\nY me dijo:\n“Yo soy Jesús el Nazareno a quien tú persigues”.\nMis compañeros vieron el resplandor, pero no oyeron la voz que me hablaba.\nYo pregunté:\n“¿Qué debo hacer, Señor?”.\nEl Señor me respondió:\n“Levántate, continúa el camino hasta Damasco, y allí te dirán todo lo que está determinado que hagas”.\nComo yo no veía, cegado por el resplandor de aquella luz, mis compañeros me llevaron de la mano a Damasco.\nUn cierto Ananías, hombre piadoso según la ley, recomendado por el testimonio de todos los judíos residentes en la ciudad, vino a verme, se puso a mi lado y me dijo:\n“Saúl, hermano, recobra la vista”.\nInmediatamente recobré la vista y lo vi.\nÉl me dijo:\n“El Dios de nuestros padres te ha elegido para que conozcas su voluntad, veas al Justo y escuches la voz de sus labios, porque vas a ser su testigo ante todos los hombres de lo que has visto y oído. Ahora, ¿qué te detiene? Levántate, recibe el bautismo y lava tus pecados invocando su nombre”».",
+        "titulo": "Levántate, recibe el bautismo y lava tus pecados invocando el nombre de Jesús"
+      },
+      "primera_alt": {
         "titulo": "Allí se te dirá lo que tienes que hacer",
         "texto": "En aquellos días, Saulo, respirando todavía amenazas de muerte contra los discípulos del Señor, se presentó al sumo sacerdote y le pidió cartas para las sinagogas de Damasco, autorizándolo a traerse encadenados a Jerusalén a los que descubriese que pertenecían al Camino, hombres y mujeres.\nMientras caminaba, cuando ya estaba cerca de Damasco, de repente una luz celestial lo envolvió con su resplandor. Cayó a tierra y oyó una voz que le decía:\n«Saúl, Saúl, ¿por qué me persigues?».\nDijo él:\n«¿Quién eres, Señor?».\nRespondió:\n«Soy Jesús, a quien tú persigues. Pero levántate, entra en la ciudad, y allí se te dirá lo que tienes que hacer».\nSus compañeros de viaje se quedaron mudos de estupor, porque oían la voz, pero no veían a nadie. Saulo se levantó del suelo, y, aunque tenía los ojos abiertos, no veía nada. Lo llevaron de la mano hasta Damasco. Allí estuvo tres días ciego, sin comer ni beber.\nHabía en Damasco un discípulo, que se llamaba Ananías. El Señor lo llamó en una visión:\n«Ananías».\nRespondió él:\n«Aquí estoy, Señor».\nEl Señor le dijo:\n«Levántate y ve a la calle llamada Recta, y pregunta en casa de Judas por un tal Saulo de Tarso. Mira, está orando, y ha visto en visión a un cierto Ananías que entra y le impone las manos para que recobre la vista».\nAnanías contestó:\n«Señor, he oído a muchos hablar de ese individuo y del daño que ha hecho a tus santos en Jerusalén, y que aquí tiene autorización de los sumos sacerdotes para llevarse presos a todos los que invocan tu nombre».\nEl Señor le dijo:\n«Anda, ve; que ese hombre es un instrumento elegido por mí para llevar mi nombre a pueblos y reyes, y a los hijos de Israel. Yo le mostraré lo que tiene que sufrir por mi nombre».\nSalió Ananías, entró en la casa, le impuso las manos y dijo:\n«Hermano Saulo, el Señor Jesús, que se te apareció cuando venías por el camino, me ha enviado para que recobres la vista y seas lleno de Espíritu Santo».\nInmediatamente se le cayeron de los ojos una especie de escamas, y recobró la vista. Se levantó, y fue bautizado. Comió, y recobró las fuerzas.\nSe quedó unos días con los discípulos de Damasco, y luego se puso a anunciar en las sinagogas que Jesús es el Hijo de Dios.\nLos oyentes quedaban pasmados y comentaban:\n«¿No es este el que hacía estragos en Jerusalén con los que invocan ese nombre? Y ¿no había venido aquí precisamente para llevárselos encadenados a los sumos sacerdotes?».\nPero Pablo cobraba cada vez más ánimo y tenía confundidos a los judíos de Damasco, demostrando que Jesús es el Mesías.",
         "cita": "Hch 9, 1-22"
@@ -17345,6 +17360,11 @@
       "date": "26\tde enero",
       "saint_name": "San Timoteo y san Tito, obispos Memoria",
       "primera": {
+        "cita": "2 Tim 1, 1-8",
+        "texto": "Pablo, apóstol de Cristo Jesús por voluntad de Dios para anunciar la promesa de vida que hay en Cristo Jesús, a Timoteo, hijo querido: gracia, misericordia y paz de parte de Dios Padre y de Cristo Jesús, Señor nuestro.\nDoy gracias a Dios, a quien sirvo, como mis antepasados, con conciencia limpia, porque te tengo siempre presente en mis oraciones noche y día.\nAl acordarme de tus lágrimas, ansío verte, para llenarme de alegría. Evoco el recuerdo de tu fe sincera, la que arraigó primero en tu abuela Loide y en tu madre Eunice, y estoy seguro que también en ti.\nPor esta razón te recuerdo que reavives el don de Dios que hay en ti por la imposición de mis manos, pues Dios no nos ha dado un espíritu de cobardía, sino de fortaleza, de amor y de templanza.\nAsí pues, no te avergüences del testimonio de nuestro Señor ni de mí, su prisionero; antes bien, toma parte en los padecimientos por el Evangelio, según la fuerza de Dios.",
+        "titulo": "Evoco el recuerdo de tu fe sincera"
+      },
+      "primera_alt": {
         "titulo": "A Tito, verdadero hijo en la fe que compartimos",
         "cita": "Tit 1, 1-5",
         "texto": "Pablo, siervo de Dios y apóstol de Jesucristo, para suscitar la fe de los elegidos de Dios y el conocimiento de la verdad, que, de acuerdo con la piedad, lleva a la esperanza de la vida eterna; esta fue prometida antes de los siglos por Dios, que nunca miente; al llegar el tiempo apropiado, él manifestó su palabra por la predicación que me fue confiada según el mandato de Dios nuestro Salvador, a Tito, verdadero hijo en la fe que compartimos: gracia y paz de parte de Dios Padre y de Cristo Jesús, Salvador nuestro.\nMi intención al dejarte en Creta era que acabaras de organizar lo que aún faltaba por hacer y constituyeses presbíteros en cada ciudad, siguiendo las instrucciones que te di."
@@ -17772,6 +17792,11 @@
         "texto": "Hermanos:\nNo por la ley sino por la justicia de la fe recibieron Abrahán y su descendencia la promesa de que iba a ser heredero del mundo.\nPor eso depende de la fe, para que sea según gracia; de este modo, la promesa está asegurada para toda la descendencia, no solamente para la que procede de la ley, sino también para la que procede de la fe de Abrahán, que es padre de todos nosotros.\nSegún está escrito: «Te he constituido padre de muchos pueblos»; la promesa está asegurada ante aquel en quien creyó, el Dios que da vida a los muertos y llama a la existencia lo que no existe.\nApoyado en la esperanza, creyó contra toda esperanza que llegaría a ser padre de muchos pueblos, de acuerdo con lo que se le había dicho:\n«Así será tu descendencia».\nPor lo cual le fue contado como justicia."
       },
       "evangelio": {
+        "cita": "Mt 1, 16. 18-21. 24a",
+        "texto": "Jacob engendró a José, el esposo de María, de la cual nació Jesús, llamado Cristo.\nLa generación de Jesucristo fue de esta manera:\nMaría, su madre, estaba desposada con José y, antes de vivir juntos, resultó que ella esperaba un hijo por obra del Espíritu Santo.\nJosé, su esposo, como era justo y no quería difamarla, decidió repudiarla en privado. Pero, apenas había tomado esta resolución, se le apareció en sueños un ángel del Señor que le dijo:\n«José, hijo de David, no temas acoger a María, tu mujer, porque la criatura que hay en ella viene del Espíritu Santo. Dará a luz un hijo y tú le pondrás por nombre Jesús, porque él salvará a su pueblo de sus pecados».\nCuando José se despertó, hizo lo que le había mandado el ángel del Señor.",
+        "titulo": "José hizo lo que le había mandado el ángel del Señor"
+      },
+      "evangelio_alt": {
         "titulo": "Tu padre y yo te buscábamos angustiados",
         "cita": "Lc 2, 41-51a",
         "texto": "Los padres de Jesús solían ir cada año a Jerusalén por la fiesta de la Pascua.\nCuando Jesús cumplió doce años, subieron a la fiesta según la costumbre y, cuando terminó, se volvieron; pero el niño Jesús se quedó en Jerusalén, sin que lo supieran sus padres.\nEstos, creyendo que estaba en la caravana, anduvieron el camino de un día y se pusieron a buscarlo entre los parientes y conocidos; al no encontrarlo, se volvieron a Jerusalén buscándolo.\nY sucedió que, a los tres días, lo encontraron en el templo, sentado en medio de los maestros, escuchándolos y haciéndoles preguntas. Todos los que le oían quedaban asombrados de su talento y de las respuestas que daba.\nAl verlo, se quedaron atónitos, y le dijo su madre:\n«Hijo, ¿por qué nos has tratado así? Tu padre y yo te buscábamos angustiados».\nÉl les contestó:\n«¿Por qué me buscabais? ¿No sabíais que yo debía estar en las cosas de mi Padre?».\nPero ellos no comprendieron lo que les dijo.\nÉl bajó con ellos y fue a Nazaret y estaba sujeto a ellos."
@@ -18076,6 +18101,11 @@
       "date": "1\tde mayo San José, obrero",
       "saint_name": "El evangelio de esta memoria es propio.",
       "primera": {
+        "cita": "Gen 1, 26 — 2, 3",
+        "texto": "Dijo Dios:\n«Hagamos al hombre a nuestra imagen y semejanza; que domine los peces del mar, las aves del cielo, los ganados y los reptiles de la tierra».\nY creó Dios al hombre a su imagen, a imagen de Dios lo creó, varón y mujer los creó.\nDios los bendijo; y les dijo Dios:\n«Sed fecundos y multiplicaos, llenad la tierra y sometedla; dominad los peces del mar, las aves del cielo y todos los animales que se mueven sobre la tierra».\nY dijo Dios:\n«Mirad, os entrego todas las hierbas que engendran semilla sobre la superficie de la tierra y todos los árboles frutales que engendran semilla: os servirán de alimento. Y la hierba verde servirá de alimento a todas las fieras de la tierra, a todas las aves del cielo, a todos los reptiles de la tierra y a todo ser que respira».\nY así fue.\nVio Dios todo lo que había hecho, y era muy bueno.\nPasó una tarde, pasó una mañana: el día sexto.\nAsí quedaron concluidos el cielo, la tierra y todo el universo.\nY habiendo concluido el día séptimo la obra que había hecho, descansó el día séptimo de toda la obra que había hecho.\nY bendijo Dios el día séptimo y lo consagró, porque en él descansó de toda la obra que Dios había hecho cuando creó.",
+        "titulo": "Llenad la tierra y sometedla"
+      },
+      "primera_alt": {
         "titulo": "Lo que hacéis, hacedlo con toda el alma, como para servir al Señor, y no a los hombres",
         "cita": "Col 3, 14-15. 17. 23-24",
         "texto": "Hermanos:\nPor encima de todo, el amor, que es el vínculo de la unidad perfecta.\nQue la paz de Cristo reine en vuestro corazón: a ella habéis sido convocados en un solo cuerpo.\nSed también agradecidos.\nY todo lo que de palabra o de obra realicéis, sea todo en nombre de Jesús, dando gracias a Dios Padre por medio de él.\nLo que hacéis, hacedlo con toda el alma, como para servir al Señor, y no a los hombres: sabiendo que recibiréis del Señor en recompensa la herencia. Servid a Cristo Señor."
@@ -18925,6 +18955,11 @@
       "date": "22\tde julio",
       "saint_name": "Santa María Magdalena Memoria",
       "primera": {
+        "cita": "Cant 3, 1-4b",
+        "texto": "Esto dice la esposa:\n«En mi lecho, por la noche,\nbuscaba al amor de mi alma;\nlo buscaba, y no lo encontraba.\n“Me levantaré y rondaré por la ciudad,\npor las calles y las plazas,\nbuscaré al amor de mi alma”.\nLo busqué y no lo encontré.\nMe encontraron los centinelas\nque hacen la ronda por la ciudad.\n“¿Habéis visto al amor de mi alma?”.\nEn cuanto los hube pasado,\nencontré al amor de mi alma».",
+        "titulo": "Encontré al amor de mi alma"
+      },
+      "primera_alt": {
         "titulo": "Ahora ya no conocemos a Cristo según la carne",
         "cita": "2 Cor 5, 14-17",
         "texto": "Hermanos:\nNos apremia el amor de Cristo al considerar que, si uno murió por todos, todos murieron.\nY Cristo murió por todos, para que los que viven ya no vivan para sí, sino para el que murió y resucitó por ellos.\nDe modo que nosotros desde ahora no conocemos a nadie según la carne; si alguna vez conocimos a Cristo según la carne, ahora ya no lo conocemos así.\nPor tanto, si alguno está en Cristo es una criatura nueva. Lo viejo ha pasado, ha comenzado lo nuevo."
@@ -19033,6 +19068,11 @@
         "Del Común de santos y santas, p. 390."
       ],
       "evangelio": {
+        "cita": "Jn 11, 19-27",
+        "texto": "En aquel tiempo, muchos judíos habían ido a ver a Marta y a María para darles el pésame por su hermano.\nCuando Marta se enteró de que llegaba Jesús, salió a su encuentro, mientras María se quedó en casa. Y dijo Marta a Jesús:\n«Señor, si hubieras estado aquí no habría muerto mi hermano. Pero aún ahora sé que todo lo que pidas a Dios, Dios te lo concederá».\nJesús le dijo:\n«Tu hermano resucitará».\nMarta respondió:\n«Sé que resucitará en la resurrección en el último día».\nJesús le dijo:\n«Yo soy la resurrección y la vida: el que cree en mí, aunque haya muerto, vivirá; y el que está vivo y cree en mí, no morirá para siempre. ¿Crees esto?».\nElla le contestó:\n«Sí, Señor: yo creo que tú eres el Cristo, el Hijo de Dios, el que tenía que venir al mundo».",
+        "titulo": "Creo que tú eres el Cristo, el Hijo de Dios"
+      },
+      "evangelio_alt": {
         "titulo": "Marta, Marta, andas inquieta y preocupada con muchas cosas",
         "texto": "En aquel tiempo, entró Jesús en una aldea, y una mujer llamada Marta lo recibió en su casa.\nEsta tenía una hermana llamada María, que, sentada junto a los pies del Señor, escuchaba su palabra.\nMarta, en cambio, andaba muy afanada con los muchos servicios; hasta que, acercándose, dijo:\n«Señor, ¿no te importa que mi hermana me haya dejado sola para servir? Dile que me eche una mano».\nRespondiendo, le dijo el Señor:\n«Marta, Marta, andas inquieta y preocupada con muchas cosas; solo una es necesaria. María, pues, ha escogido la parte mejor, y no le será quitada».",
         "cita": "Lc 10, 38-42"
@@ -19633,6 +19673,11 @@
       "saint_name": "LA NATIVIDAD DE LA SANTÍSIMA",
       "rank": "Fiesta",
       "primera": {
+        "cita": "Miq 5, 1-4a",
+        "texto": "Esto dice el Señor:\n«Y tú, Belén Efratá,\npequeña entre los clanes de Judá,\nde ti voy a sacar\nal que ha de gobernar Israel;\nsus orígenes son de antaño,\nde tiempos inmemoriales.\nPor eso, los entregará\nhasta que dé a luz la que debe dar a luz,\nel resto de sus hermanos volverá\njunto con los hijos de Israel.\nSe mantendrá firme, pastoreará\ncon la fuerza del Señor,\ncon el dominio del nombre del Señor, su Dios;\nse instalarán, ya que el Señor\nse hará grande hasta el confín de la tierra.\nÉl mismo será la paz».",
+        "titulo": "Dé a luz la que debe dar a luz"
+      },
+      "primera_alt": {
         "titulo": "Dios predestinó a los que había conocido de antemano",
         "cita": "Rom 8, 28-30",
         "texto": "Hermanos:\nSabemos que a los que aman a Dios todo les sirve para el bien; a los cuales ha llamado conforme a su designio.\nPorque a los que había conocido de antemano los predestinó a reproducir la imagen de su Hijo, para que él fuera el primogénito entre muchos hermanos.\nY a los que predestinó, los llamó; a los que llamó, los justificó; a los que justificó, los glorificó."
@@ -19725,6 +19770,11 @@
         "texto": "Feliz la Virgen María, que, sin morir, mereció la palma del martirio junto a la cruz del Señor."
       },
       "evangelio": {
+        "cita": "Jn 19, 25-27",
+        "texto": "Junto a la cruz de Jesús estaban su madre, la hermana de su madre, María, la de Cleofás, y María, la Magdalena. Jesús, al ver a su madre y junto a ella al discípulo al que amaba, dijo a su madre:\n«Mujer, ahí tienes a tu hijo».\nLuego, dijo al discípulo:\n«Ahí tienes a tu madre».\nY desde aquella hora, el discípulo la recibió como algo propio.",
+        "titulo": "Triste contemplaba y dolorosa miraba del Hijo amado la pena (Stabat Mater)"
+      },
+      "evangelio_alt": {
         "titulo": "A ti misma una espada te traspasará el alma",
         "texto": "En aquel tiempo, el padre y la madre de Jesús estaban admirados por lo que se decía del niño.\nSimeón los bendijo y dijo a María, su madre:\n«Este ha sido puesto para que muchos en Israel caigan y se levanten; y será como un signo de contradicción —y a ti misma una espada te traspasará el alma—, para que se pongan de manifiesto los pensamientos de muchos corazones».",
         "cita": "Lc 2, 33-35"
@@ -19866,6 +19916,11 @@
     "09-29": {
       "date": "29\tde septiembre SANTOS ARCÁNGELES MIGUEL, GABRIEL Y RAFAEL Fiesta",
       "primera": {
+        "cita": "Dan 7, 9-10. 13-14",
+        "texto": "Miré y vi que colocaban unos tronos. Un anciano se sentó.\nSu vestido era blanco como nieve, su cabellera como lana limpísima; su trono, llamas de fuego; sus ruedas, llamaradas; un río impetuoso de fuego brotaba y corría ante él.\nMiles y miles lo servían, millones estaban a sus órdenes.\nComenzó la sesión y se abrieron los libros.\nSeguí mirando. Y en mi visión nocturna\nvi venir una especie de hijo de hombre entre las nubes del cielo.\nAvanzó hacia el anciano y llegó hasta su presencia.\nA él se le dio poder, honor y reino.\nY todos los pueblos, naciones y lenguas lo sirvieron.\nSu poder es un poder eterno, no cesará.\nSu reino no acabará.",
+        "titulo": "Miles y miles lo servían"
+      },
+      "primera_alt": {
         "titulo": "Miguel y sus ángeles combatieron contra el dragón",
         "cita": "Ap 12, 7-12a",
         "texto": "Hubo un combate en el cielo: Miguel y sus ángeles combatieron contra el dragón, y el dragón combatió, él y sus ángeles. Y no prevaleció y no quedó lugar para ellos en el cielo.\nY fue precipitado el gran dragón, la serpiente antigua, el llamado Diablo y Satanás, el que engaña al mundo entero; fue precipitado a la tierra y sus ángeles fueron precipitados con él.\nY oí una gran voz en el cielo que decía:\n«Ahora se ha establecido la salvación y el poder y el reinado de nuestro Dios, y la potestad de su Cristo; porque fue precipitado el acusador de nuestros hermanos, el que los acusaba ante nuestro Dios día y noche.\nEllos lo vencieron en virtud de la sangre del Cordero y de la palabra del testimonio que habían dado, y no amaron tanto su vida que temieran la muerte.\nPor eso, estad alegres, cielos, y los que habitáis en ellos»."
@@ -20133,6 +20188,11 @@
       "date": "12\tde octubre",
       "saint_name": "NUESTRA SEÑORA DEL PILAR Fiesta",
       "primera": {
+        "cita": "1 Cron 15, 3-4. 15-16; 16, 1-2",
+        "texto": "En aquellos días, David congregó en Jerusalén a todo Israel para subir el Arca del Señor al lugar que le había preparado. Reunió también a los hijos de Aarón y a los levitas.\nLuego los levitas levantaron el Arca de Dios tal como lo había mandado Moisés por orden del Señor: apoyando los varales sobre sus hombros.\nDavid mandó a los jefes de los levitas emplazar a los cantores de sus familias con instrumentos musicales —arpas, cítaras y platillos— para que los hiciesen resonar, alzando la voz con júbilo.\nLlevaron el Arca de Dios y la colocaron en el centro de la tienda que David le había preparado. Ofrecieron holocaustos y sacrificios de comunión en presencia de Dios. Cuando David acabó de ofrecerlos, bendijo al pueblo en nombre del Señor.",
+        "titulo": "Llevaron el Arca de Dios y la colocaron en el centro de la tienda que David le había preparado"
+      },
+      "primera_alt": {
         "titulo": "Perseveraban en la oración, junto con María, la madre de Jesús",
         "texto": "Después de que Jesús fue levantado al cielo, los apóstoles volvieron a Jerusalén, desde el monte que llaman de los Olivos, que dista de Jerusalén lo que se permite caminar en sábado. Cuando llegaron, subieron a la sala superior, donde se alojaban: Pedro y Juan y Santiago y Andrés, Felipe y Tomás, Bartolomé y Mateo, Santiago el de Alfeo y Simón el Zelotes y Judas el de Santiago.\nTodos ellos perseveraban unánimes en la oración, junto con algunas mujeres y María, la madre de Jesús, y con sus hermanos.",
         "cita": "Hch 1, 12-14"

@@ -5,11 +5,11 @@
     "cita_convention": "batua",
     "coverage_status": "Estaldura partziala; iturriak mugatuta",
     "coverage_pct_calendar_texto": 100,
-    "calendar_slots_populated": 3267,
-    "calendar_slots_total": 3267,
+    "calendar_slots_populated": 3279,
+    "calendar_slots_total": 3279,
     "coverage_source": "MEZAKO IRAKURGAIAK MMXXI (IRAKURGAIAK 1-6 BIZK.pdf, eu_desde_pdf.py) + euskera/bizkaiera",
     "no_translation_policy": true,
-    "last_built": "2026-12-20",
+    "last_built": "2026-12-22",
     "source": "",
     "translation": "",
     "volumes": [],
@@ -14697,11 +14697,11 @@
       "19_viernes": {
         "day_name": "",
         "primera": {
-          "titulo": "Zugaz egin neban itunaz gogoratuko naz Ni, eta zeure jokabideaz lotsatuko zara.",
-          "cita": "Ez 16, 59-63",
-          "texto": "\tHau dino Jainko Jaunak: «Zuk jokatu dozun lez jokatuko dot Neuk be zugaz, zin egina gitxietsi dozulako eta ituna hausi. Halan be, gaztea zinanean zugaz egin neban itunaz gogoratuko naz Ni, eta betiko ituna burutuko dot zugaz. Zu zeure jokabideaz gogoratuko zara eta lotsatuko, zeure ahiztak, zaharragoak eta gazteagoak, hartu dagizuzanean: alabatzat emongo deutsudaz, baina ez zugaz egin neban itunak horretara behartzen naualako.\n\tNik Neuk burutuko dot ituna zugaz, eta orduan jakingo dozu Neu nazala Jauna. Egin dozun guztia parkatuko deutsudanean, lehenaz gogoratuko zara eta, lotsaren lotsaz, ez zara ahoa zabaltzen ausartuko». Halan dino Jainko Jaunak.",
+          "titulo": "Oso osokoa zan zure edertasuna, Nik emon neutsuzan apaingarriei esker, eta prostituzinoan hasi zinan.",
+          "cita": "Ez 16, 1-15. 60. 63",
+          "texto": "\tHonan berba egin eustan Jaunak: «Gizaseme, ohartuazo Jerusalem bere jokabide higuingarriaz. Esaiozu: “Hau dino Jainko Jaunak: Jerusalem, kanaandarra zara jatorriz eta jaiotzaz; aita amortarra zenduan eta ama hitita. Jaio zinan egunean, ez eutsuen zilbor-hestea ebagi, ez zinduezan uretan garbitu, ezta gatzez igurtzi eta zapitan batu be. Ez zan zutaz inor errukitu, onberaz gauza horreetako bat be zugaz egiteko. Emoten zenduan iguinagaitik, landa zabalera bota zinduezan jaio zinan egunean.\n\tNi zure ondotik igaro nintzan eta zeure odoletan lorrinduta ikusi zindudazan. Eta, odoletan etzunda zengozala, esan neutsun: ‘Bizi! Bizi zaitez!’ Landako bedarra lez haziarazo zindudazan; hazi, handi egin eta sasoira heldu zinan: bularrak hazi jatzuzan eta uleak urten, baina jantzirik barik zengozan, narrugorritan.\n\tZure ondotik igaro nintzan barriro eta amodio-sasoian zengozala ikusi neban. Zure gorputz biluzia estaldu eta zutaz arduratu nintzan; ezkon-hitzarmena egin neban zugaz eta neurea izan zinan –dino Jainko Jaunak–. Uretan garbitu zindudazan, estaltzen zinduzan odola kenduz, eta orio usaintsuz igurtzi zindudazan. Jantzi bordatuak emon neutsuzan, narru fineko oinetakoak, linozko garrikoa eta zetazko gainjantzia. Bitxiz apaindu zindudazan: eskumuturrekoak jarri neutsuzan, katea saman, eraztuna sudurrean, belarritakoak eta diadema zoragarria buruan. Zure bitxiak urrezkoak eta zidarrezkoak ziran, zure jantziak bordatuak, lino finezkoak eta zetazkoak; zure janaria urun garbia, eztia eta orioa. Ezin ederragoa bihurtu zinan, erregina baten pareko. Nazino artera zabaldu zan zure edertasunaren ospea; oso osokoa zan-eta Nik emondako apaingarriei esker. Halan dino Jainko Jaunak.\n\tBaina zu, zeure edertasunaz eta ospeaz baliaturik, prostituzinoan hasi zinan, zeure gorputza edozeini eskeiniz.\n\tBaina gaztea zinanean zugaz egin neban itunaz gogoratuko naz Ni, eta betiko ituna burutuko dot zugaz. Egin dozun guztia parkatuko deutsudanean, lehenaz gogoratuko zara eta, lotsaren lotsaz, ez zara ahorik zabaltzen ausartuko». Halan dino Jainko Jaunak.",
           "unmatched": false,
-          "_source": "IRAKURGAIAK 3 BIZK.pdf#p80"
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p79"
         },
         "salmo": {
           "titulo": "",
@@ -14710,6 +14710,13 @@
           "unmatched": false,
           "_source": "IRAKURGAIAK 3 BIZK.pdf#p80",
           "antifona": "Baretu da zure hasarrea eta kontsolatu nozu."
+        },
+        "primera_alt": {
+          "titulo": "Zugaz egin neban itunaz gogoratuko naz Ni, eta zeure jokabideaz lotsatuko zara.",
+          "cita": "Ez 16, 59-63",
+          "texto": "\tHau dino Jainko Jaunak: «Zuk jokatu dozun lez jokatuko dot Neuk be zugaz, zin egina gitxietsi dozulako eta ituna hausi. Halan be, gaztea zinanean zugaz egin neban itunaz gogoratuko naz Ni, eta betiko ituna burutuko dot zugaz. Zu zeure jokabideaz gogoratuko zara eta lotsatuko, zeure ahiztak, zaharragoak eta gazteagoak, hartu dagizuzanean: alabatzat emongo deutsudaz, baina ez zugaz egin neban itunak horretara behartzen naualako.\n\tNik Neuk burutuko dot ituna zugaz, eta orduan jakingo dozu Neu nazala Jauna. Egin dozun guztia parkatuko deutsudanean, lehenaz gogoratuko zara eta, lotsaren lotsaz, ez zara ahoa zabaltzen ausartuko». Halan dino Jainko Jaunak.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 3 BIZK.pdf#p80"
         }
       },
       "19_sabado": {
@@ -20501,11 +20508,11 @@
     "navidad_21_dic": {
       "day_name": "",
       "primera": {
-        "titulo": "(2. aukera) Jauna, Israelgo erregea, zure erdian dago.",
-        "cita": "Sof 3, 14-18a",
-        "texto": "Egin poz-irrintzi, Sion uri!\nEgin oihu alai, Israel!\nPoztu zaitez bihotz-bihotzez,\nalaitu, Jerusalem!\nUrratu dau Jaunak zure kontrako erabagia,\natzeratuarazo ditu zure arerioak.\nJauna, Israelgo erregea, zure erdian dago;\nez zara gehiago ezeren bildur izango.\n\tEgun haretan, honan esango deutsoe Jerusalemi:\n«Ez bildur izan, Sion!\nEz beitez jausi zure eskuak!\nJauna, zure Jainkoa, zure erdian dago salbatzaile indartsu!\nPozaren pozez alaitzen da zugaitik,\nbere maitasunez bizibarritzen zaitu.\nPozez saltoka dabil zugaitik, jaiegunez lez».",
+        "titulo": "(1. aukera) Hara non datorren, mendiz mendi arineketan, nire maitea.",
+        "cita": "Ka 2, 8-14",
+        "texto": "Nire maitearen ahotsa!\nHara non datorren, mendiz mendi arineketan,\ngainerik gain saltoka;\ngazela dirudi nire maiteak, oreinkumea.\nGure hormaren atzean gelditu da,\nleihotik zelatan, sare artetik begira.\n\tHau dinost maiteak:\n«Jagi zaitez, ene maite hori,\nene eder hori, eta zatoz.\nIgaro da negua;\natertu dau, joan dira euriak;\nagertu dira lorak gure lurrean,\nheldu da kanturako sasoia,\nentzuten da usakumearen urruma gure lurrean.\nHasia da muskiltzen pikondoa,\nusaina zabaltzen mahats-kimuak.\nJagi, ene maite hori, ene eder hori,\nzatoz nigana.\nHatx-zuloetako nire usoa,\nhorma-zuloetakoa:\nikusi dagidala zure irudia,\nentzun dagidala zure ahotsa!\nGozoa da-eta zure ahotsa,\nederra zure irudia!»",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 1 BIZK.pdf#p138"
+        "_source": "IRAKURGAIAK 1 BIZK.pdf#p137"
       },
       "salmo": {
         "titulo": "",
@@ -20528,6 +20535,13 @@
         "texto": "Emmanuel, gure erregea eta legegilea! Zatoz eta salbatu gagizuz, Jauna, gure Jainkoa.",
         "unmatched": false,
         "_source": "IRAKURGAIAK 1 BIZK.pdf#p139"
+      },
+      "primera_alt": {
+        "titulo": "(2. aukera) Jauna, Israelgo erregea, zure erdian dago.",
+        "cita": "Sof 3, 14-18a",
+        "texto": "Egin poz-irrintzi, Sion uri!\nEgin oihu alai, Israel!\nPoztu zaitez bihotz-bihotzez,\nalaitu, Jerusalem!\nUrratu dau Jaunak zure kontrako erabagia,\natzeratuarazo ditu zure arerioak.\nJauna, Israelgo erregea, zure erdian dago;\nez zara gehiago ezeren bildur izango.\n\tEgun haretan, honan esango deutsoe Jerusalemi:\n«Ez bildur izan, Sion!\nEz beitez jausi zure eskuak!\nJauna, zure Jainkoa, zure erdian dago salbatzaile indartsu!\nPozaren pozez alaitzen da zugaitik,\nbere maitasunez bizibarritzen zaitu.\nPozez saltoka dabil zugaitik, jaiegunez lez».",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 1 BIZK.pdf#p138"
       }
     },
     "navidad_22_dic": {
@@ -23825,11 +23839,11 @@
       "saint_name": "",
       "rank": "",
       "primera": {
-        "titulo": "Esango deutsue zer egin behar dozun.",
-        "cita": "Eg 9, 1-22",
-        "texto": "\tEgun hareetan, Saulok, oraindino Jaunaren ikasleen aurka heriotza-mehatxua eriola, abade nagusiagana joan eta Damaskoko sinagogetarako gutunak eskatu eutsozan, aurkitzen ebazan kristau-bidearen jarraitzaileak, gizon eta emakume, Jerusalemera preso ekarri ahal izateko.\n\tDamaskorantz joiala, uritik hurrean, bat-batean zerutiko argi batek distiraz inguratu eban. Lurrera jausi zan eta berba honeek entzun ebazan: «Saulo, Saulo, zergaitik pertsegitzen nozu?» «Nor zaitut, Jauna?», itaundu eban Saulok. Eta harek: «Jesus nozu, zuk pertsegitzen dozuna. Orain, jagi eta sartu urian; han esango deutsue zer egin behar dozun».\n\tHaren bidelagunak txundituta gelditu ziran, ahotsa entzuten eben-eta, baina inor ikusten ez. Saulo lurretik jagi zan eta, begiak zabalik ebazan arren, ez eban ezer be ikusten. Eskutik hartuta eroan eben Damaskora, eta hiru egun emon ebazan han itsu, ezer jan eta edan barik.\n\tBazan Damaskon Ananias izeneko ikasle bat. Jaunak ikuskari baten dei egin eutson: «Ananias!» «Hona hemen ni, Jauna!», erantzun eutson harek. Jaunak esan eutson: «Zoaz Kale Zuzenera, Judasen etxera, eta itaundu egizu Tarsoko Saulo dalakoaz. Otoitzean dago eta Ananias izeneko gizon bat ikusi dau etxean sartzen eta eskuak gainean ezartzen, barriro ikusmena hartu dagian».\n\tAnaniasek erantzun eutson: «Jauna, askori entzun deutsat zenbat kalte egin deutsen gizon horrek zure fededunei Jerusalemen, eta hemen bertan be badau aginpide, abade nagusiak emonda, zure izenari dei egiten deutsen guztiak atxilotzeko». Jaunak erantzun eutson: «Zoaz, neure zerbitzurako aukeratu dot-eta gizon hori, bai jentilei eta hareen erregeei, bai israeldarrei, nire izena adierazo deien. Neuk agertuko deutsat zenbat sufridu beharko dauan nire izenagaitik».\n\tJoan zan, ba, Ananias eta, etxean sarturik, eskuak ezarri eutsozan Saulori eta esan eutson: «Saulo anaia, Jaunak, bidean zentozala agertu jatzun Jesusek, bialdu nau, ikusi dagizun eta Espiritu Santuaz bete zaitezan». Bat-batean ezkata lako batzuk jausi jakozan begietatik, eta ikusten hasi zan. Laster, bateatu egin eben. Gero, jan eta indarrak barritu jakozan.\n\tSaulo Damaskoko ikasleekin gelditu zan egun batzuetan. Gero, sinagogetan predikatzen hasi zan, Jesus Jainkoaren Semea dala iragarriz. Entzule guztiak harrituta gelditzen ziran eta hau inoen: «Ez ete da, ba, hau Jerusalemen Jesusen izenari dei egiten deutsoenak amorru biziz pertsegitzen ebazana? Eta ez ete da etorri hona, hemengoak be atxilotu eta abadeburuakana eroateko?»\n\tSaulo, ostera, gero eta kementsuago agertzen zan, eta harri eta zur izten ebazan Damaskoko judeguak, argi frogatzen eban-eta Jesus Mesias dala.",
+        "titulo": "Bateatu zaitez eta garbitu zeure pekatuetatik, Jaunaren izenari dei eginez.",
+        "cita": "Eg 22, 3-16",
+        "texto": "\tEgun hareetan, Paulok esan eutson herriari: «Ni judegua naz, Ziliziako Tarson jaioa, baina Jerusalem uri honetan hezia eta, Gamalielen ikasle izanik, gure asaben legean arretaz eskolatua; jainkozale sutsua nintzan, orain zuek guztiok zarien lez. Hondatzeko asmoz eraso izan deutsat kristau-bide honi, gizon-emakumeak atxilotu eta kartzelan sartuz. Abade nagusiak eta herriko zaharren batzar osoak autortu leikie hori; izan be, eurek emon eustezan Damaskoko senideentzat gutunak, eta harako bidea hartu neban, aurkitzen nebazanak Jerusalemera preso ekartzeko, zigortu egiezan.\n\tBidean ninoala, Damaskotik hur, eguerdi aldera, bat-batean zerutiko argi bizi batek distiraz inguratu ninduan. Lurrera jausi nintzan, eta berba honeek entzun nebazan: “Saulo, Saulo, zergaitik pertsegitzen nozu?” Nik itaundu neban: “Nor zaitut, Jauna?” Eta erantzun eustan: “Jesus Nazaretarra naz, zuk pertsegitzen dozuna”.\n\tNire lagunek argia ikusi eben, bai, baina ez eben entzun berba egin eustanaren ahotsa. Nik itaundu neban: “Zer egin behar dot, Jauna?” Eta Jaunak erantzun: “Jagi eta zoaz Damaskora; han esango deutsue Jainkoak zuretzat ezarrita dauan egiteko guztia”. Eta, argi haren distiragaitik itsu nengoanez, lagunek eskutik hartuta eroan ninduen Damaskora.\n\tBazan han Ananias izeneko gizon bat; jainkozalea zan legearen arabera eta hango judegu guztien artean izen onekoa. Bila etorri jatan eta, hurreraturik, esan eustan: “Saulo anaia, ikusi egizu barriro”. Eta bat-batean ikusi egin neban bera. Harek esan eustan: “Gure asaben Jainkoak aukeratua zara, zuk beraren nahia ezagutu, Zintzoa ikusi eta beraren ahotsa zuzenean entzun dagizun; ikusi eta entzun dozuzanen testigu izango zaitu-eta harek gizon-emakume guztien aurrean. Zertan luzatu, bada? Bateatu zaitez eta garbitu zeure pekatuetatik, Jaunaren izenari dei eginez”».",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p42"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p41"
       },
       "salmo": {
         "titulo": "",
@@ -23852,17 +23866,24 @@
         "texto": "\tAldi haretan, Jesus Hamaikei agertu eta esan eutsen: «Zoaze mundu guztira eta iragarri Barri Ona izaki guztiei». Sinistu eta bateatzen dana salbatuko da; sinisten ez dauana, barriz, kondenatuko. Sinisten dabenek seinale honeek izango ditue lagun: nire izenean deabruak botako ditue, berbeta barrietan berba egingo dabe, sugeak eskuetan hartuko ditue eta, edari hilgarriren bat edanda be, ez deutse kalterik egingo; gaixoei eskuak ezarriko deutsiez eta osatu egingo dira».",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p43"
+      },
+      "primera_alt": {
+        "titulo": "Esango deutsue zer egin behar dozun.",
+        "cita": "Eg 9, 1-22",
+        "texto": "\tEgun hareetan, Saulok, oraindino Jaunaren ikasleen aurka heriotza-mehatxua eriola, abade nagusiagana joan eta Damaskoko sinagogetarako gutunak eskatu eutsozan, aurkitzen ebazan kristau-bidearen jarraitzaileak, gizon eta emakume, Jerusalemera preso ekarri ahal izateko.\n\tDamaskorantz joiala, uritik hurrean, bat-batean zerutiko argi batek distiraz inguratu eban. Lurrera jausi zan eta berba honeek entzun ebazan: «Saulo, Saulo, zergaitik pertsegitzen nozu?» «Nor zaitut, Jauna?», itaundu eban Saulok. Eta harek: «Jesus nozu, zuk pertsegitzen dozuna. Orain, jagi eta sartu urian; han esango deutsue zer egin behar dozun».\n\tHaren bidelagunak txundituta gelditu ziran, ahotsa entzuten eben-eta, baina inor ikusten ez. Saulo lurretik jagi zan eta, begiak zabalik ebazan arren, ez eban ezer be ikusten. Eskutik hartuta eroan eben Damaskora, eta hiru egun emon ebazan han itsu, ezer jan eta edan barik.\n\tBazan Damaskon Ananias izeneko ikasle bat. Jaunak ikuskari baten dei egin eutson: «Ananias!» «Hona hemen ni, Jauna!», erantzun eutson harek. Jaunak esan eutson: «Zoaz Kale Zuzenera, Judasen etxera, eta itaundu egizu Tarsoko Saulo dalakoaz. Otoitzean dago eta Ananias izeneko gizon bat ikusi dau etxean sartzen eta eskuak gainean ezartzen, barriro ikusmena hartu dagian».\n\tAnaniasek erantzun eutson: «Jauna, askori entzun deutsat zenbat kalte egin deutsen gizon horrek zure fededunei Jerusalemen, eta hemen bertan be badau aginpide, abade nagusiak emonda, zure izenari dei egiten deutsen guztiak atxilotzeko». Jaunak erantzun eutson: «Zoaz, neure zerbitzurako aukeratu dot-eta gizon hori, bai jentilei eta hareen erregeei, bai israeldarrei, nire izena adierazo deien. Neuk agertuko deutsat zenbat sufridu beharko dauan nire izenagaitik».\n\tJoan zan, ba, Ananias eta, etxean sarturik, eskuak ezarri eutsozan Saulori eta esan eutson: «Saulo anaia, Jaunak, bidean zentozala agertu jatzun Jesusek, bialdu nau, ikusi dagizun eta Espiritu Santuaz bete zaitezan». Bat-batean ezkata lako batzuk jausi jakozan begietatik, eta ikusten hasi zan. Laster, bateatu egin eben. Gero, jan eta indarrak barritu jakozan.\n\tSaulo Damaskoko ikasleekin gelditu zan egun batzuetan. Gero, sinagogetan predikatzen hasi zan, Jesus Jainkoaren Semea dala iragarriz. Entzule guztiak harrituta gelditzen ziran eta hau inoen: «Ez ete da, ba, hau Jerusalemen Jesusen izenari dei egiten deutsoenak amorru biziz pertsegitzen ebazana? Eta ez ete da etorri hona, hemengoak be atxilotu eta abadeburuakana eroateko?»\n\tSaulo, ostera, gero eta kementsuago agertzen zan, eta harri eta zur izten ebazan Damaskoko judeguak, argi frogatzen eban-eta Jesus Mesias dala.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p42"
       }
     },
     "01-26": {
       "date": "",
       "saint_name": "",
       "primera": {
-        "titulo": "Zuri, Tito, fede berean benetako seme zaitudan horri.",
-        "cita": "Tit 1, 1-5",
-        "texto": "\tNik, Paulok, Jainkoaren zerbitzari eta Jesu Kristoren apostolu nazan honek, zuri, Tito, fede berean egiazko seme zaitudan horri: grazia eta bakea Jainko Aitagandik eta Jesu Kristo gure salbatzaileagandik. Hau da nire zerbitzua: Jainkoak aukeratuak federa erakartzea eta jainkozaletasunaren araberakoa dan eta betiko biziaren itxaropena beragaz dauan egia ezagutuazotea. Guzurrik ez dinoan Jainkoak mundua izaten hasi baino lehen agindu eban betiko bizi hori, eta orain, berak ezarritako sasoia heltzean, bere mezua agertuarazo dau Jainko gure salbatzailearen aginduz komendatu jatan predikuaren bitartez.\n\tArrazoi honegaitik itzi zaitut Kretan, antolatu barik gelditu dana antolatu dagizun, eta uri bakotxean alkarte-arduradunak ezarri dagizuzan, emon deutsudazan argibideen arabera.",
+        "titulo": "Gogoan dot zuk dozun zinezko fedea.",
+        "cita": "2 Tim 1, 1-8",
+        "texto": "\tNik, Paulok, Jainkoak halan nahirik, Kristo Jesusen bidez agindu jakun bizia iragartzeko Jesu Kristoren apostolu nazan honek, zuri, nire seme maite Timoteori: grazia, errukia eta bakea Jainko Aitagandik eta Kristo Jesus gure Jaunagandik.\n\tEskerrak emoten deutsadaz, nire asabek lez bihotz garbiz zerbitzen dodan Jainkoari, eta gogoan zaitut eten barik, gau eta egun, neure otoitzetan. Zure malkoak gogoratzean, zu ikusteko gogo biziz nago, pozez bete nadin. Izan be, gogoan dot zuk dozun zinezko fedea, lehenago Loide zure amamak eta Eunize zure amak izan eben fede bera; ziur nago zuk be badaukazuna.\n\tHorregaitik gogoratuazoten deutsut indarbarritu dagizula nik eskuak ezartzean Jainkoak emon eutsun dohaia, Jainkoak ez deusku-eta bildurti egiten gaituan espiritua emon, indarra eta maitasuna emoten eta geure buruaren jaube egiten gaituan espiritua baino. Ez izan, bada, gure Jauna autortzeko lotsarik, ezta lotsatu be haregaitik kartzelan dagoan honetaz; bestetara baino, Jainkoaren indarraz fidaturik, eroan egizuz nekeak nigaz batera Barri Onaren alde.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p45"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p44"
       },
       "salmo": {
         "titulo": "",
@@ -23886,7 +23907,14 @@
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p351"
       },
-      "primera_obligatoria": true
+      "primera_obligatoria": true,
+      "primera_alt": {
+        "titulo": "Zuri, Tito, fede berean benetako seme zaitudan horri.",
+        "cita": "Tit 1, 1-5",
+        "texto": "\tNik, Paulok, Jainkoaren zerbitzari eta Jesu Kristoren apostolu nazan honek, zuri, Tito, fede berean egiazko seme zaitudan horri: grazia eta bakea Jainko Aitagandik eta Jesu Kristo gure salbatzaileagandik. Hau da nire zerbitzua: Jainkoak aukeratuak federa erakartzea eta jainkozaletasunaren araberakoa dan eta betiko biziaren itxaropena beragaz dauan egia ezagutuazotea. Guzurrik ez dinoan Jainkoak mundua izaten hasi baino lehen agindu eban betiko bizi hori, eta orain, berak ezarritako sasoia heltzean, bere mezua agertuarazo dau Jainko gure salbatzailearen aginduz komendatu jatan predikuaren bitartez.\n\tArrazoi honegaitik itzi zaitut Kretan, antolatu barik gelditu dana antolatu dagizun, eta uri bakotxean alkarte-arduradunak ezarri dagizuzan, emon deutsudazan argibideen arabera.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p45"
+      }
     },
     "01-27": {
       "date": "",
@@ -24386,9 +24414,9 @@
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p63"
       },
       "evangelio": {
-        "titulo": "Horra zelako atsekabez ibili garan aita eta biok zure bila!",
-        "cita": "Lk 2, 41-51a",
-        "texto": "\tJesusen gurasoak Jerusalemera joaten ziran urtero erromes Pazko-jaietan. Jesusek hamabi urte bete zituanean, Jerusalemera igon eben jaietara, ohitura zan lez. Jaiegunak amaiturik gurasoak etxerantz abiatu ziranean, Jesus umea Jerusalemen gelditu zan, eurak jakin barik. Erromeskideen artean etorrelakoan, egun bateko bidea egin ostean, haren bila hasi ziran taldeko senideen eta ezagunen artean. Eta aurkitzen ez ebenez, Jerusalemera bihurtu ziran haren bila.\n\tHiru egunen buruan, tenpluan aurkitu eben, irakasleen artean jesarrita, hareei entzuten eta itaunka. Entzuten eutsoen guztiak harrituta egozan erantzunetan erakusten eban argitasunagaitik. Gurasoak, ikusi ebenean, zur eta lur gelditu ziran, eta amak esan eutson: «Seme, baina zergaitik egin deuskuzu hori? Begira zelako atsekabez ibili garan aita eta biok zure bila!» Harek erantzun eutsen: «Zergaitik ibili zarie nire bila? Ez ete zenkien Nik neure Aitaren etxean egon behar dodana?» Hareek, ostera, ez eben ulertu zer esan gura eutsen.\n\tJesus Nazaretera jatsi zan eurakaz, eta euren menpean bizi zan.",
+        "titulo": "Josek, Jaunaren aingeruak agindu eban lez egin eban.",
+        "cita": "Mt 1, 16. 18-21. 24a",
+        "texto": "\tJakobek Jose sortu eban, Mariaren senarra, eta Mariagandik jaio zan Jesus, Kristo deritxona.\nJesu Kristoren sortzea holan gertatu zan: Maria, Jesusen ama, Joserekin ezkontzeko berbea emonda egoan eta, alkarregaz bizi izan baino lehenago, seindun gertatu zan Espiritu Santuaren egitez. Josek, Mariaren senarrak, gizon zintzoa zanez eta ez ebanez bere emaztea salatu gura, ha isilean iztea erabagi eban.\n\tBaina asmo hori gogoan erabilela, Jaunaren aingerua agertu jakon amesetan eta esan eutson: «Jose, Daviden ondorengo hori, ez bildur izan zeure emazte Maria etxean hartzeko, honengan sortua Espiritu Santuagandik dator-eta. Semea izango dau, eta zuk “Jesus” ipiniko deutsazu izena, ze harek salbatuko dau bere herria pekatuetatik».\n\tJosek, lotatik itzartu zanean, Jaunaren aingeruak agindu eutson lez egin eban.",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p64"
       },
@@ -24396,6 +24424,13 @@
         "tipo": "aleluia",
         "cita": "Sal 83, 5",
         "texto": "Zorionekoak zure etxean bizi diranak eten barik Zu goresten!",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p64"
+      },
+      "evangelio_alt": {
+        "titulo": "Horra zelako atsekabez ibili garan aita eta biok zure bila!",
+        "cita": "Lk 2, 41-51a",
+        "texto": "\tJesusen gurasoak Jerusalemera joaten ziran urtero erromes Pazko-jaietan. Jesusek hamabi urte bete zituanean, Jerusalemera igon eben jaietara, ohitura zan lez. Jaiegunak amaiturik gurasoak etxerantz abiatu ziranean, Jesus umea Jerusalemen gelditu zan, eurak jakin barik. Erromeskideen artean etorrelakoan, egun bateko bidea egin ostean, haren bila hasi ziran taldeko senideen eta ezagunen artean. Eta aurkitzen ez ebenez, Jerusalemera bihurtu ziran haren bila.\n\tHiru egunen buruan, tenpluan aurkitu eben, irakasleen artean jesarrita, hareei entzuten eta itaunka. Entzuten eutsoen guztiak harrituta egozan erantzunetan erakusten eban argitasunagaitik. Gurasoak, ikusi ebenean, zur eta lur gelditu ziran, eta amak esan eutson: «Seme, baina zergaitik egin deuskuzu hori? Begira zelako atsekabez ibili garan aita eta biok zure bila!» Harek erantzun eutsen: «Zergaitik ibili zarie nire bila? Ez ete zenkien Nik neure Aitaren etxean egon behar dodana?» Hareek, ostera, ez eben ulertu zer esan gura eutsen.\n\tJesus Nazaretera jatsi zan eurakaz, eta euren menpean bizi zan.",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p64"
       }
@@ -24758,11 +24793,11 @@
       "date": "",
       "saint_name": "",
       "primera": {
-        "titulo": "Egiten dozuen guztia egizue gogo osoz, Jaunarentzat lez eta ez gizakientzat.",
-        "cita": "Kol 3, 14-15. 17. 23-24",
-        "texto": "\tSenideok: Guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko.\n\tEdozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEgiten dozuen guztia egizue gogo osoz, Jaunarentzat lez eta ez gizakientzat, jakinik Jainkoagandik jasoko dozuen ondarea dozuela saria. Izan zaiteze Kristo Jaunaren zerbitzari.",
+        "titulo": "Bete lurra eta izan haren nagusi.",
+        "cita": "Has 1, 26 — 2, 3",
+        "texto": "\tJainkoak esan eban: «Egin dagigun gizakia geure irudiko, geure antzeko; menperatu dagizala itsasoko arrainak, zeruko hegaztiak, etxeko abereak eta lurreko narrastiak».\n\tJainkoak, beraz, bere irudiko egin eban gizakia, Jainkoaren beraren irudiko egin eban; gizaseme eta emakume kreatu ebazan. Eta bedeinkatu egin ebazan Jainkoak eta esan eutsen: «Sortu egizuez umeak eta ugaritu, bete lurra eta izan haren nagusi; menperatu egizuez itsasoko arrainak, zeruko hegaztiak eta lurrean dabiltzan piztia guztiak».\n\tJainkoak esan eban: «Begira, zuei emoten deutsuedaz lurraren azalean diran hazidun landare guztiak eta hazidun frutua dakarren zuhaitz guztiak; janari izango dozuez horreek. Abereei, zeruko hegaztiei eta lurrean dabiltzan bizidun guztiei, barriz, bedarra emoten deutset janari». Eta halan izan zan. Eta egindako guztia ikusi eban Jainkoak, eta oso ona zan. Eta arrats eta goiz: seigarren eguna burutu zan.\n\tHonan, burutuak gelditu ziran zeru-lurrak eta honeetan dagoan guztia. Zazpigarren egunerako burutu eban Jainkoak egindako lana, eta zazpigarren egunean, egindako lan guztiaren ondoren, atseden hartu eban. Jainkoak bedeinkatu egin eban zazpigarren eguna eta sagaratu, egun horretan hartu eban-eta atseden bere kreazino-lan guztitik.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p81"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p80"
       },
       "salmo": {
         "titulo": "",
@@ -24785,6 +24820,13 @@
         "texto": "\tAldi haretan, Jesus bere herrira joan zan, eta irakasten ziharduan sinagogan. Jenteak, harriturik, hauxe inoan: «Nondik dau honek holako jakituria, eta nondik mirari horreek? Hau ez ete da, ba, arotzaren semea? Ez al da Maria honen ama?, eta honen anaiak Santiago, Jose, Simon eta Judas? Eta honen arrebak be ez ete dira gure artean bizi? Nondik dau, orduan, honek hori guztiori?» Eta ezin eben sinistu harengan. Jesusek esan eutsen: «Profetari edonon emoten deutsoe ohore, bere herrian eta etxean izan ezik».\n\tEta, hareen sinisgogorkeriagaitik, ez eban han mirari askorik egin, ez ebelako sinisten.",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p82"
+      },
+      "primera_alt": {
+        "titulo": "Egiten dozuen guztia egizue gogo osoz, Jaunarentzat lez eta ez gizakientzat.",
+        "cita": "Kol 3, 14-15. 17. 23-24",
+        "texto": "\tSenideok: Guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko.\n\tEdozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEgiten dozuen guztia egizue gogo osoz, Jaunarentzat lez eta ez gizakientzat, jakinik Jainkoagandik jasoko dozuen ondarea dozuela saria. Izan zaiteze Kristo Jaunaren zerbitzari.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p81"
       }
     },
     "05-02": {
@@ -25823,11 +25865,11 @@
       "date": "",
       "saint_name": "",
       "primera": {
-        "titulo": "Hemendik aurrera guk ez dogu Kristo giza ikuspegi hutsez balioztatuko.",
-        "cita": "2 Kor 5, 14-17",
-        "texto": "\tSenideok: Kristoren maitasunak behartzen gaitu, jakinik bat danakaitik hil dala eta, ondorioz, danak hil dirala. Kristo danakaitik hil da, bizi diranak ez daitezan eurentzat bizi, eurakaitik hil eta biztu dan harentzat baino.\n\tBeraz, hemendik aurrera guk ez dogu inor giza ikuspegi hutsez balioztatuko; eta inoiz Kristo giza ikuspegi hutsez balioztatu izan badogu be, orain ez dogu halan egiten. Beraz, Kristorena dana sorkari barri da; zaharrarenak egin dau, barria sortu da.",
+        "titulo": "Aurkitu neban neure bihotzeko kuttuna.",
+        "cita": "Ka 3, 1-4b",
+        "texto": "Hau dino emazteak:\n«Neure bihotzeko kuttunaren bila ibili nintzan gauez, ohean;\nbila ibili, bai, baina aurkitu ez!\nJagi eta herrian zehar abiatu nintzan,\nkale eta plazetan zehar,\nneure bihotzeko kuttunaren bila;\nbila ibili, bai, baina aurkitu ez.\nHerrian ebiltzan zaindariek aurkitu ninduen.\n“Ikusi ete dozue nire bihotzeko kuttuna?”, itaundu neutsen.\nHareengandik aldendu nintzaneko,\naurkitu neban neure bihotzeko kuttuna».",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p134"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p133"
       },
       "salmo": {
         "titulo": "",
@@ -25850,6 +25892,13 @@
         "texto": "\tAstearen lehen-egunean, Maria Magdalena hilobira joan zan goizean goiz, oraindino ilun egoala, eta harria hilobitik kenduta ikusi eban. Orduan, Simon Pedrogana eta Jesusek maite eban beste ikasleagana bihurtu zan lasterka, eta esan eutsen: «Eroan egin dabe Jauna hilobitik, eta ez dakigu non jarri daben».\n\tMaria hilobi ondoan egoan, kanpoan negarrez. Eta, negarrez egoala, hilobirantz makurtu zan eta aingeru bi ikusi zituan, zuriz jantzita, Jesusen gorpua egon zan lekuan jesarrita, bata burualdean eta bestea oinetan. Aingeruek esan eutsoen: «Zeri negar, emakume?» Mariak erantzun eutsen: «Nire Jauna eroan dabe, eta ez dakit non ipini daben».\n\tHau esan eta berehala, atzera bihurtu eta Jesus ikusi eban zutunik, baina ez zan konturatu Jesus zanik. Jesusek esan eutson: «Zeri negar, emakume? Noren bila zabiltz?» Mariak, ortuzaina zalakoan, esan eutson: «Jauna, zuk eroan badozu, esaidazu non ipini dozun, eta neuk hartuko dot».\n\tJesusek esan eutson: «Maria!» Honek, hurreratuz, esan eutson hebreeraz: «Rabbuni!» (hau da, «Maisu!»). Jesusek esan eutson: «Itzi nagizu, ze, oraindino ez dot Aitagana igon. Zoaz nire senideakana eta esaiezu: “Neure Aitagana eta zuen Aitagana noa, neure Jainkoagana eta zuen Jainkoagana”». Joan zan Maria Magdalena, eta barri hau emon eutsen ikasleei: «Jauna ikusi dot, eta hauxe eta hauxe esan deust».",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p135"
+      },
+      "primera_alt": {
+        "titulo": "Hemendik aurrera guk ez dogu Kristo giza ikuspegi hutsez balioztatuko.",
+        "cita": "2 Kor 5, 14-17",
+        "texto": "\tSenideok: Kristoren maitasunak behartzen gaitu, jakinik bat danakaitik hil dala eta, ondorioz, danak hil dirala. Kristo danakaitik hil da, bizi diranak ez daitezan eurentzat bizi, eurakaitik hil eta biztu dan harentzat baino.\n\tBeraz, hemendik aurrera guk ez dogu inor giza ikuspegi hutsez balioztatuko; eta inoiz Kristo giza ikuspegi hutsez balioztatu izan badogu be, orain ez dogu halan egiten. Beraz, Kristorena dana sorkari barri da; zaharrarenak egin dau, barria sortu da.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p134"
       }
     },
     "07-23": {
@@ -25968,11 +26017,11 @@
         "Del Común de santos y santas, p. 390."
       ],
       "evangelio": {
-        "titulo": "Martak etxean hartu eban. Alderdirik onena aukeratu dau Mariak.",
-        "cita": "Lk 10, 38-42",
-        "texto": "\tAldi haretan, Jesus herritxu baten sartu zan, eta Marta eritxon emakume batek etxean hartu eban. Baeban honek Maria izeneko ahizta bat, eta berau, Jaunaren oinetan jesarrita, haren berbea entzuten egoan.\n\tMarta, ostera, lanpetuta ebilen etxeko zereginetan. Orduan, Martak Jesusen aurrean jarri eta esan eutson: «Jauna, ez ete deutsu ardura nire ahiztak lan guztia nire gain izteak? Esaiozu laguntzeko».\n\tJaunak, ostera, erantzun eutson: «Marta, Marta, gauza askogaitik zabiltz arduratuta eta larri; baina bakarra da beharrezko. Alderdirik onena aukeratu dau Mariak, eta ez deutso inork kenduko».",
+        "titulo": "Sinisten dot Zu Mesias zarala, Jainkoaren Semea.",
+        "cita": "Jn 11, 19-27",
+        "texto": "\tAldi haretan, judegu asko etorri zan Marta eta Mariagana, nebeagaitik doluminak emotera.\nMartak, Jesus etorrela entzun ebaneko, bidera urten eutson; Maria, barriz, etxean gelditu zan. Martak esan eutson Jesusi: «Jauna, hemen izan bazina, gure nebea ez zan hilko. Halan be, badakit eskatuko deutsazun guztia emongo deutsula Jainkoak».\n\tJesusek erantzun eutson: «Biztuko da zure nebea». Eta Martak: «Badakit biztuko dana azken egunean, hildakoen biztueran».\n\tJesusek esan eutson orduan: «Neu naz biztuera eta bizia; Nigan sinisten dauana, hilda be, biziko da, eta bizi dana, Nigan sinisten badau, ez da betiko hilko. Sinisten dozu hori?» Martak erantzun eutson: «Bai, Jauna, sinisten dot Zu Mesias zarala, Jainkoaren Semea, mundura etortzekoa zana».",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p426"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p143"
       },
       "evangelio_propio": true,
       "aclamacion": {
@@ -25991,6 +26040,13 @@
       },
       "salmo_alt": {
         "ref": ""
+      },
+      "evangelio_alt": {
+        "titulo": "Marta, Marta, gauza askogaitik zabiltz kezkatuta eta larri.",
+        "cita": "Lk 10, 38-42",
+        "texto": "\tAldi haretan, Jesus herritxu baten sartu zan, eta Marta eritxon emakume batek etxean hartu eban. Baeban honek Maria izeneko ahizta bat, eta berau, Jaunaren oinetan jesarrita, haren berbea entzuten egoan.\n\tMarta, ostera, lanpetuta ebilen etxeko zereginetan. Orduan, Martak Jesusen aurrean jarri eta esan eutson: «Jauna, ez ete deutsu ardura nire ahiztak lan guztia nire gain izteak? Esaiozu laguntzeko».\n\tJaunak, ostera, erantzun eutson: «Marta, Marta, gauza askogaitik zabiltz arduratuta eta larri; baina bakarra da beharrezko. Alderdirik onena aukeratu dau Mariak, eta ez deutso inork kenduko».",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p143"
       }
     },
     "07-30": {
@@ -26728,11 +26784,11 @@
       "saint_name": "",
       "rank": "",
       "primera": {
-        "titulo": "Aurrez ezagutu ebazanak aukeratu be egin ebazan Jainkoak.",
-        "cita": "Erm 8, 28-30",
-        "texto": "\tSenideok: Badakigu bera maite dabenen onerako bideratzen dituala Jainkoak gauza guztiak, bere aurre-erabagiaz deitu dituanen onerako hain zuzen be.\n\tAurrez ezagutu ebazanak aukeratu be egin ebazan, bere Semearen irudiko izan eitezan eta, holan, Semea senide askoren artean lehen-seme izan zedin. Aurrez aukeratu ebazanak deitu be egin ebazan; deituak, barriz, zuzentzat hartu, eta zuzentzat hartuak aintzaz bete.",
+        "titulo": "Amak umea izan dagian arte.",
+        "cita": "Mi 5, 1-4a",
+        "texto": "Honan berba egiten dau Jaunak:\nZu, Efratako Betleem, Judako leinuetan txikiena,\nzugandik urtengo dau Israelen buruzagiak.\nAspaldikoa da honen sortzea,\nbetiereko egunetakoa.\nHorregaitik, itzi egingo dau Jaunak herria,\namak umea izan dagian arte.\nOrduan, atzerrian bizirik gelditutako senideak\nIsraelgoengana bihurtuko dira.\nSendo eutsiko deutso\neta artzain bizkorra izango da Jaunaren indarrez,\nJaunaren bere Jainkoaren izen handiaz.\nNasai biziko dira herritarrak;\nhandi agertuko da-eta ha lurraren mugetaraino,\neta bakea ekarriko dau.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p172"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p171"
       },
       "salmo": {
         "titulo": "",
@@ -26760,6 +26816,13 @@
           "texto": "\tJesu Kristoren sortzea holan gertatu zan: Maria, Jesusen ama, Joserekin ezkontzeko berba emonda egoan eta, alkarregaz bizi izan baino lehenago, seindun gertatu zan Espiritu Santuaren egitez. Josek, Mariaren senarrak, gizon zintzoa zanez eta ez ebanez bere emaztea salatu gura, ha isilean iztea erabagi eban.\n\tBaina asmo hori gogoan erabilela, Jaunaren aingerua agertu jakon amesetan eta esan eutson: «Jose, Daviden ondorengo hori, ez bildur izan zeure emazte Maria etxean hartzeko, honengan sortua Espiritu Santuagandik dator-eta. Semea izango dau, eta zuk “Jesus” ipiniko deutsazu izena, ze harek salbatuko dau bere herria pekatuetatik».\n\tHau guztiau Jaunak profetaren ahoz esandakoa bete zedin gertatu zan: «Begira, birjinak sabelean sortu\neta semea izango dau,\neta Emmanuel ipiniko deutsoe izena\n(izen honek “Jainkoa gurekin” esan gura dau)».",
           "_source": "IRAKURGAIAK 4 BIZK.pdf#p174"
         }
+      },
+      "primera_alt": {
+        "titulo": "Aurrez ezagutu ebazanak aukeratu be egin ebazan Jainkoak.",
+        "cita": "Erm 8, 28-30",
+        "texto": "\tSenideok: Badakigu bera maite dabenen onerako bideratzen dituala Jainkoak gauza guztiak, bere aurre-erabagiaz deitu dituanen onerako hain zuzen be.\n\tAurrez ezagutu ebazanak aukeratu be egin ebazan, bere Semearen irudiko izan eitezan eta, holan, Semea senide askoren artean lehen-seme izan zedin. Aurrez aukeratu ebazanak deitu be egin ebazan; deituak, barriz, zuzentzat hartu, eta zuzentzat hartuak aintzaz bete.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p172"
       }
     },
     "09-13": {
@@ -26852,6 +26915,13 @@
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p180"
       },
       "evangelio": {
+        "titulo": "Oinazez eta atsekabez, Seme kutunaren lanez egoan errukitua.",
+        "cita": "Jn 19, 25-27",
+        "texto": "\tJesusen kurutzearen ondoan egozan haren ama, bere amaren ahizta, Maria Kleofasena eta Maria Magdalena. Jesusek, bere ama eta, beronen ondoan, maite eban ikaslea ikusirik, esan eutson amari: «Emakume, horra hor zure semea!» Gero, ikasleari esan eutson: «Horra hor zure ama!»\n\tEta harrezkero ikasleak bere etxean hartu eban.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p181"
+      },
+      "evangelio_alt": {
         "titulo": "Zuri ezpata batek aldez alde zulatuko deutsu arima.",
         "cita": "Lk 2, 33-35",
         "texto": "\tAldi haretan, umearen aita-amak harriturik egozan seinaz esaten ziranakaz. Eta Simeonek bedeinkatu egin zituan, eta umearen ama Mariari esan eutson: «Begira, israeldar asko jausteko eta beste asko altzatzeko ipinita dago hau; eztabaida sortzen dauan ezaugarri izango da, holan bihotz askotako asmoak agirian gelditu daitezan. Eta zuri ezpata batek alderik alde zulatuko deutsu arima».",
@@ -27025,11 +27095,11 @@
     "09-29": {
       "date": "",
       "primera": {
-        "titulo": "Gudua izan zan zeruan: Mikel eta beronen aingeruak herensugearen aurka.",
-        "cita": "Ap 12, 7-12a",
-        "texto": "\tGudua izan zan zeruan: Mikel eta beronen aingeruak herensugearen aurka. Herensugea eta beronen aingeruak gogor burrukatu ziran, baina ezin izan eben garaitu, eta aurrerantzean zeruan ez zan tokirik izan hareentzat. Bota egin eben, beraz, herensuge handia, antxinako sugea, deabru eta Satanas deritxona, mundu osoa engainatzen ebana; lurrera bota eben bere aingeruekin batera.\n\tOrduan, ahots handia entzun neban zeruan esaten:\n«Orain etorri dira\ngure Jainkoaren salbazinoa, indarra eta erregetza,\neta beraren Mesiasen agintea;\nbota dabe-eta gure senideen salatzailea,\ngure Jainkoaren aurrean,\ngau eta egun, salatzen ebazana.\nBildotsaren odolaz eta autortu daben mezuaz\nlortu dabe garaipena;\nnahiago izan eben heriotza, bizia baino.\nPoztu zaiteze, beraz, zeruok,\neta hareetan bizi zarienok».",
+        "titulo": "Jentetza izugarria eban zerbitzari.",
+        "cita": "Dn 7, 9-10. 13-14",
+        "texto": "\tNik, Danielek, ikuskaria izan neban gauez. Begira nengoala, tronu batzuk jarri ebezan eta gizon zahar bat jesarri zan.\nHaren soinekoa edurra baizen zuri,\nburuko ulea artulea baizen garbi!\nHaren aulkia eta gurpilak, sugar kiskalgarri!\nSuzko ibaiak urteten eban haren aurretik.\nJentetza izugarria eban zerbitzari,\nmilaka eta milaka egozan haren aurrean zutunik.\nAuzia hasi eta zabaldu ziran liburuak.\n\tNeure gau-ikuskarian, gizaseme antzeko bat ikusi neban zeruko hodeietan etortzen. Gizon zaharragana hurreratu zanean, beroni aurkeztu eutsoen. Agintea, aintza eta erregetza emon eutsoen: herri, nazino eta hizkuntza guztietako jenteak zerbitzen eban.\nHaren agintea betierekoa, ez da inoiz amaituko;\nharen erregetza ez da inoiz hondatuko.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p187"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p186"
       },
       "saint_name": "",
       "salmo": {
@@ -27053,6 +27123,13 @@
         "texto": "\tAldi haretan, Jesusek Natanael beragana etortzen ikusi eta esan eban:«Hona hemen benetako israeldarra, faltsukeriarik bakoa». Natanaelek esan eutson: «Nondik ezagutzen nozu?» Jesusek erantzun: «Felipek zuri dei egin baino lehen, ikopean zinala, ikusi izan zindudazan».\n\tNatanaelek erantzun eutson: «Maisu, Zu Jainkoaren Semea zara; Zu Israelgo erregea zara». Jesusek erantzun: «Ikopean ikusi zindudazala esan deutsudalako, sinisten dozu? Handiagorik be ikusiko dozu». Eta esan eutson, gainera: «Bene-benetan dinotsuet: Zerua zabalik ikusiko dozue eta Jainkoaren aingeruak gora eta behera Gizonaren Semearen gainean».",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p188"
+      },
+      "primera_alt": {
+        "titulo": "Gudua izan zan zeruan: Mikel eta beronen aingeruak herensugearen aurka.",
+        "cita": "Ap 12, 7-12a",
+        "texto": "\tGudua izan zan zeruan: Mikel eta beronen aingeruak herensugearen aurka. Herensugea eta beronen aingeruak gogor burrukatu ziran, baina ezin izan eben garaitu, eta aurrerantzean zeruan ez zan tokirik izan hareentzat. Bota egin eben, beraz, herensuge handia, antxinako sugea, deabru eta Satanas deritxona, mundu osoa engainatzen ebana; lurrera bota eben bere aingeruekin batera.\n\tOrduan, ahots handia entzun neban zeruan esaten:\n«Orain etorri dira\ngure Jainkoaren salbazinoa, indarra eta erregetza,\neta beraren Mesiasen agintea;\nbota dabe-eta gure senideen salatzailea,\ngure Jainkoaren aurrean,\ngau eta egun, salatzen ebazana.\nBildotsaren odolaz eta autortu daben mezuaz\nlortu dabe garaipena;\nnahiago izan eben heriotza, bizia baino.\nPoztu zaiteze, beraz, zeruok,\neta hareetan bizi zarienok».",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p187"
       }
     },
     "09-30": {
@@ -27371,11 +27448,11 @@
       "date": "",
       "saint_name": "",
       "primera": {
-        "titulo": "Jesusen ama Mariagaz otoitzari emonak bizi ziran",
-        "cita": "Eg 1, 12-14",
-        "texto": "\tJesusek zerura igon ondoren, apostoluak Jerusalemera bihurtu ziran Oliamenditik –mendi hau Jerusalemdik hurrean dago, kilometro batera eskas–.\n\tEtxera heldurik, bizilekua eukien goiko gelara igon eben Pedrok, Joanek, Santiagok eta Andresek, Felipek eta Tomasek, Bartolomek eta Mateok, Santiago Alfeoren semeak eta Simon Zelotek, eta Judas Santiagoren semeak. Danak, emakume batzuekin eta Jesusen ama Mariagaz eta senideekin, bihotz batez otoitzari emonak bizi ziran.",
+        "titulo": "Ekarri eben Jainkoaren kutxa eta Davidek harentzat jasota eukan oihal-txabolaren erdi-erdian ezarri eban.",
+        "cita": "1 Kro 15, 3-4. 15-16; 16, 1-2",
+        "texto": "\tEgun hareetan, batu ebazan Davidek israeldar guztiak Jerusalemen, Jaunaren kutxa berak prestatu eutson tokira igoteko. Era berean, batu ebazan Aaronen ondorengo ziran abadeak eta lebitarrak be.\n\tLebitarrek eroan eben Jainkoaren kutxa, haga gainean sorbaldan harturik, Jaunaren esanera Moisesek agindu eban lez. Lebitarren artean kantariak izentatzeko agindu eutsen Davidek lebitar buruzagiei; hareek, musika-tresnak hartuz, harpak, zitarak eta txilinak jo behar ebezan ozen, alaitasuna adierazoz. Ekarri eben, bada, Jainkoaren kutxa eta Davidek harentzat jasota eukan oihal-txabolaren erdi-erdian ezarri eben. Ondoren, erre-opariak eta alkartasun-opariak eskeini eutsoezan Jainkoari. Oparien eskeintza amaitzean, Davidek bedeinkatu egin eban herria Jaunaren izenean.",
         "unmatched": false,
-        "_source": "IRAKURGAIAK 4 BIZK.pdf#p216"
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p215"
       },
       "salmo": {
         "titulo": "",
@@ -27398,6 +27475,13 @@
         "texto": "\tAldi haretan, Jesusek gauza honeek jenteari esaten ziharduala, emakume batek jente artetik deadarka esan eban: «Zorionekoa sabelean eroan zinduzan eta bularra emon eutsun andrea!»\n\tBaina Jesusek esan eban: «Hobeto esan, zorionekoak Jainkoaren berbea entzuten eta betetzen dabenak!»",
         "unmatched": false,
         "_source": "IRAKURGAIAK 4 BIZK.pdf#p217"
+      },
+      "primera_alt": {
+        "titulo": "Jesusen ama Mariagaz otoitzari emonak bizi ziran",
+        "cita": "Eg 1, 12-14",
+        "texto": "\tJesusek zerura igon ondoren, apostoluak Jerusalemera bihurtu ziran Oliamenditik –mendi hau Jerusalemdik hurrean dago, kilometro batera eskas–.\n\tEtxera heldurik, bizilekua eukien goiko gelara igon eben Pedrok, Joanek, Santiagok eta Andresek, Felipek eta Tomasek, Bartolomek eta Mateok, Santiago Alfeoren semeak eta Simon Zelotek, eta Judas Santiagoren semeak. Danak, emakume batzuekin eta Jesusen ama Mariagaz eta senideekin, bihotz batez otoitzari emonak bizi ziran.",
+        "unmatched": false,
+        "_source": "IRAKURGAIAK 4 BIZK.pdf#p216"
       }
     },
     "10-14": {
