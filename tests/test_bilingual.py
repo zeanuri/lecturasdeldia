@@ -399,10 +399,12 @@ def test_eu_no_inventa_segunda_inexistente(dia, celebracion, leccionarios):
 
 
 @pytest.mark.parametrize("dia,celebracion", [
-    (date(2026, 8, 6), "Transfiguracion (Fiesta CON segunda)"),
+    # En domingo: entre semana la epistola es la opcion 2 de la primera lectura
+    # («antes del Evangelio se ha de elegir una sola lectura»), no una segunda.
+    (date(2028, 8, 6), "Transfiguracion en domingo (Fiesta CON segunda)"),
     (date(2026, 12, 27), "Sagrada Familia (Fiesta CON segunda)"),
-    (date(2026, 2, 2), "Presentacion del Senor (Fiesta CON segunda)"),
-    (date(2026, 9, 14), "Exaltacion de la Santa Cruz (Fiesta CON segunda)"),
+    (date(2025, 2, 2), "Presentacion del Senor en domingo (Fiesta CON segunda)"),
+    (date(2025, 9, 14), "Exaltacion de la Santa Cruz en domingo (Fiesta CON segunda)"),
 ])
 def test_eu_conserva_la_segunda_cuando_existe(dia, celebracion, leccionarios):
     es_slots, eu_slots = _slots(dia, leccionarios)

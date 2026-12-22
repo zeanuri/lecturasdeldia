@@ -56,6 +56,7 @@ RANK_ES_TO_EU = {
     "Memoria": "Oroitzapena",
     "Memoria Obligatoria": "Nahitaezko Oroitzapena",
     "Memoria Libre": "Aukerako Oroitzapena",
+    "Conmemoración": "Oroitzapena",
     "Feria": "Asteguna",
     "Domingo": "Igandea",
 }
@@ -113,6 +114,8 @@ EXACT_NAME_ES_TO_EU = {
     "II Domingo de Navidad": "Eguberri Ondorengo II Igandea",
     "Epifania del Senor": "Jaunaren Agerkundea",
     "Epifanía del Señor": "Jaunaren Agerkundea",
+    "Día 5 de la Octava de Navidad": "Eguberri Zortziurreneko 5. Eguna",  # REVIEW
+    "Día 7 de la Octava de Navidad": "Eguberri Zortziurreneko 7. Eguna",  # REVIEW
     "Dia 6 de la Octava de Navidad": "Eguberri Zortziurreneko 6. Eguna",  # REVIEW
     "Día 6 de la Octava de Navidad": "Eguberri Zortziurreneko 6. Eguna",  # REVIEW
 
@@ -180,6 +183,8 @@ EXACT_NAME_ES_TO_EU = {
 
     # ── Other major fixed feasts ────────────────────────────────────
     "Todos los Santos": "Santu Guztien Eguna",
+    # Título del libro oficial (IRAKURGAIAK 4 BIZK.pdf, p. 195, 5 de octubre)
+    "Témporas de acción de gracias y de petición": "Eskari eta esker onezko otoitz-egunak",
     "Conmemoracion de los Fieles Difuntos": "Hildakoen Eguna",        # REVIEW
     "Conmemoración de los Fieles Difuntos": "Hildakoen Eguna",        # REVIEW
     "La Conversion de San Pablo": "San Paulen Bihozberritzea",        # REVIEW
