@@ -121,6 +121,7 @@ I18N_ES = {
         "segunda": "Segunda Lectura",
         "evangelio": "Evangelio",
         "primera_alt": "Primera Lectura (opción 2)",
+        "salmo_alt": "Salmo Responsorial (opción 2)",
         "segunda_alt": "Segunda Lectura (opción 2)",
         "evangelio_alt": "Evangelio (opción 2)",
     },
@@ -274,6 +275,7 @@ I18N_EU = {
         "evangelio": "Ebanjelioa",
         # «2. aukera»: rótulo del propio leccionario vasco (Irakurgaiak, MMXXI)
         "primera_alt": "Lehen Irakurgaia (2. aukera)",
+        "salmo_alt": "Salmoa (2. aukera)",
         "segunda_alt": "Bigarren Irakurgaia (2. aukera)",
         "evangelio_alt": "Ebanjelioa (2. aukera)",
     },

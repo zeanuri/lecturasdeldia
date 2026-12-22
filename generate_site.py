@@ -144,7 +144,7 @@ def page_urls(es_path: str, lang: str) -> dict:
 
 # Orden de la página del día. Cuando el leccionario da dos lecturas a elegir, la
 # segunda («opción 2») vive en `<ranura>_alt` y va justo detrás de la suya.
-DAY_SLOTS = ("primera", "primera_alt", "salmo", "segunda", "segunda_alt",
+DAY_SLOTS = ("primera", "primera_alt", "salmo", "salmo_alt", "segunda", "segunda_alt",
              "evangelio", "evangelio_alt")
 
 
@@ -1059,7 +1059,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
             "segunda": "2ª lectura", "segunda_alt": "2ª lectura (alt.)",
             "salmo": "salmo", "salmo_alt": "salmo (alt.)",
             "evangelio": "evangelio", "evangelio_alt": "evangelio (alt.)",
-            "aclamacion": "aclamación",
+            "aclamacion": "aclamación", "aclamacion_alt": "aclamación (alt.)",
             # forma breve anidada en la lectura (canonico desde 2026-09-21)
             "primera_breve": "1ª lectura (forma breve)",
             "segunda_breve": "2ª lectura (forma breve)",
@@ -1071,7 +1071,7 @@ def _slot_label(slot: str, lang: str, n: int | None = None) -> str:
             "segunda": "2. irakurgaia", "segunda_alt": "2. irakurgaia (b.)",
             "salmo": "salmoa", "salmo_alt": "salmoa (b.)",
             "evangelio": "ebanjelioa", "evangelio_alt": "ebanjelioa (b.)",
-            "aclamacion": "ebanjelio aurreko gorapena",  # término del libro (MMXXI, OLM 89)
+            "aclamacion": "ebanjelio aurreko gorapena", "aclamacion_alt": "ebanjelio aurreko gorapena (b.)",  # término del libro (MMXXI, OLM 89)
             "primera_breve": "1. irakurgaia (laburra)",
             "segunda_breve": "2. irakurgaia (laburra)",
             "segunda_alt_breve": "2. irakurgaia (b., laburra)",
