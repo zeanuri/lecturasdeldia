@@ -5,8 +5,8 @@
     "cita_convention": "batua",
     "coverage_status": "Estaldura partziala; iturriak mugatuta",
     "coverage_pct_calendar_texto": 100,
-    "calendar_slots_populated": 3279,
-    "calendar_slots_total": 3279,
+    "calendar_slots_populated": 3281,
+    "calendar_slots_total": 3281,
     "coverage_source": "MEZAKO IRAKURGAIAK MMXXI (IRAKURGAIAK 1-6 BIZK.pdf, eu_desde_pdf.py) + euskera/bizkaiera",
     "no_translation_policy": true,
     "last_built": "2026-12-22",
@@ -4051,11 +4051,11 @@
           "antifona": "Oihu alaien artean igon dau Jainkoak, turuta-soinuz Jaunak. Edota: Aleluia."
         },
         "segunda": {
-          "titulo": "Gutariko bakotxak Kristok emon gura izan deutson neurrian hartu dau dohaia.",
-          "cita": "Ef 4, 1-7. 11-13",
-          "texto": "\tSenideok: Nik, Jaunagaitik preso nagoan honek, eskatzen deutsuet, bizi zaitezela hartu dozuen bokazinoari dagokionez. Izan beti apal, otzan eta jasankor, alkar maitekiro eroanez. Ahalegindu zaiteze Espirituak sortzen dauan batasunari eusten, bakearen lokarriz.\n\tBat bakarra da gorputza eta bat bakarra Espiritua, Jainkoak egin deutsuen deiari dagokion itxaropena be bat bakarra dan lez. Bat bakarra Jauna, bat bakarra sinismena, bat bakarra Bateoa; bat bakarra guztien Jainkoa eta Aita, guztien gainetik dagoana, guztien bidez diharduana eta guztiengan bizi dana.\n\tGutariko bakotxak Kristok emon nahi izan deutson neurrian hartu dau dohaia. Berak apostolu egin ebazan batzuk, beste batzuk profeta, beste batzuk Barri Onaren iragarle, beste batzuk artzain eta irakasle; holan gai egiten ditu fededunak euren zerbitzu-lanerako eta Kristoren gorputza eraikitzeko, harik eta guztiok Jainkoaren Semearen sinismen eta ezagutza berbera izatera heldu arte, heldutasun beteko pertsona, Kristoren betetasunaren neurriko pertsona, izatera heldu arte.",
+          "titulo": "Zeruan bere eskumaldean jesarriazo eban.",
+          "cita": "Ef 1, 17-23",
+          "texto": "\tSenideok: Jesu Kristo gure Jaunaren Jainkoak, aintzaren Aitak, emon deizuela Espirituaren jakituria eta goi-argia, bera ezagutzeko. Argitu dagizala zuen barruko begiak, jakin dagizuen zer itxarotera dei egin deutsuen, zein aberatsa dan fededunentzat oinordekotzan prestatuta dauan aintza eta zein handia dan sinisten dogunon alde erabiltzen dauan ahalmena.\n\tAhalmen eta indar hori Kristogan erakutsi eban Jainkoak, berau hilen artetik biztu eta zeruan bere eskumaldean jesarriazo ebanean. Jainkoak aginte, ahalmen, indar eta nagusitza guztien gainetik ezarri dau Kristo, eta mundu honetan ez ezik, datorren munduan be aitatu leitekezan izen guztien gainetik.\n\tDana jarri dau Jainkoak Kristoren oinazpian, eta berau ezarri dau danen gainetik Eleizearen buru. Haren gorputza da Eleizea, unibertsoa guztiz betetzen dauan Kristok betea.",
           "unmatched": false,
-          "_source": "IRAKURGAIAK 1 BIZK.pdf#p582"
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p578"
         },
         "evangelio": {
           "titulo": "Zerura jasoa izan zan eta Jainkoaren eskumaldean jesarri.",
@@ -4070,6 +4070,18 @@
           "texto": "Zoaze eta egin herri guztiak nire ikasle, dino Jaunak, eta Ni zeuekin izango nozue egunero munduaren azkenera arte.",
           "unmatched": false,
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p579"
+        },
+        "segunda_alt": {
+          "titulo": "Gutariko bakotxak Kristok emon gura izan deutson neurrian hartu dau dohaia.",
+          "cita": "Ef 4, 1-13",
+          "texto": "\tSenideok: Nik, Jaunagaitik preso nagoan honek, eskatzen deutsuet, bizi zaitezela hartu dozuen bokazinoari dagokionez. Izan beti apal, otzan eta jasankor, alkar maitekiro eroanez. Ahalegindu zaiteze Espirituak sortzen dauan batasunari eusten, bakearen lokarriz.\n\tBat bakarra da gorputza eta bat bakarra Espiritua, Jainkoak egin deutsuen deiari dagokion itxaropena be bat bakarra dan lez. Bat bakarra Jauna, bat bakarra sinismena, bat bakarra Bateoa; bat bakarra guztien Jainkoa eta Aita, guztien gainetik dagoana, guztien bidez diharduana eta guztiengan bizi dana.\n\tGutariko bakotxak Kristok emon nahi izan deutson neurrian hartu dau dohaia. Horregaitik dino Liburu Santuak:\n«Gorenera igon ebanean,\nkatiguak beragaz eroan ebazan\neta gizakiei dohaiak emon eutsezan».\n\tIgon ebala esatean, zer esan nahi dau, aurrez beheko lur honetara jaitsi zala baino? Jaitsi zan ha, dana betetzera zeru-gorenera igon ebana bera da. Berak apostolu egin ebazan batzuk, beste batzuk profeta, beste batzuk Barri Onaren iragarle, beste batzuk artzain eta irakasle; holan gai egiten ditu fededunak euren zerbitzu-lanerako eta Kristoren gorputza eraikitzeko, harik eta guztiok Jainkoaren Semearen sinismen eta ezagutza berbera izatera heldu arte, heldutasun beteko pertsona, Kristoren betetasunaren neurriko pertsona, izatera heldu arte.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p581",
+          "forma_breve": {
+            "cita": "Ef 4, 1-7. 11-13",
+            "texto": "\tSenideok: Nik, Jaunagaitik preso nagoan honek, eskatzen deutsuet, bizi zaitezela hartu dozuen bokazinoari dagokionez. Izan beti apal, otzan eta jasankor, alkar maitekiro eroanez. Ahalegindu zaiteze Espirituak sortzen dauan batasunari eusten, bakearen lokarriz.\n\tBat bakarra da gorputza eta bat bakarra Espiritua, Jainkoak egin deutsuen deiari dagokion itxaropena be bat bakarra dan lez. Bat bakarra Jauna, bat bakarra sinismena, bat bakarra Bateoa; bat bakarra guztien Jainkoa eta Aita, guztien gainetik dagoana, guztien bidez diharduana eta guztiengan bizi dana.\n\tGutariko bakotxak Kristok emon nahi izan deutson neurrian hartu dau dohaia. Berak apostolu egin ebazan batzuk, beste batzuk profeta, beste batzuk Barri Onaren iragarle, beste batzuk artzain eta irakasle; holan gai egiten ditu fededunak euren zerbitzu-lanerako eta Kristoren gorputza eraikitzeko, harik eta guztiok Jainkoaren Semearen sinismen eta ezagutza berbera izatera heldu arte, heldutasun beteko pertsona, Kristoren betetasunaren neurriko pertsona, izatera heldu arte.",
+            "_source": "IRAKURGAIAK 1 BIZK.pdf#p582"
+          }
         }
       },
       "pascua_7": {
@@ -6832,11 +6844,11 @@
           "antifona": "Oihu alaien artean igon dau Jainkoak, turuta-soinuz Jaunak. Edota: Aleluia."
         },
         "segunda": {
-          "titulo": "Zeruan bertan sartu zan Kristo.",
-          "cita": "Heb 9, 24-28; 10, 19-23",
-          "texto": "\tSenideok: Kristo ez zan sartu giza eskuz egindako santutegian –benetakoaren irudi besterik ez zan santutegian–, zeruan bertan baino, orain Jainkoaren aurrean gure alde agertzeko; eta ez zan sartu bere burua behin eta barriro opari eskeintzeko, abade nagusia berea ez dauan odolagaz santutegian urtero sartzen dan lez; bestela, hil be askotan hil behar izango eban, munduaren hasieratik. Baina ez, Kristo behin bakarrik agertu da orain, azkenak diran sasoi honeetan, bere buruaren opariaz pekatua ezerezteko. Eta gizon-emakumeek behin bakarrik hil behar dabela eta gero auzia izango dala erabagita dagoan lez, halantxe Kristo be: behin bakarrik izan zan opari eskeinia guztien pekatuak kentzeko, eta gero bigarrenez agertuko da, pekatuagaz zerikusirik barik, beraren zain dagozanak salbatzera.\n\tSenideok: Badogu konfiantza Jesusen odolari esker santutegian sartzeko, Jesusek bide barria eta bizia edegi deusku-eta errezelean zehar, hau da, bere gorputzean zehar. Eta Jesus abade gorena Jainkoaren etxeko buru dogunez, hurreratu gaitezan bihotz zintzoz eta fede osoz, barrua pekatu-kontzientzia guztitik garbiturik eta gorputza ur garbiz txukundurik.\n\tIraun dagigun sendo itxaropena autortzen, berbakoa da-eta agintzaria egin dauana.",
+          "titulo": "Zeruan bere eskumaldean jesarriazo eban.",
+          "cita": "Ef 1, 17-23",
+          "texto": "\tSenideok: Jesu Kristo gure Jaunaren Jainkoak, aintzaren Aitak, emon deizuela Espirituaren jakituria eta goi-argia, bera ezagutzeko. Argitu dagizala zuen barruko begiak, jakin dagizuen zer itxarotera dei egin deutsuen, zein aberatsa dan fededunentzat oinordekotzan prestatuta dauan aintza eta zein handia dan sinisten dogunon alde erabiltzen dauan ahalmena.\n\tAhalmen eta indar hori Kristogan erakutsi eban Jainkoak, berau hilen artetik biztu eta zeruan bere eskumaldean jesarriazo ebanean. Jainkoak aginte, ahalmen, indar eta nagusitza guztien gainetik ezarri dau Kristo, eta mundu honetan ez ezik, datorren munduan be aitatu leitekezan izen guztien gainetik.\n\tDana jarri dau Jainkoak Kristoren oinazpian, eta berau ezarri dau danen gainetik Eleizearen buru. Haren gorputza da Eleizea, unibertsoa guztiz betetzen dauan Kristok betea.",
           "unmatched": false,
-          "_source": "IRAKURGAIAK 1 BIZK.pdf#p583"
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p578"
         },
         "evangelio": {
           "titulo": "Bedeinkatzen ebazan bitartean, zerura eroan eben.",
@@ -6851,6 +6863,13 @@
           "texto": "Zoaze eta egin herri guztiak nire ikasle, dino Jaunak, eta Ni zeuekin izango nozue egunero munduaren azkenera arte.",
           "unmatched": false,
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p579"
+        },
+        "segunda_alt": {
+          "titulo": "Zeruan bertan sartu zan Kristo.",
+          "cita": "Heb 9, 24-28; 10, 19-23",
+          "texto": "\tSenideok: Kristo ez zan sartu giza eskuz egindako santutegian –benetakoaren irudi besterik ez zan santutegian–, zeruan bertan baino, orain Jainkoaren aurrean gure alde agertzeko; eta ez zan sartu bere burua behin eta barriro opari eskeintzeko, abade nagusia berea ez dauan odolagaz santutegian urtero sartzen dan lez; bestela, hil be askotan hil behar izango eban, munduaren hasieratik. Baina ez, Kristo behin bakarrik agertu da orain, azkenak diran sasoi honeetan, bere buruaren opariaz pekatua ezerezteko. Eta gizon-emakumeek behin bakarrik hil behar dabela eta gero auzia izango dala erabagita dagoan lez, halantxe Kristo be: behin bakarrik izan zan opari eskeinia guztien pekatuak kentzeko, eta gero bigarrenez agertuko da, pekatuagaz zerikusirik barik, beraren zain dagozanak salbatzera.\n\tSenideok: Badogu konfiantza Jesusen odolari esker santutegian sartzeko, Jesusek bide barria eta bizia edegi deusku-eta errezelean zehar, hau da, bere gorputzean zehar. Eta Jesus abade gorena Jainkoaren etxeko buru dogunez, hurreratu gaitezan bihotz zintzoz eta fede osoz, barrua pekatu-kontzientzia guztitik garbiturik eta gorputza ur garbiz txukundurik.\n\tIraun dagigun sendo itxaropena autortzen, berbakoa da-eta agintzaria egin dauana.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p583"
         }
       },
       "pascua_7": {
