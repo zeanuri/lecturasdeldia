@@ -188,7 +188,7 @@ OBLIGATORY_MEMORIALS = {
     (1, 28):  ("Santo Tomás de Aquino", "Blanco"),
     (1, 31):  ("San Juan Bosco", "Blanco"),
     # ── FEBRERO ──
-    (2, 3):   ("San Blas / San Óscar", "Memoria Libre", "Blanco"),
+    (2, 3):   ("San Blas / San Óscar", "Memoria Libre", "Rojo / Blanco"),
     (2, 5):   ("Santa Águeda, virgen y mártir", "Rojo"),
     (2, 6):   ("San Pablo Miki y compañeros, mártires", "Rojo"),
     (2, 8):   ("San Jerónimo Emiliani / Santa Josefina Bakhita", "Memoria Libre", "Blanco"),
@@ -219,7 +219,7 @@ OBLIGATORY_MEMORIALS = {
     (4, 26):  ("San Isidoro, obispo y doctor", "Fiesta", "Blanco"),  # Espana
     (4, 23):  ("San Jorge, mártir / San Adalberto", "Memoria Libre", "Rojo"),
     (4, 25):  ("San Marcos, evangelista", "Fiesta", "Rojo"),
-    (4, 28):  ("San Pedro Chanel, mártir / San Luis María Grignion de Montfort, presbítero", "Memoria Libre", "Rojo"),
+    (4, 28):  ("San Pedro Chanel, mártir / San Luis María Grignion de Montfort, presbítero", "Memoria Libre", "Rojo / Blanco"),
     (4, 29):  ("Santa Catalina de Siena, virgen y doctora, patrona de Europa", "Fiesta", "Blanco"),
     (4, 30):  ("San Pío V, papa", "Memoria Libre", "Blanco"),
     # ── MAYO ──
@@ -253,7 +253,7 @@ OBLIGATORY_MEMORIALS = {
     (6, 15):  ("Santa María Micaela del Santísimo Sacramento, virgen", "Memoria Libre", "Blanco"),
     (6, 19):  ("San Romualdo, abad", "Memoria Libre", "Blanco"),
     (6, 21):  ("San Luis Gonzaga", "Blanco"),
-    (6, 22):  ("San Paulino de Nola / Santos Juan Fisher y Tomás Moro", "Memoria Libre", "Blanco"),
+    (6, 22):  ("San Paulino de Nola / Santos Juan Fisher y Tomás Moro", "Memoria Libre", "Blanco / Rojo"),
     (6, 26):  ("San Pelayo, mártir", "Memoria Libre", "Rojo"),
     (6, 27):  ("San Cirilo de Alejandría", "Memoria Libre", "Blanco"),
     (6, 28):  ("San Ireneo, obispo y mártir", "Rojo"),
@@ -284,7 +284,7 @@ OBLIGATORY_MEMORIALS = {
     (8, 2):   ("San Eusebio de Vercelli / San Pedro Julián Eymard", "Memoria Libre", "Blanco"),
     (8, 4):   ("San Juan María Vianney", "Blanco"),
     (8, 5):   ("Dedicación de la Basílica de Santa María la Mayor", "Memoria Libre", "Blanco"),
-    (8, 7):   ("San Cayetano / Santos Sixto II y compañeros", "Memoria Libre", "Blanco"),
+    (8, 7):   ("San Cayetano / Santos Sixto II y compañeros", "Memoria Libre", "Blanco / Rojo"),
     (8, 8):   ("Santo Domingo de Guzmán", "Blanco"),
     (8, 9):   ("Santa Teresa Benedicta de la Cruz (Edith Stein), patrona de Europa", "Fiesta", "Rojo"),
     (8, 10):  ("San Lorenzo, diácono y mártir", "Fiesta", "Rojo"),
@@ -332,7 +332,7 @@ OBLIGATORY_MEMORIALS = {
     (10, 6):  ("San Bruno", "Memoria Libre", "Blanco"),
     (10, 7):  ("Nuestra Señora del Rosario", "Blanco"),
     (10, 8):  ("Santa Faustina Kowalska, virgen", "Memoria Libre", "Blanco"),
-    (10, 9):  ("Santos Dionisio y compañeros / San Juan Leonardi", "Memoria Libre", "Rojo"),
+    (10, 9):  ("Santos Dionisio y compañeros / San Juan Leonardi", "Memoria Libre", "Rojo / Blanco"),
     (10, 10): ("Santo Tomás de Villanueva, obispo", "Memoria Libre", "Blanco"),
     (10, 11): ("Santa María Soledad Torres Acosta, virgen / San Juan XXIII, papa", "Memoria Libre", "Blanco"),
     (10, 14): ("San Calixto I, papa y mártir", "Memoria Libre", "Rojo"),
@@ -340,7 +340,7 @@ OBLIGATORY_MEMORIALS = {
     (10, 16): ("Santa Margarita María de Alacoque / Santa Eduvigis", "Memoria Libre", "Blanco"),
     (10, 17): ("San Ignacio de Antioquía, obispo y mártir", "Rojo"),
     (10, 18): ("San Lucas, evangelista", "Fiesta", "Rojo"),
-    (10, 19): ("Santos Juan de Brébeuf, Isaac Jogues y compañeros / San Pablo de la Cruz / San Pedro de Alcántara, presbítero", "Memoria Libre", "Rojo"),
+    (10, 19): ("Santos Juan de Brébeuf, Isaac Jogues y compañeros / San Pablo de la Cruz / San Pedro de Alcántara, presbítero", "Memoria Libre", "Rojo / Blanco / Blanco"),
     (10, 22): ("San Juan Pablo II, papa", "Memoria Libre", "Blanco"),
     (10, 23): ("San Juan de Capistrano", "Memoria Libre", "Blanco"),
     (10, 24): ("San Antonio María Claret", "Memoria Libre", "Blanco"),  # Espana
@@ -360,7 +360,7 @@ OBLIGATORY_MEMORIALS = {
     (11, 18): ("Dedicación de las Basílicas de los Santos Pedro y Pablo, apóstoles", "Memoria Libre", "Blanco"),
     (11, 21): ("Presentación de la Virgen María", "Blanco"),
     (11, 22): ("Santa Cecilia, virgen y mártir", "Rojo"),
-    (11, 23): ("San Clemente I / San Columbano", "Memoria Libre", "Blanco"),
+    (11, 23): ("San Clemente I / San Columbano", "Memoria Libre", "Rojo / Blanco"),
     (11, 24): ("Santos Andrés Dung-Lac y compañeros, mártires", "Rojo"),
     (11, 25): ("Santa Catalina de Alejandría, virgen y mártir", "Memoria Libre", "Rojo"),
     (11, 30): ("San Andrés, Apóstol", "Fiesta", "Rojo"),
@@ -370,7 +370,7 @@ OBLIGATORY_MEMORIALS = {
     (12, 6):  ("San Nicolás, obispo", "Memoria Libre", "Blanco"),
     (12, 7):  ("San Ambrosio, obispo y doctor", "Blanco"),
     (12, 9):  ("San Juan Diego Cuauhtlatoatzin", "Memoria Libre", "Blanco"),
-    (12, 10): ("Nuestra Señora de Loreto / Santa Eulalia de Mérida, virgen y mártir", "Memoria Libre", "Blanco"),
+    (12, 10): ("Nuestra Señora de Loreto / Santa Eulalia de Mérida, virgen y mártir", "Memoria Libre", "Blanco / Rojo"),
     (12, 11): ("San Dámaso I, papa", "Memoria Libre", "Blanco"),
     (12, 12): ("Nuestra Señora de Guadalupe", "Memoria Libre", "Blanco"),
     (12, 13): ("Santa Lucía, virgen y mártir", "Rojo"),
@@ -971,7 +971,12 @@ def calculate(d: date) -> dict:
             otras = result.get("memorial")
             result["memorial"] = f"{otras} / {SANTA_MARIA_SABADO}" if otras else SANTA_MARIA_SABADO
             result["memorial_rank"] = "Memoria Libre"
-            result.setdefault("memorial_color", "Blanco")
+            color = result.get("memorial_color", "Blanco")
+            if color != "Blanco":              # un color por santo, en el orden de los nombres
+                if " / " not in color:
+                    color = " / ".join([color] * len(otras.split(" / ")))
+                color += " / Blanco"
+            result["memorial_color"] = color
             result["readings_source"] = "feriales"
 
     # ── Post-procesado: Fiestas prevalecen sobre ferias no privilegiadas ──
@@ -1022,7 +1027,8 @@ def conmemorar(result: dict, mem: tuple) -> None:
 def parse_memorial(mem: tuple) -> tuple:
     """Extrae (nombre, rango, color) de una entrada de OBLIGATORY_MEMORIALS.
     2 elementos = memoria obligatoria, 3 elementos = rango explícito
-    ("Fiesta" o "Memoria Libre")."""
+    ("Fiesta" o "Memoria Libre"). Si los santos de un día no comparten
+    color, va uno por santo, en su orden («Rojo / Blanco»)."""
     if len(mem) == 3:
         return mem[0], mem[1], mem[2]  # name, "Fiesta", color
     return mem[0], "Memoria Obligatoria", mem[1]  # name, rank, color
@@ -1336,6 +1342,9 @@ def lookup_readings(result: dict, cache=None) -> dict | None:
     y solo «En domingo» segunda): la segunda guardada sale como primera_alt.
     """
     lec = _lookup_readings(result, cache)
+    if lec and result.get("rank") == "Fiesta" and result.get("day_name") != "Domingo" and "segunda_alt" in lec:
+        # Sagrada Familia en viernes 30-dic, años B y C: rigen las lecturas de todos los años
+        lec = {k: v for k, v in lec.items() if not k.endswith("_alt")}
     if (lec and result.get("rank") == "Fiesta" and result.get("day_name") != "Domingo"
             and "primera_alt" not in lec and not is_empty_reading(lec.get("segunda"))):
         una = {}
@@ -1505,6 +1514,20 @@ def _lookup_readings(result: dict, cache=None) -> dict | None:
                 return None
 
     return None
+
+
+def otras_misas(result: dict, cache=None) -> list:
+    """[(título, lecturas)] de las demás misas de Navidad: la víspera del 24 y las de
+    medianoche y la aurora. `lookup_readings` da solo la misa de la mañana del 24 y
+    la del día del 25."""
+    lec = cache if cache is not None else _load_leccionario()
+    d = date.fromisoformat(result["date"])
+    claves = {(12, 24): (("natividad_vigilia", "MISA DE LA VIGILIA DE NAVIDAD (24 por la tarde)"),
+                         ("natividad_medianoche", "MISA DE MEDIANOCHE (Natividad del Señor)")),
+              (12, 25): (("natividad_medianoche", "MISA DE MEDIANOCHE"),
+                         ("natividad_aurora", "MISA DE LA AURORA"))}.get((d.month, d.day), ())
+    dias = (lec or {}).get("dominical", {}).get(result.get("sunday_cycle", "").replace("Ciclo ", ""), {})
+    return [(titulo, dias[clave]) for clave, titulo in claves if clave in dias]
 
 
 def format_readings(readings: dict) -> str:
@@ -1755,6 +1778,9 @@ if __name__ == "__main__":
         readings = lookup_readings(result)
         if readings:
             print(format_readings(readings))
+            for titulo, misa in otras_misas(result):
+                print(f"\n  >>> {titulo} · Blanco")
+                print(format_readings(misa))
         else:
             print("\n  [Lecturas no encontradas en leccionario offline]")
 

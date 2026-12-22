@@ -2407,16 +2407,31 @@
       "sagrada_familia": {
         "day_name": "DOMINGO INFRAOCTAVA DE NAVIDAD O FIESTA DE LA SAGRADA FAMILIA",
         "primera": {
+          "titulo": "Quien teme al Señor honrará a sus padres",
+          "cita": "Eclo 3, 2-6. 12-14",
+          "texto": "El Señor honra más al padre que a los hijos\ny afirma el derecho de la madre sobre ellos.\nQuien honra a su padre expía sus pecados,\ny quien respeta a su madre es como quien acumula tesoros.\nQuien honra a su padre se alegrará de sus hijos\ny cuando rece, será escuchado.\nQuien respeta a su padre tendrá larga vida,\ny quien honra a su madre obedece al Señor.\nHijo, cuida de tu padre en su vejez\ny durante su vida no le causes tristeza.\nAunque pierda el juicio, sé indulgente con él\ny no lo desprecies aun estando tú en pleno vigor.\nPorque la compasión hacia el padre no será olvidada\ny te servirá para reparar tus pecados."
+        },
+        "primera_alt": {
           "titulo": "Uno salido de tus entrañas será tu heredero",
           "cita": "Gen 15, 1-6; 21, 1-3",
           "texto": "En aquellos días, el Señor dirigió a Abrán, en una visión, la siguiente palabra:\n«No temas, Abrán, yo soy tu escudo, y tu paga será abundante».\nAbrán contestó:\n«Señor Dios, ¿qué me vas a dar si soy estéril, y Eliezer de Damasco será el amo de mi casa?».\nAbrán añadió:\n«No me has dado hijos, y un criado de casa me heredará».\nPero el Señor le dirigió esta palabra:\n«No te heredará ese, sino que uno salido de tus entrañas será tu heredero».\nLuego lo sacó afuera y le dijo:\n«Mira al cielo, y cuenta las estrellas, si puedes contarlas».\nY añadió:\n«Así será tu descendencia».\nAbrán creyó al Señor y se le contó como justicia.\nEl Señor visitó a Sara, como había dicho. El Señor cumplió con Sara lo que le había prometido. Sara concibió y dio a Abrahán un hijo en su vejez, en el plazo que Dios le había anunciado. Abrahán llamó Isaac al hijo que le había nacido, el que le había dado Sara."
         },
         "salmo": {
+          "cita": "Sal 127, 1bc-2. 3. 4-5 (R.: cf. 1bc)",
+          "antifona": "Dichosos los que temen al Señor y siguen sus caminos.",
+          "texto": "V/. Dichoso el que teme al Señor y sigue sus caminos. Comerás del fruto de tu trabajo, serás dichoso, te irá bien. R/.\n\nV/. Tu mujer, como parra fecunda, en medio de tu casa; tus hijos, como renuevos de olivo, alrededor de tu mesa. R/.\n\nV/. Esta es la bendición del hombre que teme al Señor. Que el Señor te bendiga desde Sion, que veas la prosperidad de Jerusalén todos los días de tu vida. R/."
+        },
+        "salmo_alt": {
           "cita": "Sal 104, 1-2. 3-4. 5-6. 8-9 (R.: 7a. 8a)",
           "antifona": "El Señor es nuestro Dios, se acuerda de su alianza eternamente.",
           "texto": "V/. Dad gracias al Señor, invocad su nombre, dad a conocer sus hazañas a los pueblos. Cantadle al son de instrumentos, hablad de sus maravillas. R/.\n\nV/. Gloriaos de su nombre santo, que se alegren los que buscan al Señor. Recurrid al Señor y a su poder, buscad continuamente su rostro. R/.\n\nV/. Recordad las maravillas que hizo, sus prodigios, las sentencias de su boca. ¡Estirpe de Abrahán, su siervo; hijos de Jacob, su elegido! R/.\n\nV/. Se acuerda de su alianza eternamente, de la palabra dada, por mil generaciones; de la alianza sellada con Abrahán, del juramento hecho a Isaac. R/."
         },
         "segunda": {
+          "titulo": "La vida de familia en el Señor",
+          "cita": "Col 3, 12-21",
+          "texto": "Hermanos:\nComo elegidos de Dios, santos y amados, revestíos de compasión entrañable, bondad, humildad, mansedumbre, paciencia.\nSobrellevaos mutuamente y perdonaos cuando alguno tenga quejas contra otro.\nEl Señor os ha perdonado: haced vosotros lo mismo.\nY por encima de todo esto, el amor, que es el vínculo de la unidad perfecta.\nQue la paz de Cristo reine en vuestro corazón: a ella habéis sido convocados en un solo cuerpo.\nSed también agradecidos. La Palabra de Cristo habite entre vosotros en toda su riqueza; enseñaos unos a otros con toda sabiduría; exhortaos mutuamente.\nCantad a Dios, dando gracias de corazón, con salmos, himnos y cánticos inspirados.\nY todo lo que de palabra o de obra realicéis, sea todo en nombre de Jesús, dando gracias a Dios Padre por medio de él.\nMujeres, sed sumisas a vuestros maridos, como conviene en el Señor. Maridos, amad a vuestras mujeres, y no seáis ásperos con ellas.\nHijos, obedeced a vuestros padres en todo, que eso agrada al Señor. Padres, no exasperéis a vuestros hijos, no sea que pierdan el ánimo."
+        },
+        "segunda_alt": {
           "titulo": "La fe de Abrahán, de Sara y de Isaac",
           "cita": "Heb 11, 8. 11-12. 17-19",
           "texto": "Hermanos:\nPor la fe obedeció Abrahán a la llamada y salió hacia la tierra que iba a recibir en heredad. Salió sin saber adónde iba.\nPor la fe también Sara, siendo estéril, obtuvo vigor para concebir cuando ya le había pasado la edad, porque consideró fiel al que se lo prometía.\nY así, de un hombre, marcado ya por la muerte, nacieron hijos numerosos, como las estrellas del cielo y como la arena incontable de las playas.\nPor la fe, Abrahán, puesto a prueba, ofreció a Isaac: ofreció a su hijo único, el destinatario de la promesa, del cual le había dicho Dios: «Isaac continuará tu descendencia».\nPero Abrahán pensó que Dios tiene poder hasta para resucitar de entre los muertos, de donde en cierto sentido recobró a Isaac."
@@ -2431,6 +2446,11 @@
           }
         },
         "aclamacion": {
+          "tipo": "aleluya",
+          "texto": "La paz de Cristo reine en vuestro corazón; la Palabra de Cristo habite entre vosotros en toda su riqueza.",
+          "cita": "Col 3, 15a. 16"
+        },
+        "aclamacion_alt": {
           "tipo": "aleluya",
           "texto": "En muchas ocasiones habló Dios antiguamente a los padres por los profetas. En esta etapa final, nos ha hablado por el Hijo.",
           "cita": "Heb 1, 1-2"
@@ -4473,16 +4493,31 @@
       "sagrada_familia": {
         "day_name": "DOMINGO INFRAOCTAVA DE NAVIDAD O FIESTA DE LA SAGRADA FAMILIA",
         "primera": {
+          "titulo": "Quien teme al Señor honrará a sus padres",
+          "cita": "Eclo 3, 2-6. 12-14",
+          "texto": "El Señor honra más al padre que a los hijos\ny afirma el derecho de la madre sobre ellos.\nQuien honra a su padre expía sus pecados,\ny quien respeta a su madre es como quien acumula tesoros.\nQuien honra a su padre se alegrará de sus hijos\ny cuando rece, será escuchado.\nQuien respeta a su padre tendrá larga vida,\ny quien honra a su madre obedece al Señor.\nHijo, cuida de tu padre en su vejez\ny durante su vida no le causes tristeza.\nAunque pierda el juicio, sé indulgente con él\ny no lo desprecies aun estando tú en pleno vigor.\nPorque la compasión hacia el padre no será olvidada\ny te servirá para reparar tus pecados."
+        },
+        "primera_alt": {
           "titulo": "Samuel queda cedido al Señor de por vida",
           "cita": "1 Sam 1, 20-22. 24-28",
           "texto": "Al cabo de los días Ana concibió y dio a luz un hijo, al que puso por nombre Samuel, diciendo:\n«Se lo pedí al Señor».\nEl esposo Elcaná y toda su casa subieron a ofrecer al Señor el sacrificio anual y cumplir su voto. Ana, en cambio, no subió, manifestando a su esposo:\n«Esperemos hasta que el niño sea destetado. Entonces lo llevaré, lo ofreceré al Señor y se quedará allí para siempre».\nUna vez destetado, lo subió consigo, junto con un novillo de tres años, unos cuarenta y cinco kilos de harina y un odre de vino. Lo llevó a la casa del Señor a Siló y el niño se quedó como siervo. Inmolaron el novillo y presentaron el niño a Elí.\nElla le dijo:\n«Perdón, por tu vida, mi señor, yo soy aquella mujer que estuvo aquí en pie ante ti, implorando al Señor. Imploré este niño y el Señor me concedió cuanto le había pedido. Yo, a mi vez, lo cedo al Señor. Quede, pues, cedido al Señor de por vida».\nY se postraron allí ante el Señor."
         },
         "salmo": {
+          "cita": "Sal 127, 1bc-2. 3. 4-5 (R.: cf. 1bc)",
+          "antifona": "Dichosos los que temen al Señor y siguen sus caminos.",
+          "texto": "V/. Dichoso el que teme al Señor y sigue sus caminos. Comerás del fruto de tu trabajo, serás dichoso, te irá bien. R/.\n\nV/. Tu mujer, como parra fecunda, en medio de tu casa; tus hijos, como renuevos de olivo, alrededor de tu mesa. R/.\n\nV/. Esta es la bendición del hombre que teme al Señor. Que el Señor te bendiga desde Sion, que veas la prosperidad de Jerusalén todos los días de tu vida. R/."
+        },
+        "salmo_alt": {
           "cita": "Sal 83, 2-3. 5-6. 9-10 (R.: cf. 5a)",
           "antifona": "¡Dichosos los que viven en tu casa, Señor!",
           "texto": "V/. ¡Qué deseables son tus moradas, Señor del universo! Mi alma se consume y anhela los atrios del Señor, mi corazón y mi carne retozan por el Dios vivo. R/.\n\nV/. Dichosos los que viven en tu casa, alabándote siempre. Dichoso el que encuentra en ti su fuerza y tiene tus caminos en su corazón. R/.\n\nV/. Señor del universo, escucha mi súplica; atiéndeme, Dios de Jacob. Fíjate, oh Dios, escudo nuestro, mira el rostro de tu Ungido. R/."
         },
         "segunda": {
+          "titulo": "La vida de familia en el Señor",
+          "cita": "Col 3, 12-21",
+          "texto": "Hermanos:\nComo elegidos de Dios, santos y amados, revestíos de compasión entrañable, bondad, humildad, mansedumbre, paciencia.\nSobrellevaos mutuamente y perdonaos cuando alguno tenga quejas contra otro.\nEl Señor os ha perdonado: haced vosotros lo mismo.\nY por encima de todo esto, el amor, que es el vínculo de la unidad perfecta.\nQue la paz de Cristo reine en vuestro corazón: a ella habéis sido convocados en un solo cuerpo.\nSed también agradecidos. La Palabra de Cristo habite entre vosotros en toda su riqueza; enseñaos unos a otros con toda sabiduría; exhortaos mutuamente.\nCantad a Dios, dando gracias de corazón, con salmos, himnos y cánticos inspirados.\nY todo lo que de palabra o de obra realicéis, sea todo en nombre de Jesús, dando gracias a Dios Padre por medio de él.\nMujeres, sed sumisas a vuestros maridos, como conviene en el Señor. Maridos, amad a vuestras mujeres, y no seáis ásperos con ellas.\nHijos, obedeced a vuestros padres en todo, que eso agrada al Señor. Padres, no exasperéis a vuestros hijos, no sea que pierdan el ánimo."
+        },
+        "segunda_alt": {
           "titulo": "Somos llamados hijos de Dios, pues ¡lo somos!",
           "cita": "1 Jn 3, 1-2. 21-24",
           "texto": "Queridos hermanos:\nMirad qué amor nos ha tenido el Padre para llamarnos hijos de Dios, pues ¡lo somos! El mundo no nos conoce porque no lo conoció a él.\nQueridos, ahora somos hijos de Dios y aún no se ha manifestado lo que seremos. Sabemos que, cuando él se manifieste, seremos semejantes a él, porque lo veremos tal cual es.\nQueridos, si el corazón no nos condena, tenemos plena confianza ante Dios. Cuanto pidamos lo recibimos de él, porque guardamos sus mandamientos y hacemos lo que le agrada.\nY este es su mandamiento: que creamos en el nombre de su Hijo, Jesucristo, y que nos amemos unos a otros, tal como nos lo mandó.\nQuien guarda sus mandamientos permanece en Dios, y Dios en él; en esto conocemos que permanece en nosotros: por el Espíritu que nos dio."
@@ -4493,6 +4528,11 @@
           "texto": "Los padres de Jesús solían ir cada año a Jerusalén por la fiesta de la Pascua.\nCuando Jesús cumplió doce años, subieron a la fiesta según la costumbre y, cuando terminó, se volvieron; pero el niño Jesús se quedó en Jerusalén, sin que lo supieran sus padres.\nEstos, creyendo que estaba en la caravana, anduvieron el camino de un día y se pusieron a buscarlo entre los parientes y conocidos; al no encontrarlo, se volvieron a Jerusalén buscándolo.\nY sucedió que, a los tres días, lo encontraron en el templo, sentado en medio de los maestros, escuchándolos y haciéndoles preguntas. Todos los que le oían quedaban asombrados de su talento y de las respuestas que daba.\nAl verlo, se quedaron atónitos, y le dijo su madre:\n«Hijo, ¿por qué nos has tratado así? Tu padre y yo te buscábamos angustiados».\nÉl les contestó:\n«¿Por qué me buscabais? ¿No sabíais que yo debía estar en las cosas de mi Padre?».\nPero ellos no comprendieron lo que les dijo.\nÉl bajó con ellos y fue a Nazaret y estaba sujeto a ellos.\nSu madre conservaba todo esto en su corazón.\nY Jesús iba creciendo en sabiduría, en estatura y en gracia ante Dios y ante los hombres."
         },
         "aclamacion": {
+          "tipo": "aleluya",
+          "texto": "La paz de Cristo reine en vuestro corazón; la Palabra de Cristo habite entre vosotros en toda su riqueza.",
+          "cita": "Col 3, 15a. 16"
+        },
+        "aclamacion_alt": {
           "tipo": "aleluya",
           "texto": "Abre, Señor, nuestro corazón, para que aceptemos las palabras de tu Hijo.",
           "cita": "Cf. Hch 16, 14b"

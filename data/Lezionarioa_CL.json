@@ -360,7 +360,7 @@
         "segunda": {
           "titulo": "Familiako bizitza Jaunagan bizia.",
           "cita": "Kol 3, 12-21",
-          "texto": "Senideok:\nJantzi\nzaiteze\nbihotz\nerrukitsuz,\nonberatasunez, apaltasunez, otzantasunez, eroapenez, Jainkoaren herri aukeratua, santua eta maitea zarien ezkero. Eroan egizue ondo alkar eta parkatu batak besteari, inork inoren aurka ezer baleu. Jaunak parkatu eutsuen lez, parkatu zuek be alkarri. Eta horreen guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko. Bizi bedi oparo zuengan Kristoren hitza; irakatsi eta aholkatu jakituria osoz; kantatu Jainkoari bihotzez eta esker onez salmoak, gorazarreak eta kantu inspiratuak. Edozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEmazteok, zagoze zeuen senarren menpe, Jaunaren jarraitzaileei dagokien lez. Senarrok, maitatu egizuez zeuen emazteak, eta ez izan gogor eurekin. Seme-alabok, egin zeuen gurasoen esana gauza guztietan, hori nahi dau-eta Jaunak. Gurasook, ez sumindu zeuen seme-alabak, gogoa galdu ez dagien.",
+          "texto": "Senideok:\nJantzi zaiteze bihotz errukitsuz, onberatasunez, apaltasunez, otzantasunez, eroapenez, Jainkoaren herri aukeratua, santua eta maitea zarien ezkero. Eroan egizue ondo alkar eta parkatu batak besteari, inork inoren aurka ezer baleu. Jaunak parkatu eutsuen lez, parkatu zuek be alkarri. Eta horreen guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko. Bizi bedi oparo zuengan Kristoren hitza; irakatsi eta aholkatu jakituria osoz; kantatu Jainkoari bihotzez eta esker onez salmoak, gorazarreak eta kantu inspiratuak. Edozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEmazteok, zagoze zeuen senarren menpe, Jaunaren jarraitzaileei dagokien lez. Senarrok, maitatu egizuez zeuen emazteak, eta ez izan gogor eurekin. Seme-alabok, egin zeuen gurasoen esana gauza guztietan, hori nahi dau-eta Jaunak. Gurasook, ez sumindu zeuen seme-alabak, gogoa galdu ez dagien.",
           "unmatched": false,
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p164"
         },
@@ -3344,6 +3344,13 @@
       "sagrada_familia": {
         "day_name": "",
         "primera": {
+          "titulo": "Jaunari begirune deutsonak goresten ditu bere gurasoak.",
+          "cita": "Si 3, 2-6. 12-14",
+          "texto": "Jaunak seme-alaben gainetik ohoratzen dau aita,\neta amaren aginpidea ezartzen bere umeen gain.\nAita ohoratzen dauanak bere pekatuak ezabatzen ditu,\neta ama goresten dauanak ondasunak pilotzen.\nAita ohoratzen dauanak poza izango dau bere seme-alabengan,\neta otoitz-egunean entzun egingo deutso Jaunak.\nAita ohoratzen dauana luzaro biziko da,\neta Jaunari obeditzen deutsonak atsegin emoten deutso amari.\nEne seme, zaindu aita zahartzaroan\neta ez emon nahigaberik bizi dan artean;\nburua galtzen hasten bada be, izan parkabera\neta ez baztertu bizi dan bitartean;\naitari emondako laguntza ez da ahaztuko,\npekatuen ordain izango dozu.\nAtsekabealdian gogoan izango zaitu Jaunak.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p163"
+        },
+        "primera_alt": {
           "titulo": "Zure erraietatik sortuko dana izango dozu oinordeko.",
           "cita": "Has 15, 1-6; 21, 1-3",
           "texto": "\tEgun hareetan, Jaunak ikuskari baten berba egin eta esan eutson Abrami:\n«Ez bildurrik izan, Abram!\nNeu nozu zure babeslea,\neta handia izango da benetan zure saria».\n\tAbramek, ostera, erantzun eutson: «Ene Jainko Jauna, zer emon zeinkit, seme barik banoa, eta nire etxearen oinordeko Eliezer damaskoarra izango bada?» Eta esan eutson gainera: «Hara, ez deustazu ondorengorik emon, eta etxeko morroia izango dot oinordeko».\n\tBaina Jaunak erantzun eutson: «Ez horixe, morroia ez, zure erraietatik sortuko dana baino, izango dozu oinordeko».\n\tJaunak kanpora urtenarazo eutson Abrami eta esan eutson: «Begiratu zerura eta zenbatu egizuz izarrak, ahal badozu». Eta, gainera, esan eutson: «Horrenbeste izango dira zure ondorengoak». Abramek sinistu egin eban Jaunagan, eta Jaunak zuzentzat hartu eban.\n\tAgindu lez, Jauna lagun etorri jakon Sarari eta agindutakoa bete eutson. Abraham zaharra izan arren, Sara umedun geratu zan, eta semea emon eutson, Jainkoak iragarritako epean. Abrahamek, Isaak ezarri eutson izena Saragandik izandako semeari.",
@@ -3352,6 +3359,14 @@
         },
         "salmo": {
           "titulo": "",
+          "cita": "Sal 127, 1bc-2. 3. 4-5 (R.: ik. 1bc)",
+          "texto": "V/. Zorionekoa Jaunari begirune deutsona\neta haren bideetan dabilena!\nZeure lanaren frututik dozu jango,\nzoriontsu izango zara eta ondo zara biziko. R/.\n\nV/. Emaztea mahatsondo emonkorraren antzeko\nzure etxe barruan;\nseme-alabak olibondo-kimuen antzeko\nzure mahai inguruan. R/.\n\nV/. Hara zelan izango dan bedeinkatua\nJaunari begirune deutsona!\nBedeinkatu zagizala Jaunak Siondik,\ngozatu zaitezala Jerusalemen zorionaz\nzeure bizitzako egun guztietan. R/.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p164",
+          "antifona": "Zorionekoa Jaunari begirune deutsona, haren bideetan dabilena!"
+        },
+        "salmo_alt": {
+          "titulo": "",
           "cita": "Sal 104, 1-2. 3-4. 5-6. 8-9 (R.: 7a. 8a)",
           "texto": "V/. Goratu egizue Jauna, dei egin haren izenari,\nezagutuarazo herrien artean haren egintza bikainak.\nKantatu egiozue, jo soinua harentzat,\nkonta haren mirari guztiak. R/.\n\nV/. Harrotu zaiteze haren izen santuaz,\npoztu, bihotzez Jaunaren bila zabiltzenok.\nJo egizue indartzen dauan Jaunagana,\nbilatu eten barik haren aurpegia. R/.\n\nV/. Ekarri gogora harek egindako mirariak,\nharen egintza harrigarriak eta agindu zuzenak,\nzuek, Jaunaren morroi Abrahamen jatorrikook,\nJakoben seme-alabok, haren aukeratuok. R/.\n\nV/. Gogoan dau eten barik bere ituna,\nmila gizalditarako agindua;\nAbrahamegaz eginiko ituna,\nIsaaki egindako zina. R/.",
           "unmatched": false,
@@ -3359,6 +3374,13 @@
           "antifona": "Bera da Jauna gure Jainkoa, gogoan dau eten barik bere ituna."
         },
         "segunda": {
+          "titulo": "Familiako bizitza Jaunagan bizia.",
+          "cita": "Kol 3, 12-21",
+          "texto": "Senideok:\nJantzi zaiteze bihotz errukitsuz, onberatasunez, apaltasunez, otzantasunez, eroapenez, Jainkoaren herri aukeratua, santua eta maitea zarien ezkero. Eroan egizue ondo alkar eta parkatu batak besteari, inork inoren aurka ezer baleu. Jaunak parkatu eutsuen lez, parkatu zuek be alkarri. Eta horreen guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko. Bizi bedi oparo zuengan Kristoren hitza; irakatsi eta aholkatu jakituria osoz; kantatu Jainkoari bihotzez eta esker onez salmoak, gorazarreak eta kantu inspiratuak. Edozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEmazteok, zagoze zeuen senarren menpe, Jaunaren jarraitzaileei dagokien lez. Senarrok, maitatu egizuez zeuen emazteak, eta ez izan gogor eurekin. Seme-alabok, egin zeuen gurasoen esana gauza guztietan, hori nahi dau-eta Jaunak. Gurasook, ez sumindu zeuen seme-alabak, gogoa galdu ez dagien.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p164"
+        },
+        "segunda_alt": {
           "titulo": "Abrahamen, Sararen eta Isaaken fedea.",
           "cita": "Heb 11, 8. 11-12. 17-19",
           "texto": "\tSenideok: Sinismenari esker, Abraham, Jainkoaren deiari erantzunez, ondaretzat hartu behar eban lurraldera abiatu zan, nora joian jakin barik.\n\tSinismenari esker hartu eban ondorengoa ekartzeko indarra, bere emazte Sara agorra izan eta berak be sasoia joana eban arren, agintzaria egin eutsona fidagarria zala sinistu eban-eta. Holan, gizon bakarragandik –eta berau horretarako hilik egoala– ondorengoak sortu ziran, zeruko izarrak baizen ugari eta itsasbazterreko hondarrak baizen kontaezin.\n\tSinismenari esker opari eskeini eban Abrahamek Isaak, Jainkoak probatu ebanean. Bera, agintzariak hartu ebazana, prest egoan bere seme bakarra eskeintzeko, nahiz eta seme horretaz esana eutson Jainkoak: «Isaaken bidez izango dozuz ondorengoak». Uste bizia eban Abrahamek Jainkoa gai dala hilak bizteko be; horregaitik, semea berreskuratzea Jainkoaren ahalmenaren ezaugarri bihurtu jakon.",
@@ -3378,6 +3400,13 @@
           }
         },
         "aclamacion": {
+          "tipo": "aleluia",
+          "cita": "Kol 3, 15a. 16",
+          "texto": "Kristoren bakeak agindu begi zuen bihotzean; bizi bedi oparo zuengan Kristoren hitza.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p165"
+        },
+        "aclamacion_alt": {
           "tipo": "aleluia",
           "cita": "Heb 1, 1-2",
           "texto": "Askotan eta era askotara hitz egin eutsen antxina Jainkoak profeten bidez gure asabei; azkenak diran egun honeetan, barriz, bere Semearen bidez hitz egin deusku.",
@@ -6215,6 +6244,13 @@
       "sagrada_familia": {
         "day_name": "",
         "primera": {
+          "titulo": "Jaunari begirune deutsonak goresten ditu bere gurasoak.",
+          "cita": "Si 3, 2-6. 12-14",
+          "texto": "Jaunak seme-alaben gainetik ohoratzen dau aita,\neta amaren aginpidea ezartzen bere umeen gain.\nAita ohoratzen dauanak bere pekatuak ezabatzen ditu,\neta ama goresten dauanak ondasunak pilotzen.\nAita ohoratzen dauanak poza izango dau bere seme-alabengan,\neta otoitz-egunean entzun egingo deutso Jaunak.\nAita ohoratzen dauana luzaro biziko da,\neta Jaunari obeditzen deutsonak atsegin emoten deutso amari.\nEne seme, zaindu aita zahartzaroan\neta ez emon nahigaberik bizi dan artean;\nburua galtzen hasten bada be, izan parkabera\neta ez baztertu bizi dan bitartean;\naitari emondako laguntza ez da ahaztuko,\npekatuen ordain izango dozu.\nAtsekabealdian gogoan izango zaitu Jaunak.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p163"
+        },
+        "primera_alt": {
           "titulo": "Bizitza osorako Jaunari eskeinia gelditu Samuel.",
           "cita": "1 Sm 1, 20-22. 24-28",
           "texto": "\tUmedun geratu zan Ana eta, sasoia betetzean, semea izan eban. Samuel ezarri eutson izena, esanez: «Jaunari eskatua dot». Elkana senarrak, bere etxekoekin batera, Jaunari urteroko oparia eskeintzera eta agindutakoa betetzera igon eban hurrengo urtean be. Ez zala joango adierazo eutson Anak senarrari, esanez: «Umeari bularra kendukeran eroango dot eta Jaunari aurkeztuko deutsat, eta han geldituko da orduan betiko».\n\tAnak Xilora, Jaunaren etxera, eroan eban Samuel. Umea oraindino txikia zan, bularra kendu barria. Eroan ebazan hiru urteko zekorra, zaku bat urun eta zaragi bat ardao be. Zekorra oparitako hil eben, eta umea Eli abadeari eroan eutsoen.\n\tAnak esan eban: «Parkatu, ene jauna! Neu naz hemen, zure aurrean, Jaunari otoitzean egondako emakume ha. Ume hau eskatu neutsan, eta Jaunak emon deust eskatu neutsana. Horregaitik, Jaunari eskeintzen deutsat; bizitza osorako Jaunari eskeinia gelditzen da».\n\tEta bertan Jauna gurtu eben.",
@@ -6223,6 +6259,14 @@
         },
         "salmo": {
           "titulo": "",
+          "cita": "Sal 127, 1bc-2. 3. 4-5 (R.: ik. 1bc)",
+          "texto": "V/. Zorionekoa Jaunari begirune deutsona\neta haren bideetan dabilena!\nZeure lanaren frututik dozu jango,\nzoriontsu izango zara eta ondo zara biziko. R/.\n\nV/. Emaztea mahatsondo emonkorraren antzeko\nzure etxe barruan;\nseme-alabak olibondo-kimuen antzeko\nzure mahai inguruan. R/.\n\nV/. Hara zelan izango dan bedeinkatua\nJaunari begirune deutsona!\nBedeinkatu zagizala Jaunak Siondik,\ngozatu zaitezala Jerusalemen zorionaz\nzeure bizitzako egun guztietan. R/.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p164",
+          "antifona": "Zorionekoa Jaunari begirune deutsona, haren bideetan dabilena!"
+        },
+        "salmo_alt": {
+          "titulo": "",
           "cita": "Sal 83, 2-3. 5-6. 9-10 (R.: ik. 5a)",
           "texto": "V/. Bai maitagarria zure egoitza,\nJaun ahalguztiduna!\nNekatzen dihardut barrua,\nJaunaren tenpluko atarien gogo beroz.\nNire bihotzak eta gorputzak\npoz-oihu dagioe Jainko biziari. R/.\n\nV/. Zorionekoak zure etxean bizi diranak\neten barik Zu goresten!\nZorionekoak euren indarra Zugan dabenak,\nerromesaldiak gogoan erabiltzean! R/.\n\nV/. Jauna, Jainko ahalguztiduna, entzun nire otoitza,\nJakoben Jainkoa, makurtu belarria.\nOi Jainko, gure babesle hori,\nbegiratu zuk igurtzitakoaren aurpegiari. R/.",
           "unmatched": false,
@@ -6230,6 +6274,13 @@
           "antifona": "Zorionekoak, Jauna, zure etxean bizi diranak."
         },
         "segunda": {
+          "titulo": "Familiako bizitza Jaunagan bizia.",
+          "cita": "Kol 3, 12-21",
+          "texto": "Senideok:\nJantzi zaiteze bihotz errukitsuz, onberatasunez, apaltasunez, otzantasunez, eroapenez, Jainkoaren herri aukeratua, santua eta maitea zarien ezkero. Eroan egizue ondo alkar eta parkatu batak besteari, inork inoren aurka ezer baleu. Jaunak parkatu eutsuen lez, parkatu zuek be alkarri. Eta horreen guztien gainetik, izan maitasuna, hori da-eta alkartasun betearen lokarria. Kristoren bakeak agindu begi zuen bihotzean, bake horretara deituak zarien ezkero gorputz baten, eta izan esker oneko. Bizi bedi oparo zuengan Kristoren hitza; irakatsi eta aholkatu jakituria osoz; kantatu Jainkoari bihotzez eta esker onez salmoak, gorazarreak eta kantu inspiratuak. Edozer esaten nahiz egiten dozuela, egizue dana Jesu Kristo Jaunaren izenean, haren bidez Jainko Aitari eskerrak emonez.\n\tEmazteok, zagoze zeuen senarren menpe, Jaunaren jarraitzaileei dagokien lez. Senarrok, maitatu egizuez zeuen emazteak, eta ez izan gogor eurekin. Seme-alabok, egin zeuen gurasoen esana gauza guztietan, hori nahi dau-eta Jaunak. Gurasook, ez sumindu zeuen seme-alabak, gogoa galdu ez dagien.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p164"
+        },
+        "segunda_alt": {
           "titulo": "Jainkoaren seme-alaba izena daroagu, baita izana be.",
           "cita": "1 Jn 3, 1-2. 21-24",
           "texto": "\tSeme-alaba maiteok: Begira zenbaterainoko maitasuna agertu deuskun Aitak, Jainkoaren seme-alaba izena daroagu-eta, baita izana be. Hona zergaitik munduak ez gaituan ezagutzen: Aita be ezagutu ez ebalako. Ene maiteok, orain Jainkoaren seme-alaba gara; gero izango garana oraindino ez da agertu. Badakigu, Kristo agertuko danean, haren antzeko izango garala, dan lakoa ikusiko dogu-eta.\n\tEne maiteok, barruak errudun garala esaten ez badeusku, uste osoa dogu Jainkoagan. Seme-alaba maiteok: Eskatu ahala guztia hartzen dogu Jainkoagandik, haren aginduak betetzen doguzalako eta hari atsegin jakona egiten. Eta hauxe da haren agindua: haren Seme Jesu Kristoren izenean sinistu eta alkar maitatu dagigula, harek agindu euskun lez. Haren aginduak betetzen dituana Jainkoagan dago eta Jainkoa harengan. Honan dakigu gugaz dagoala: emon deuskun Espirituaren bidez.",
@@ -6244,6 +6295,13 @@
           "_source": "IRAKURGAIAK 1 BIZK.pdf#p174"
         },
         "aclamacion": {
+          "tipo": "aleluia",
+          "cita": "Kol 3, 15a. 16",
+          "texto": "Kristoren bakeak agindu begi zuen bihotzean; bizi bedi oparo zuengan Kristoren hitza.",
+          "unmatched": false,
+          "_source": "IRAKURGAIAK 1 BIZK.pdf#p165"
+        },
+        "aclamacion_alt": {
           "tipo": "aleluia",
           "cita": "Ik. Eg 16, 14b",
           "texto": "Edegi, Jauna, gure bihotza, gogoz onartu daiguzan zure Semearen hitzak.",
