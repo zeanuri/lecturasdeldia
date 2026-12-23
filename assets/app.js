@@ -75,7 +75,8 @@
     function areAllExpanded() {
       var count = 0;
       for (var i = 0; i < headers.length; i++) {
-        if (headers[i].closest('.aclamacion-section')) continue;
+        // Recogidas de fábrica: no cuentan para el rótulo del botón.
+        if (headers[i].closest('.aclamacion-section, .reading-alt')) continue;
         count++;
         if (headers[i].getAttribute('aria-expanded') !== 'true') return false;
       }

@@ -143,13 +143,15 @@
       <a class="empty-fallback-link" href="{{ r.es_url }}">{{ i18n.read_in_spanish }} &rarr;</a>
     </div>
     {% else %}
-    <div class="reading">
-      <button class="reading-header" aria-expanded="true" aria-controls="text-{{ r.key }}">
+    {# La opción 2 va recogida, como la aclamación; la 1, desplegada. #}
+    {% set opcion_2 = r.key.endswith('_alt') %}
+    <div class="reading{% if opcion_2 %} reading-alt{% endif %}">
+      <button class="reading-header" aria-expanded="{{ 'false' if opcion_2 else 'true' }}" aria-controls="text-{{ r.key }}">
         <span class="reading-label">{{ r.label }}</span>
         <span class="reading-cita">{{ r.cita }}</span>
         <span class="chevron">&#9660;</span>
       </button>
-      <div id="text-{{ r.key }}" class="reading-text">
+      <div id="text-{{ r.key }}" class="reading-text"{% if opcion_2 %} hidden{% endif %}>
         {% if r.titulo %}
         <p class="titulo"><em>{{ r.titulo }}</em></p>
         {% endif %}
@@ -175,13 +177,15 @@
   {% if day.saint_readings %}
   <section class="readings" id="saint-readings" hidden>
     {% for r in day.saint_readings %}
-    <div class="reading">
-      <button class="reading-header" aria-expanded="true" aria-controls="saint-text-{{ r.key }}">
+    {# La opción 2 va recogida, como la aclamación; la 1, desplegada. #}
+    {% set opcion_2 = r.key.endswith('_alt') %}
+    <div class="reading{% if opcion_2 %} reading-alt{% endif %}">
+      <button class="reading-header" aria-expanded="{{ 'false' if opcion_2 else 'true' }}" aria-controls="saint-text-{{ r.key }}">
         <span class="reading-label">{{ r.label }}</span>
         <span class="reading-cita">{{ r.cita }}</span>
         <span class="chevron">&#9660;</span>
       </button>
-      <div id="saint-text-{{ r.key }}" class="reading-text">
+      <div id="saint-text-{{ r.key }}" class="reading-text"{% if opcion_2 %} hidden{% endif %}>
         {% if r.titulo %}
         <p class="titulo"><em>{{ r.titulo }}</em></p>
         {% endif %}

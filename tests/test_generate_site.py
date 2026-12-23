@@ -102,6 +102,21 @@ class TestSegundaOpcion:
         rs = generate_site.get_day_data(date(2026, 12, 22), "es", lectionaries)["readings"]
         assert [r["key"] for r in rs] == ["primera", "salmo", "evangelio"]
 
+    @pytest.mark.parametrize("lang", ["es", "eu"])
+    def test_la_opcion_2_sale_recogida_y_la_1_desplegada(self, outdir, lectionaries, lang):
+        """Sagrada Familia, año B: dos opciones de primera lectura, salmo y segunda."""
+        d = date(2026, 12, 27)
+        generate_site.generate_day(d, d - timedelta(1), d + timedelta(1), outdir,
+                                   generate_site.load_templates(), lang, lectionaries)
+        html = (outdir / "2026" / "12" / "27" / "index.html").read_text(encoding="utf-8")
+        estado = {k: (exp, bool(hid)) for exp, k, hid in re.findall(
+            r'aria-expanded="(\w+)" aria-controls="text-(\w+)">.*?<div id="text-\2" class="reading-text"( hidden)?>',
+            html, re.S)}
+        assert {"primera", "primera_alt", "segunda", "segunda_alt", "evangelio"} <= set(estado)
+        for k, v in estado.items():
+            recogida = k.endswith("_alt") or k == "aclamacion"
+            assert v == (("false", True) if recogida else ("true", False)), k
+
 
 class TestSearchIndex:
     """Test search index generation."""
